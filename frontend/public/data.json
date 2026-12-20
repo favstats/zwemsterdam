@@ -1,24 +1,13 @@
 [
   {
     "bad": "Zuiderbad",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Banen zwemmen",
-    "extra": "In verband met zwemlessen minder water beschikbaar",
-    "start": 8,
-    "end": 15,
-    "id": 1,
-    "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
-  },
-  {
-    "bad": "Zuiderbad",
     "dag": "Zondag",
     "date": "2026-12-20",
     "activity": "Recreatief zwemmen",
     "extra": "Alle leeftijden",
     "start": 10,
     "end": 12.5,
-    "id": 2,
+    "id": 1,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
@@ -29,7 +18,7 @@
     "extra": "",
     "start": 13,
     "end": 15.5,
-    "id": 3,
+    "id": 2,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
@@ -40,6 +29,17 @@
     "extra": "Naaktzwemmen - kassa gaat open om 16:25 ",
     "start": 16.5,
     "end": 17.5,
+    "id": 3,
+    "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
+  },
+  {
+    "bad": "Zuiderbad",
+    "dag": "Maandag",
+    "date": "2026-12-21",
+    "activity": "Banen zwemmen",
+    "extra": "",
+    "start": 7,
+    "end": 13,
     "id": 4,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
@@ -48,21 +48,10 @@
     "dag": "Maandag",
     "date": "2026-12-21",
     "activity": "Banen zwemmen",
-    "extra": "",
-    "start": 7,
-    "end": 13,
-    "id": 5,
-    "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
-  },
-  {
-    "bad": "Zuiderbad",
-    "dag": "Maandag",
-    "date": "2026-12-21",
-    "activity": "Banen zwemmen",
     "extra": "Voor chronisch zieken",
     "start": 13,
     "end": 14,
-    "id": 6,
+    "id": 5,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
@@ -73,6 +62,17 @@
     "extra": "2 banen beschikbaar voor banenzwemmen (mits de drukte het toelaat)",
     "start": 14,
     "end": 17,
+    "id": 6,
+    "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
+  },
+  {
+    "bad": "Zuiderbad",
+    "dag": "Dinsdag",
+    "date": "2026-12-22",
+    "activity": "Banen zwemmen",
+    "extra": "",
+    "start": 7,
+    "end": 13,
     "id": 7,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
@@ -81,21 +81,10 @@
     "dag": "Dinsdag",
     "date": "2026-12-22",
     "activity": "Banen zwemmen",
-    "extra": "",
-    "start": 7,
-    "end": 13,
-    "id": 8,
-    "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
-  },
-  {
-    "bad": "Zuiderbad",
-    "dag": "Dinsdag",
-    "date": "2026-12-22",
-    "activity": "Banen zwemmen",
     "extra": "Voor chronisch zieken",
     "start": 13,
     "end": 14,
-    "id": 9,
+    "id": 8,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
@@ -106,7 +95,7 @@
     "extra": "2 banen beschikbaar voor banenzwemmen (mits de drukte het toelaat)",
     "start": 14,
     "end": 17,
-    "id": 10,
+    "id": 9,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
@@ -117,7 +106,7 @@
     "extra": "",
     "start": 18,
     "end": 22,
-    "id": 11,
+    "id": 10,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
@@ -128,7 +117,7 @@
     "extra": "",
     "start": 7,
     "end": 13,
-    "id": 12,
+    "id": 11,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
@@ -139,7 +128,7 @@
     "extra": "Banenzwemmen voor senioren 55+",
     "start": 13,
     "end": 14,
-    "id": 13,
+    "id": 12,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
@@ -150,7 +139,7 @@
     "extra": "2 banen beschikbaar voor banenzwemmen (mits de drukte het toelaat)",
     "start": 14,
     "end": 17,
-    "id": 14,
+    "id": 13,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
@@ -161,7 +150,7 @@
     "extra": "",
     "start": 18,
     "end": 22,
-    "id": 15,
+    "id": 14,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
@@ -172,7 +161,7 @@
     "extra": "",
     "start": 7,
     "end": 13,
-    "id": 16,
+    "id": 15,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
@@ -183,7 +172,7 @@
     "extra": "2 banen beschikbaar voor banenzwemmen (mits de drukte het toelaat)",
     "start": 14,
     "end": 16,
-    "id": 17,
+    "id": 16,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
@@ -193,7 +182,7 @@
     "extra": "",
     "start": 10,
     "end": 17,
-    "id": 18,
+    "id": 17,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
@@ -203,63 +192,52 @@
     "extra": "",
     "start": 10,
     "end": 17,
+    "id": 18,
+    "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
+  },
+  {
+    "bad": "Zuiderbad",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Recreatief zwemmen",
+    "extra": "Familiezwemmen ",
+    "start": 10,
+    "end": 12.5,
     "id": 19,
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
-    "bad": "Noorderparkbad",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Zwemles voor kinderen tot en met 12 jaar ",
-    "extra": "voor het A, B en C diploma",
-    "start": 9,
-    "end": 12,
-    "id": 20,
-    "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
-  },
-  {
-    "bad": "Noorderparkbad",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Peuter-kleuter zwemmen",
-    "extra": "Babyzwemmen 12 weken - 1,5 jaar",
+    "bad": "Zuiderbad",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Recreatief zwemmen",
+    "extra": "alleen in het ondiepe ",
     "start": 13,
-    "end": 13.5,
+    "end": 15.5,
+    "id": 20,
+    "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
+  },
+  {
+    "bad": "Zuiderbad",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Banen zwemmen",
+    "extra": "",
+    "start": 13,
+    "end": 15.5,
     "id": 21,
-    "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
+    "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
-    "bad": "Noorderparkbad",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Zwemles voor kinderen tot en met 12 jaar ",
-    "extra": "Aan de slag met zwemles",
-    "start": 13.25,
-    "end": 14,
+    "bad": "Zuiderbad",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Banen zwemmen",
+    "extra": "Naaktzwemmen - kassa gaat open om 16:25 ",
+    "start": 16.5,
+    "end": 17.5,
     "id": 22,
-    "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
-  },
-  {
-    "bad": "Noorderparkbad",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Peuter-kleuter zwemmen",
-    "extra": "Peuterzwemmen 1 á 1,5 - 2,5 jaar, kind moet kunnen lopen",
-    "start": 13.5,
-    "end": 14,
-    "id": 23,
-    "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
-  },
-  {
-    "bad": "Noorderparkbad",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Peuter-kleuter zwemmen",
-    "extra": "Kleutersurvival (vanaf 3 tot 4 jaar)",
-    "start": 14.25,
-    "end": 14.75,
-    "id": 24,
-    "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
+    "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/"
   },
   {
     "bad": "Noorderparkbad",
@@ -269,7 +247,7 @@
     "extra": "Doelgroepenbad",
     "start": 10.5,
     "end": 12,
-    "id": 25,
+    "id": 23,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -280,7 +258,7 @@
     "extra": "Sportbad",
     "start": 10.5,
     "end": 12,
-    "id": 26,
+    "id": 24,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -291,7 +269,7 @@
     "extra": "Verenigingsbad",
     "start": 10.5,
     "end": 14,
-    "id": 27,
+    "id": 25,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -302,7 +280,7 @@
     "extra": "Doelgroepenbad en Sportbad",
     "start": 12,
     "end": 16,
-    "id": 28,
+    "id": 26,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -313,7 +291,7 @@
     "extra": "25-meterbad binnen",
     "start": 7,
     "end": 14,
-    "id": 29,
+    "id": 27,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -324,7 +302,7 @@
     "extra": "Doelgroepenbad",
     "start": 7,
     "end": 8.75,
-    "id": 30,
+    "id": 28,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -335,7 +313,7 @@
     "extra": "Babyzwemmen 12 weken - 1,5 jaar",
     "start": 9,
     "end": 9.5,
-    "id": 31,
+    "id": 29,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -346,7 +324,7 @@
     "extra": "Aquapower sportbad",
     "start": 9.5,
     "end": 10.25,
-    "id": 32,
+    "id": 30,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -357,7 +335,7 @@
     "extra": "Peuterzwemmen 1,5 - 3 jaar, kind moet kunnen lopen",
     "start": 9.5,
     "end": 10,
-    "id": 33,
+    "id": 31,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -368,7 +346,7 @@
     "extra": "Kleutersurvival (vanaf 3 tot 4 jaar)",
     "start": 10.25,
     "end": 10.75,
-    "id": 34,
+    "id": 32,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -379,7 +357,7 @@
     "extra": "Aquajoggen sportbad",
     "start": 11,
     "end": 11.75,
-    "id": 35,
+    "id": 33,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -390,7 +368,7 @@
     "extra": "voor het A, B en C diploma",
     "start": 15,
     "end": 18,
-    "id": 36,
+    "id": 34,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -401,7 +379,7 @@
     "extra": "voor het A,B en C diploma",
     "start": 19.25,
     "end": 20,
-    "id": 37,
+    "id": 35,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -412,7 +390,7 @@
     "extra": "",
     "start": 20,
     "end": 20.75,
-    "id": 38,
+    "id": 36,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -423,7 +401,7 @@
     "extra": "Doelgroepenbad",
     "start": 20.5,
     "end": 22,
-    "id": 39,
+    "id": 37,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -434,7 +412,7 @@
     "extra": "25-meterbad binnen",
     "start": 21,
     "end": 22,
-    "id": 40,
+    "id": 38,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -445,7 +423,7 @@
     "extra": "25-meterbad binnen",
     "start": 7,
     "end": 14,
-    "id": 41,
+    "id": 39,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -456,7 +434,7 @@
     "extra": "Doelgroepenbad",
     "start": 7,
     "end": 8.75,
-    "id": 42,
+    "id": 40,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -467,7 +445,7 @@
     "extra": "Aqua Gym doelgroepenbad",
     "start": 9.5,
     "end": 10.25,
-    "id": 43,
+    "id": 41,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -478,7 +456,7 @@
     "extra": "Doelgroepenbad",
     "start": 10.5,
     "end": 12.5,
-    "id": 44,
+    "id": 42,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -489,7 +467,7 @@
     "extra": "voor het A, B en C diploma",
     "start": 15,
     "end": 18,
-    "id": 45,
+    "id": 43,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -500,7 +478,7 @@
     "extra": "25-meterbad binnen",
     "start": 20,
     "end": 22,
-    "id": 46,
+    "id": 44,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -511,7 +489,7 @@
     "extra": "Doelgroepenbad",
     "start": 20,
     "end": 22,
-    "id": 47,
+    "id": 45,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -522,7 +500,7 @@
     "extra": "25-meterbad binnen",
     "start": 7,
     "end": 14,
-    "id": 48,
+    "id": 46,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -533,7 +511,7 @@
     "extra": "Doelgroepenbad",
     "start": 7,
     "end": 8.75,
-    "id": 49,
+    "id": 47,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -544,7 +522,7 @@
     "extra": "Babyzwemmen 12 weken - 1,5 jaar",
     "start": 9,
     "end": 9.5,
-    "id": 50,
+    "id": 48,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -555,7 +533,7 @@
     "extra": "Peuterzwemmen 1,5 - 3 jaar, kind moet kunnen lopen",
     "start": 9.5,
     "end": 10,
-    "id": 51,
+    "id": 49,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -566,7 +544,7 @@
     "extra": "Kleutersurvival (vanaf 3 tot 4 jaar)",
     "start": 10.25,
     "end": 10.75,
-    "id": 52,
+    "id": 50,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -577,7 +555,7 @@
     "extra": "voor het A, B en C diploma",
     "start": 14,
     "end": 18,
-    "id": 53,
+    "id": 51,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -588,7 +566,7 @@
     "extra": "Aquapower sportbad",
     "start": 20,
     "end": 20.75,
-    "id": 54,
+    "id": 52,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -599,7 +577,7 @@
     "extra": "Doelgroepenbad",
     "start": 20,
     "end": 22,
-    "id": 55,
+    "id": 53,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -610,7 +588,7 @@
     "extra": "25-meterbad binnen",
     "start": 21,
     "end": 22,
-    "id": 56,
+    "id": 54,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -621,7 +599,7 @@
     "extra": "25-meterbad binnen",
     "start": 8,
     "end": 14,
-    "id": 57,
+    "id": 55,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -632,7 +610,7 @@
     "extra": "Alleen dames",
     "start": 8.75,
     "end": 11,
-    "id": 58,
+    "id": 56,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -643,7 +621,7 @@
     "extra": "Aquapower sportbad (alleen dames)",
     "start": 9.5,
     "end": 10.25,
-    "id": 59,
+    "id": 57,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -654,7 +632,7 @@
     "extra": "voor het A, B en C diploma",
     "start": 15.75,
     "end": 18,
-    "id": 60,
+    "id": 58,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -664,7 +642,7 @@
     "extra": "",
     "start": 7,
     "end": 0,
-    "id": 61,
+    "id": 59,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -675,7 +653,7 @@
     "extra": "Doelgroepenbad",
     "start": 7,
     "end": 8.75,
-    "id": 62,
+    "id": 60,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -686,7 +664,7 @@
     "extra": "25-meterbad binnen",
     "start": 7,
     "end": 14,
-    "id": 63,
+    "id": 61,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -697,7 +675,7 @@
     "extra": "Babyzwemmen 12 weken - 1,5 jaar",
     "start": 9,
     "end": 9.5,
-    "id": 64,
+    "id": 62,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -708,7 +686,7 @@
     "extra": "Peuterzwemmen 1,5 - 3 jaar, kind moet kunnen lopen",
     "start": 9.5,
     "end": 10,
-    "id": 65,
+    "id": 63,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -719,7 +697,7 @@
     "extra": "Kleutersurvival (vanaf 3 tot 4 jaar)",
     "start": 10.25,
     "end": 10.75,
-    "id": 66,
+    "id": 64,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -730,7 +708,7 @@
     "extra": "voor het A, B en C diploma",
     "start": 19,
     "end": 19.75,
-    "id": 67,
+    "id": 65,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -741,7 +719,7 @@
     "extra": "voor het A,B en C diploma",
     "start": 19.75,
     "end": 20.5,
-    "id": 68,
+    "id": 66,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
@@ -751,41 +729,52 @@
     "extra": "",
     "start": 0,
     "end": 22,
+    "id": 67,
+    "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
+  },
+  {
+    "bad": "Noorderparkbad",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Recreatief zwemmen",
+    "extra": "Doelgroepenbad",
+    "start": 10.5,
+    "end": 12,
+    "id": 68,
+    "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
+  },
+  {
+    "bad": "Noorderparkbad",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Banen zwemmen",
+    "extra": "Sportbad",
+    "start": 10.5,
+    "end": 12,
     "id": 69,
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
-    "bad": "De Mirandabad",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Recreatief zwemmen",
-    "extra": "Golfslagbad",
-    "start": 10,
-    "end": 17,
-    "id": 70,
-    "website": "https://www.amsterdam.nl/demirandabad/rooster/"
-  },
-  {
-    "bad": "De Mirandabad",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
+    "bad": "Noorderparkbad",
+    "dag": "Zondag",
+    "date": "2026-12-27",
     "activity": "Banen zwemmen",
-    "extra": "50-meterbad buiten",
-    "start": 10,
+    "extra": "Verenigingsbad",
+    "start": 10.5,
     "end": 14,
-    "id": 71,
-    "website": "https://www.amsterdam.nl/demirandabad/rooster/"
+    "id": 70,
+    "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
-    "bad": "De Mirandabad",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Squash",
-    "extra": "Squash",
-    "start": 10.5,
-    "end": 15.75,
-    "id": 72,
-    "website": "https://www.amsterdam.nl/demirandabad/rooster/"
+    "bad": "Noorderparkbad",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Recreatief zwemmen",
+    "extra": "Doelgroepenbad en Sportbad",
+    "start": 12,
+    "end": 16,
+    "id": 71,
+    "website": "https://www.amsterdam.nl/noorderparkbad/rooster/"
   },
   {
     "bad": "De Mirandabad",
@@ -795,7 +784,7 @@
     "extra": "Golfslagbad",
     "start": 10,
     "end": 17,
-    "id": 73,
+    "id": 72,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -806,7 +795,7 @@
     "extra": "Squash",
     "start": 10.5,
     "end": 16.5,
-    "id": 74,
+    "id": 73,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -817,7 +806,7 @@
     "extra": "25-meterbad binnen",
     "start": 12.75,
     "end": 14.5,
-    "id": 75,
+    "id": 74,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -828,7 +817,7 @@
     "extra": "25-meterbad binnen",
     "start": 7,
     "end": 22,
-    "id": 76,
+    "id": 75,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -839,7 +828,7 @@
     "extra": "Buitenbad",
     "start": 7,
     "end": 11,
-    "id": 77,
+    "id": 76,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -850,7 +839,7 @@
     "extra": "Squash",
     "start": 7.5,
     "end": 21.75,
-    "id": 78,
+    "id": 77,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -861,7 +850,7 @@
     "extra": "Alle leeftijden",
     "start": 10,
     "end": 17,
-    "id": 79,
+    "id": 78,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -872,7 +861,7 @@
     "extra": "Buitenbad",
     "start": 17.5,
     "end": 20,
-    "id": 80,
+    "id": 79,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -883,7 +872,7 @@
     "extra": "Alle leeftijden",
     "start": 19,
     "end": 21,
-    "id": 81,
+    "id": 80,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -894,7 +883,7 @@
     "extra": "25-meterbad binnen",
     "start": 7,
     "end": 19,
-    "id": 82,
+    "id": 81,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -905,7 +894,7 @@
     "extra": "Buitenbad",
     "start": 7,
     "end": 11,
-    "id": 83,
+    "id": 82,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -916,7 +905,7 @@
     "extra": "Squash",
     "start": 7.5,
     "end": 21.75,
-    "id": 84,
+    "id": 83,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -927,7 +916,7 @@
     "extra": "Alle leeftijden",
     "start": 10,
     "end": 17,
-    "id": 85,
+    "id": 84,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -938,7 +927,7 @@
     "extra": "Buitenbad",
     "start": 17.5,
     "end": 20,
-    "id": 86,
+    "id": 85,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -949,7 +938,7 @@
     "extra": "Alle leeftijden",
     "start": 19,
     "end": 21,
-    "id": 87,
+    "id": 86,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -960,7 +949,7 @@
     "extra": "25-meterbad binnen",
     "start": 7,
     "end": 13,
-    "id": 88,
+    "id": 87,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -971,7 +960,7 @@
     "extra": "Buitenbad",
     "start": 7,
     "end": 11,
-    "id": 89,
+    "id": 88,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -982,7 +971,7 @@
     "extra": "Squash",
     "start": 7.5,
     "end": 21.75,
-    "id": 90,
+    "id": 89,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -993,7 +982,7 @@
     "extra": "Alle leeftijden",
     "start": 10,
     "end": 17,
-    "id": 91,
+    "id": 90,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -1004,7 +993,7 @@
     "extra": "Alle leeftijden",
     "start": 19,
     "end": 21,
-    "id": 92,
+    "id": 91,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -1015,7 +1004,7 @@
     "extra": "25-meterbad binnen",
     "start": 7,
     "end": 13,
-    "id": 93,
+    "id": 92,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -1026,7 +1015,7 @@
     "extra": "Buitenbad",
     "start": 7,
     "end": 11,
-    "id": 94,
+    "id": 93,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -1037,7 +1026,7 @@
     "extra": "Squash",
     "start": 7.5,
     "end": 15.75,
-    "id": 95,
+    "id": 94,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -1048,7 +1037,7 @@
     "extra": "Alle leeftijden",
     "start": 10,
     "end": 16,
-    "id": 96,
+    "id": 95,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -1058,7 +1047,7 @@
     "extra": "",
     "start": 10,
     "end": 17,
-    "id": 97,
+    "id": 96,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
@@ -1068,19 +1057,41 @@
     "extra": "",
     "start": 10,
     "end": 17,
+    "id": 97,
+    "website": "https://www.amsterdam.nl/demirandabad/rooster/"
+  },
+  {
+    "bad": "De Mirandabad",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Recreatief zwemmen",
+    "extra": "Alle leeftijden",
+    "start": 10,
+    "end": 17,
     "id": 98,
     "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
-    "bad": "Flevoparkbad",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Gesloten",
-    "extra": "Het Flevoparkbad is op dit moment gesloten",
-    "start": 9.5,
-    "end": 17.5,
+    "bad": "De Mirandabad",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Squash",
+    "extra": "Squash",
+    "start": 10.5,
+    "end": 16.5,
     "id": 99,
-    "website": "https://www.amsterdam.nl/flevoparkbad/rooster/"
+    "website": "https://www.amsterdam.nl/demirandabad/rooster/"
+  },
+  {
+    "bad": "De Mirandabad",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Banen zwemmen",
+    "extra": "25-meterbad binnen",
+    "start": 12.75,
+    "end": 14.5,
+    "id": 100,
+    "website": "https://www.amsterdam.nl/demirandabad/rooster/"
   },
   {
     "bad": "Flevoparkbad",
@@ -1090,7 +1101,7 @@
     "extra": "Het Flevoparkbad is op dit moment gesloten",
     "start": 9.5,
     "end": 17.5,
-    "id": 100,
+    "id": 101,
     "website": "https://www.amsterdam.nl/flevoparkbad/rooster/"
   },
   {
@@ -1101,7 +1112,7 @@
     "extra": "Het Flevoparkbad is op dit moment gesloten",
     "start": 9.5,
     "end": 17.5,
-    "id": 101,
+    "id": 102,
     "website": "https://www.amsterdam.nl/flevoparkbad/rooster/"
   },
   {
@@ -1112,7 +1123,7 @@
     "extra": "Het Flevoparkbad is op dit moment gesloten",
     "start": 9.5,
     "end": 17.5,
-    "id": 102,
+    "id": 103,
     "website": "https://www.amsterdam.nl/flevoparkbad/rooster/"
   },
   {
@@ -1123,7 +1134,7 @@
     "extra": "Het Flevoparkbad is op dit moment gesloten",
     "start": 9.5,
     "end": 17.5,
-    "id": 103,
+    "id": 104,
     "website": "https://www.amsterdam.nl/flevoparkbad/rooster/"
   },
   {
@@ -1134,7 +1145,7 @@
     "extra": "Het Flevoparkbad is op dit moment gesloten",
     "start": 9.5,
     "end": 17.5,
-    "id": 104,
+    "id": 105,
     "website": "https://www.amsterdam.nl/flevoparkbad/rooster/"
   },
   {
@@ -1145,7 +1156,7 @@
     "extra": "Het Flevoparkbad is op dit moment gesloten",
     "start": 9.5,
     "end": 17.5,
-    "id": 105,
+    "id": 106,
     "website": "https://www.amsterdam.nl/flevoparkbad/rooster/"
   },
   {
@@ -1156,32 +1167,23 @@
     "extra": "Het Flevoparkbad is op dit moment gesloten",
     "start": 9.5,
     "end": 17.5,
-    "id": 106,
+    "id": 107,
+    "website": "https://www.amsterdam.nl/flevoparkbad/rooster/"
+  },
+  {
+    "bad": "Flevoparkbad",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Gesloten",
+    "extra": "Het Flevoparkbad is op dit moment gesloten",
+    "start": 9.5,
+    "end": 17.5,
+    "id": 108,
     "website": "https://www.amsterdam.nl/flevoparkbad/rooster/"
   },
   {
     "bad": "Brediusbad",
-    "date": "2026-12-19",
-    "activity": "Het Brediusbad is gesloten. ",
-    "extra": "",
-    "start": 0,
-    "end": 0,
-    "id": 107,
-    "website": "https://www.amsterdam.nl/brediusbad/rooster/"
-  },
-  {
-    "bad": "Brediusbad",
     "date": "2026-12-20",
-    "activity": "Het Brediusbad is gesloten. ",
-    "extra": "",
-    "start": 0,
-    "end": 0,
-    "id": 108,
-    "website": "https://www.amsterdam.nl/brediusbad/rooster/"
-  },
-  {
-    "bad": "Brediusbad",
-    "date": "2026-12-21",
     "activity": "Het Brediusbad is gesloten. ",
     "extra": "",
     "start": 0,
@@ -1191,7 +1193,7 @@
   },
   {
     "bad": "Brediusbad",
-    "date": "2026-12-22",
+    "date": "2026-12-21",
     "activity": "Het Brediusbad is gesloten. ",
     "extra": "",
     "start": 0,
@@ -1201,7 +1203,7 @@
   },
   {
     "bad": "Brediusbad",
-    "date": "2026-12-23",
+    "date": "2026-12-22",
     "activity": "Het Brediusbad is gesloten. ",
     "extra": "",
     "start": 0,
@@ -1211,7 +1213,7 @@
   },
   {
     "bad": "Brediusbad",
-    "date": "2026-12-24",
+    "date": "2026-12-23",
     "activity": "Het Brediusbad is gesloten. ",
     "extra": "",
     "start": 0,
@@ -1221,7 +1223,7 @@
   },
   {
     "bad": "Brediusbad",
-    "date": "2026-12-25",
+    "date": "2026-12-24",
     "activity": "Het Brediusbad is gesloten. ",
     "extra": "",
     "start": 0,
@@ -1231,12 +1233,32 @@
   },
   {
     "bad": "Brediusbad",
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "activity": "Het Brediusbad is gesloten. ",
     "extra": "",
     "start": 0,
     "end": 0,
     "id": 114,
+    "website": "https://www.amsterdam.nl/brediusbad/rooster/"
+  },
+  {
+    "bad": "Brediusbad",
+    "date": "2026-12-26",
+    "activity": "Het Brediusbad is gesloten. ",
+    "extra": "",
+    "start": 0,
+    "end": 0,
+    "id": 115,
+    "website": "https://www.amsterdam.nl/brediusbad/rooster/"
+  },
+  {
+    "bad": "Brediusbad",
+    "date": "2026-12-27",
+    "activity": "Het Brediusbad is gesloten. ",
+    "extra": "",
+    "start": 0,
+    "end": 0,
+    "id": 116,
     "website": "https://www.amsterdam.nl/brediusbad/rooster/"
   },
   {
@@ -1247,7 +1269,7 @@
     "extra": "",
     "start": 10,
     "end": 17,
-    "id": 115,
+    "id": 117,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1258,7 +1280,7 @@
     "extra": "",
     "start": 8,
     "end": 9,
-    "id": 116,
+    "id": 118,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1269,7 +1291,7 @@
     "extra": "",
     "start": 9,
     "end": 10,
-    "id": 117,
+    "id": 119,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1280,7 +1302,7 @@
     "extra": "",
     "start": 10,
     "end": 11,
-    "id": 118,
+    "id": 120,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1291,7 +1313,7 @@
     "extra": "",
     "start": 11,
     "end": 12,
-    "id": 119,
+    "id": 121,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1302,7 +1324,7 @@
     "extra": "",
     "start": 7,
     "end": 9,
-    "id": 120,
+    "id": 122,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1313,7 +1335,7 @@
     "extra": "",
     "start": 18,
     "end": 19,
-    "id": 121,
+    "id": 123,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1324,7 +1346,7 @@
     "extra": "",
     "start": 13,
     "end": 15,
-    "id": 122,
+    "id": 124,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1335,7 +1357,7 @@
     "extra": "",
     "start": 9,
     "end": 10,
-    "id": 123,
+    "id": 125,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1346,7 +1368,7 @@
     "extra": "",
     "start": 19,
     "end": 20,
-    "id": 124,
+    "id": 126,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1357,7 +1379,7 @@
     "extra": "",
     "start": 20,
     "end": 21,
-    "id": 125,
+    "id": 127,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1368,7 +1390,7 @@
     "extra": "",
     "start": 12,
     "end": 13,
-    "id": 126,
+    "id": 128,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1379,7 +1401,7 @@
     "extra": "",
     "start": 9.5,
     "end": 16.5,
-    "id": 127,
+    "id": 129,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1390,7 +1412,7 @@
     "extra": "",
     "start": 20,
     "end": 22.25,
-    "id": 128,
+    "id": 130,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1401,7 +1423,7 @@
     "extra": "",
     "start": 7.5,
     "end": 8.5,
-    "id": 129,
+    "id": 131,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1412,7 +1434,7 @@
     "extra": "",
     "start": 10,
     "end": 11,
-    "id": 130,
+    "id": 132,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1423,7 +1445,7 @@
     "extra": "",
     "start": 11,
     "end": 12,
-    "id": 131,
+    "id": 133,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1434,7 +1456,7 @@
     "extra": "",
     "start": 13,
     "end": 14,
-    "id": 132,
+    "id": 134,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1445,7 +1467,7 @@
     "extra": "",
     "start": 19,
     "end": 20,
-    "id": 133,
+    "id": 135,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1456,7 +1478,7 @@
     "extra": "",
     "start": 19,
     "end": 20,
-    "id": 134,
+    "id": 136,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1467,7 +1489,7 @@
     "extra": "",
     "start": 20,
     "end": 21,
-    "id": 135,
+    "id": 137,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1478,7 +1500,7 @@
     "extra": "",
     "start": 21,
     "end": 22.25,
-    "id": 136,
+    "id": 138,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1489,7 +1511,7 @@
     "extra": "",
     "start": 12,
     "end": 13,
-    "id": 137,
+    "id": 139,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1500,7 +1522,7 @@
     "extra": "",
     "start": 9,
     "end": 10,
-    "id": 138,
+    "id": 140,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1511,7 +1533,7 @@
     "extra": "",
     "start": 10,
     "end": 11,
-    "id": 139,
+    "id": 141,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1522,7 +1544,7 @@
     "extra": "",
     "start": 11,
     "end": 12,
-    "id": 140,
+    "id": 142,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1533,7 +1555,7 @@
     "extra": "",
     "start": 20,
     "end": 21,
-    "id": 141,
+    "id": 143,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1544,7 +1566,7 @@
     "extra": "",
     "start": 16,
     "end": 17.5,
-    "id": 142,
+    "id": 144,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1555,7 +1577,7 @@
     "extra": "",
     "start": 12,
     "end": 13,
-    "id": 143,
+    "id": 145,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1566,7 +1588,7 @@
     "extra": "",
     "start": 7,
     "end": 16,
-    "id": 144,
+    "id": 146,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1577,7 +1599,7 @@
     "extra": "",
     "start": 19,
     "end": 20,
-    "id": 145,
+    "id": 147,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1588,7 +1610,7 @@
     "extra": "",
     "start": 7,
     "end": 9,
-    "id": 146,
+    "id": 148,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1599,7 +1621,7 @@
     "extra": "",
     "start": 10,
     "end": 13,
-    "id": 147,
+    "id": 149,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1610,7 +1632,7 @@
     "extra": "",
     "start": 15,
     "end": 15.75,
-    "id": 148,
+    "id": 150,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1621,7 +1643,7 @@
     "extra": "",
     "start": 10.5,
     "end": 11.5,
-    "id": 149,
+    "id": 151,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1632,7 +1654,7 @@
     "extra": "",
     "start": 11.5,
     "end": 12.5,
-    "id": 150,
+    "id": 152,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1643,7 +1665,7 @@
     "extra": "",
     "start": 12.5,
     "end": 13.5,
-    "id": 151,
+    "id": 153,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1654,7 +1676,7 @@
     "extra": "",
     "start": 13.5,
     "end": 14.5,
-    "id": 152,
+    "id": 154,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1665,7 +1687,7 @@
     "extra": "",
     "start": 9,
     "end": 10,
-    "id": 153,
+    "id": 155,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1676,7 +1698,7 @@
     "extra": "",
     "start": 7,
     "end": 9,
-    "id": 154,
+    "id": 156,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1687,7 +1709,7 @@
     "extra": "",
     "start": 10,
     "end": 14,
-    "id": 155,
+    "id": 157,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1698,7 +1720,7 @@
     "extra": "",
     "start": 9,
     "end": 10,
-    "id": 156,
+    "id": 158,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1709,7 +1731,7 @@
     "extra": "",
     "start": 11,
     "end": 12,
-    "id": 157,
+    "id": 159,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1720,7 +1742,7 @@
     "extra": "",
     "start": 14.75,
     "end": 17,
-    "id": 158,
+    "id": 160,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1731,35 +1753,13 @@
     "extra": "",
     "start": 12,
     "end": 13,
-    "id": 159,
+    "id": 161,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
     "bad": "Het Marnix",
     "dag": "Vrijdag",
     "date": "2026-12-18",
-    "activity": "Aquajoggen",
-    "extra": "",
-    "start": 10,
-    "end": 11,
-    "id": 160,
-    "website": "https://hetmarnix.nl/schedule/tijden/"
-  },
-  {
-    "bad": "Het Marnix",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Banenzwemmen",
-    "extra": "",
-    "start": 11.75,
-    "end": 15.75,
-    "id": 161,
-    "website": "https://hetmarnix.nl/schedule/tijden/"
-  },
-  {
-    "bad": "Het Marnix",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
     "activity": "Aquajoggen",
     "extra": "",
     "start": 10,
@@ -1771,11 +1771,33 @@
     "bad": "Het Marnix",
     "dag": "Zaterdag",
     "date": "2026-12-19",
+    "activity": "Banenzwemmen",
+    "extra": "",
+    "start": 11.75,
+    "end": 15.75,
+    "id": 163,
+    "website": "https://hetmarnix.nl/schedule/tijden/"
+  },
+  {
+    "bad": "Het Marnix",
+    "dag": "Zaterdag",
+    "date": "2026-12-19",
+    "activity": "Aquajoggen",
+    "extra": "",
+    "start": 10,
+    "end": 11,
+    "id": 164,
+    "website": "https://hetmarnix.nl/schedule/tijden/"
+  },
+  {
+    "bad": "Het Marnix",
+    "dag": "Zaterdag",
+    "date": "2026-12-19",
     "activity": "Float Hiit (reserveren)",
     "extra": "",
     "start": 11,
     "end": 11.5,
-    "id": 163,
+    "id": 165,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1786,7 +1808,7 @@
     "extra": "",
     "start": 15.75,
     "end": 16.75,
-    "id": 164,
+    "id": 166,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1797,7 +1819,7 @@
     "extra": "",
     "start": 8.5,
     "end": 9.5,
-    "id": 165,
+    "id": 167,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1808,7 +1830,7 @@
     "extra": "",
     "start": 9,
     "end": 12,
-    "id": 166,
+    "id": 168,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1819,7 +1841,7 @@
     "extra": "",
     "start": 12,
     "end": 15,
-    "id": 167,
+    "id": 169,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1830,7 +1852,7 @@
     "extra": "",
     "start": 12,
     "end": 17,
-    "id": 168,
+    "id": 170,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1841,7 +1863,7 @@
     "extra": "",
     "start": 7,
     "end": 9,
-    "id": 169,
+    "id": 171,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1852,7 +1874,7 @@
     "extra": "",
     "start": 9,
     "end": 10,
-    "id": 170,
+    "id": 172,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1863,7 +1885,7 @@
     "extra": "",
     "start": 10,
     "end": 19,
-    "id": 171,
+    "id": 173,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1874,7 +1896,7 @@
     "extra": "",
     "start": 8,
     "end": 9,
-    "id": 172,
+    "id": 174,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1885,7 +1907,7 @@
     "extra": "",
     "start": 9,
     "end": 10,
-    "id": 173,
+    "id": 175,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1896,7 +1918,7 @@
     "extra": "",
     "start": 10,
     "end": 11,
-    "id": 174,
+    "id": 176,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1907,7 +1929,7 @@
     "extra": "",
     "start": 11,
     "end": 15,
-    "id": 175,
+    "id": 177,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1918,7 +1940,7 @@
     "extra": "",
     "start": 18,
     "end": 19,
-    "id": 176,
+    "id": 178,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1929,7 +1951,7 @@
     "extra": "",
     "start": 19,
     "end": 20,
-    "id": 177,
+    "id": 179,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1940,7 +1962,7 @@
     "extra": "",
     "start": 20,
     "end": 21,
-    "id": 178,
+    "id": 180,
     "website": "https://hetmarnix.nl/schedule/tijden/"
   },
   {
@@ -1952,7 +1974,7 @@
     "start": 12,
     "end": 13,
     "crowd": "Meestal druk",
-    "id": 179,
+    "id": 181,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -1964,7 +1986,7 @@
     "start": 15.5,
     "end": 21,
     "crowd": "Meestal redelijk rustig",
-    "id": 180,
+    "id": 182,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -1976,7 +1998,7 @@
     "start": 15.75,
     "end": 18.75,
     "crowd": "",
-    "id": 181,
+    "id": 183,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -1988,7 +2010,7 @@
     "start": 19,
     "end": 19.75,
     "crowd": "",
-    "id": 182,
+    "id": 184,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2000,7 +2022,7 @@
     "start": 8,
     "end": 13,
     "crowd": "Meestal redelijk rustig",
-    "id": 183,
+    "id": 185,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2012,7 +2034,7 @@
     "start": 9.5,
     "end": 10,
     "crowd": "Meestal redelijk rustig",
-    "id": 184,
+    "id": 186,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2024,7 +2046,7 @@
     "start": 10,
     "end": 10.5,
     "crowd": "Meestal redelijk rustig",
-    "id": 185,
+    "id": 187,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2036,7 +2058,7 @@
     "start": 10.5,
     "end": 11,
     "crowd": "Meestal redelijk rustig",
-    "id": 186,
+    "id": 188,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2048,7 +2070,7 @@
     "start": 11,
     "end": 12,
     "crowd": "Meestal redelijk rustig",
-    "id": 187,
+    "id": 189,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2060,7 +2082,7 @@
     "start": 11,
     "end": 11.5,
     "crowd": "",
-    "id": 188,
+    "id": 190,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2072,7 +2094,7 @@
     "start": 11.5,
     "end": 12,
     "crowd": "",
-    "id": 189,
+    "id": 191,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2084,7 +2106,7 @@
     "start": 15.5,
     "end": 18.75,
     "crowd": "Meestal redelijk rustig",
-    "id": 190,
+    "id": 192,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2096,7 +2118,7 @@
     "start": 15.75,
     "end": 18,
     "crowd": "",
-    "id": 191,
+    "id": 193,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2108,7 +2130,7 @@
     "start": 18,
     "end": 18.75,
     "crowd": "Meestal rustig",
-    "id": 192,
+    "id": 194,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2120,7 +2142,7 @@
     "start": 7.5,
     "end": 10,
     "crowd": "Meestal redelijk rustig",
-    "id": 193,
+    "id": 195,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2132,7 +2154,7 @@
     "start": 10,
     "end": 12,
     "crowd": "Meestal redelijk rustig",
-    "id": 194,
+    "id": 196,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2144,7 +2166,7 @@
     "start": 10,
     "end": 10.75,
     "crowd": "Meestal redelijk rustig",
-    "id": 195,
+    "id": 197,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2156,7 +2178,7 @@
     "start": 10.25,
     "end": 11,
     "crowd": "",
-    "id": 196,
+    "id": 198,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2168,7 +2190,7 @@
     "start": 11,
     "end": 11.75,
     "crowd": "",
-    "id": 197,
+    "id": 199,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2180,7 +2202,7 @@
     "start": 12,
     "end": 15,
     "crowd": "Meestal druk",
-    "id": 198,
+    "id": 200,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2192,7 +2214,7 @@
     "start": 13.5,
     "end": 18.25,
     "crowd": "",
-    "id": 199,
+    "id": 201,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2204,7 +2226,7 @@
     "start": 17.5,
     "end": 18.5,
     "crowd": "Meestal redelijk rustig",
-    "id": 200,
+    "id": 202,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2216,7 +2238,7 @@
     "start": 19.5,
     "end": 21,
     "crowd": "Meestal druk",
-    "id": 201,
+    "id": 203,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2228,7 +2250,7 @@
     "start": 8,
     "end": 13,
     "crowd": "Meestal redelijk rustig",
-    "id": 202,
+    "id": 204,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2240,7 +2262,7 @@
     "start": 9.5,
     "end": 10,
     "crowd": "Meestal redelijk rustig",
-    "id": 203,
+    "id": 205,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2252,7 +2274,7 @@
     "start": 10,
     "end": 10.5,
     "crowd": "Meestal redelijk rustig",
-    "id": 204,
+    "id": 206,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2264,7 +2286,7 @@
     "start": 10,
     "end": 11,
     "crowd": "",
-    "id": 205,
+    "id": 207,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2276,7 +2298,7 @@
     "start": 10.5,
     "end": 11,
     "crowd": "Meestal redelijk rustig",
-    "id": 206,
+    "id": 208,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2288,7 +2310,7 @@
     "start": 11,
     "end": 11.5,
     "crowd": "Meestal rustig",
-    "id": 207,
+    "id": 209,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2300,7 +2322,7 @@
     "start": 11,
     "end": 12,
     "crowd": "",
-    "id": 208,
+    "id": 210,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2312,7 +2334,7 @@
     "start": 11,
     "end": 12,
     "crowd": "Meestal redelijk rustig",
-    "id": 209,
+    "id": 211,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2324,7 +2346,7 @@
     "start": 15.5,
     "end": 18,
     "crowd": "Meestal redelijk rustig",
-    "id": 210,
+    "id": 212,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2336,7 +2358,7 @@
     "start": 15.75,
     "end": 18,
     "crowd": "",
-    "id": 211,
+    "id": 213,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2348,7 +2370,7 @@
     "start": 12,
     "end": 13,
     "crowd": "Meestal druk",
-    "id": 212,
+    "id": 214,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2360,7 +2382,7 @@
     "start": 15.5,
     "end": 20.5,
     "crowd": "Meestal redelijk rustig",
-    "id": 213,
+    "id": 215,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2372,7 +2394,7 @@
     "start": 15.75,
     "end": 18,
     "crowd": "",
-    "id": 214,
+    "id": 216,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2384,7 +2406,7 @@
     "start": 8.25,
     "end": 11.25,
     "crowd": "",
-    "id": 215,
+    "id": 217,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2396,7 +2418,7 @@
     "start": 9,
     "end": 10.5,
     "crowd": "Meestal druk",
-    "id": 216,
+    "id": 218,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2408,7 +2430,7 @@
     "start": 11.5,
     "end": 12.5,
     "crowd": "Meestal rustig",
-    "id": 217,
+    "id": 219,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2420,7 +2442,7 @@
     "start": 11.5,
     "end": 12.5,
     "crowd": "Meestal druk",
-    "id": 218,
+    "id": 220,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2432,7 +2454,7 @@
     "start": 8.5,
     "end": 9.75,
     "crowd": "",
-    "id": 219,
+    "id": 221,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2444,7 +2466,7 @@
     "start": 10,
     "end": 11,
     "crowd": "Meestal druk",
-    "id": 220,
+    "id": 222,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2456,7 +2478,7 @@
     "start": 11,
     "end": 13,
     "crowd": "Meestal druk",
-    "id": 221,
+    "id": 223,
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -2468,7 +2490,7 @@
     "start": 9,
     "end": 18,
     "crowd": "Meestal redelijk rustig",
-    "id": 222,
+    "id": 224,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2480,7 +2502,7 @@
     "start": 9,
     "end": 18,
     "crowd": "Meestal druk",
-    "id": 223,
+    "id": 225,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2492,7 +2514,7 @@
     "start": 12,
     "end": 13,
     "crowd": "Meestal redelijk rustig",
-    "id": 224,
+    "id": 226,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2504,7 +2526,7 @@
     "start": 15.75,
     "end": 18.75,
     "crowd": "Meestal druk",
-    "id": 225,
+    "id": 227,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2516,7 +2538,7 @@
     "start": 19,
     "end": 21,
     "crowd": "Meestal redelijk rustig",
-    "id": 226,
+    "id": 228,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2528,7 +2550,7 @@
     "start": 19.25,
     "end": 20,
     "crowd": "Meestal redelijk rustig",
-    "id": 227,
+    "id": 229,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2540,7 +2562,7 @@
     "start": 19.25,
     "end": 20,
     "crowd": "Meestal druk",
-    "id": 228,
+    "id": 230,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2552,7 +2574,7 @@
     "start": 20,
     "end": 20.75,
     "crowd": "Meestal redelijk rustig",
-    "id": 229,
+    "id": 231,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2564,7 +2586,7 @@
     "start": 7,
     "end": 11,
     "crowd": "Meestal redelijk rustig",
-    "id": 230,
+    "id": 232,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2576,7 +2598,7 @@
     "start": 9,
     "end": 9.75,
     "crowd": "Meestal redelijk rustig",
-    "id": 231,
+    "id": 233,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2588,7 +2610,7 @@
     "start": 9.75,
     "end": 10.5,
     "crowd": "Meestal redelijk rustig",
-    "id": 232,
+    "id": 234,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2600,7 +2622,7 @@
     "start": 10.5,
     "end": 11.25,
     "crowd": "Meestal redelijk rustig",
-    "id": 233,
+    "id": 235,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2612,7 +2634,7 @@
     "start": 11.25,
     "end": 12,
     "crowd": "Meestal redelijk rustig",
-    "id": 234,
+    "id": 236,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2624,7 +2646,7 @@
     "start": 12,
     "end": 18,
     "crowd": "Meestal redelijk rustig",
-    "id": 235,
+    "id": 237,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2636,7 +2658,7 @@
     "start": 12,
     "end": 18,
     "crowd": "Meestal druk",
-    "id": 236,
+    "id": 238,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2648,7 +2670,7 @@
     "start": 12,
     "end": 14,
     "crowd": "Meestal redelijk rustig",
-    "id": 237,
+    "id": 239,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2660,7 +2682,7 @@
     "start": 13,
     "end": 13.75,
     "crowd": "",
-    "id": 238,
+    "id": 240,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2672,7 +2694,7 @@
     "start": 13.75,
     "end": 14.5,
     "crowd": "",
-    "id": 239,
+    "id": 241,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2684,7 +2706,7 @@
     "start": 14,
     "end": 15,
     "crowd": "Meestal redelijk rustig",
-    "id": 240,
+    "id": 242,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2696,7 +2718,7 @@
     "start": 15.75,
     "end": 18.75,
     "crowd": "Meestal druk",
-    "id": 241,
+    "id": 243,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2708,7 +2730,7 @@
     "start": 18,
     "end": 18.75,
     "crowd": "",
-    "id": 242,
+    "id": 244,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2720,7 +2742,7 @@
     "start": 19.25,
     "end": 20,
     "crowd": "Meestal redelijk rustig",
-    "id": 243,
+    "id": 245,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2732,7 +2754,7 @@
     "start": 20.25,
     "end": 21,
     "crowd": "Meestal redelijk rustig",
-    "id": 244,
+    "id": 246,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2744,7 +2766,7 @@
     "start": 9,
     "end": 15.25,
     "crowd": "Meestal druk",
-    "id": 245,
+    "id": 247,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2756,7 +2778,7 @@
     "start": 9,
     "end": 15.25,
     "crowd": "Meestal redelijk rustig",
-    "id": 246,
+    "id": 248,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2768,7 +2790,7 @@
     "start": 12,
     "end": 13,
     "crowd": "Meestal redelijk rustig",
-    "id": 247,
+    "id": 249,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2780,7 +2802,7 @@
     "start": 13,
     "end": 18,
     "crowd": "Meestal druk",
-    "id": 248,
+    "id": 250,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2792,7 +2814,7 @@
     "start": 17.25,
     "end": 18,
     "crowd": "",
-    "id": 249,
+    "id": 251,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2804,7 +2826,7 @@
     "start": 19,
     "end": 21,
     "crowd": "Meestal redelijk rustig",
-    "id": 250,
+    "id": 252,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2816,7 +2838,7 @@
     "start": 19.25,
     "end": 20,
     "crowd": "Meestal druk",
-    "id": 251,
+    "id": 253,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2828,7 +2850,7 @@
     "start": 20.25,
     "end": 21,
     "crowd": "Meestal druk",
-    "id": 252,
+    "id": 254,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2840,7 +2862,7 @@
     "start": 7,
     "end": 11,
     "crowd": "Meestal redelijk rustig",
-    "id": 253,
+    "id": 255,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2852,7 +2874,7 @@
     "start": 9,
     "end": 9.75,
     "crowd": "Meestal redelijk rustig",
-    "id": 254,
+    "id": 256,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2864,7 +2886,7 @@
     "start": 9,
     "end": 20.5,
     "crowd": "Meestal redelijk rustig",
-    "id": 255,
+    "id": 257,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2876,7 +2898,7 @@
     "start": 9,
     "end": 20.5,
     "crowd": "",
-    "id": 256,
+    "id": 258,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2888,7 +2910,7 @@
     "start": 9.75,
     "end": 10.5,
     "crowd": "Meestal redelijk rustig",
-    "id": 257,
+    "id": 259,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2900,7 +2922,7 @@
     "start": 10.5,
     "end": 11.25,
     "crowd": "Meestal redelijk rustig",
-    "id": 258,
+    "id": 260,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2912,7 +2934,7 @@
     "start": 11.25,
     "end": 12,
     "crowd": "Meestal redelijk rustig",
-    "id": 259,
+    "id": 261,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2924,7 +2946,7 @@
     "start": 12,
     "end": 14,
     "crowd": "Meestal redelijk rustig",
-    "id": 260,
+    "id": 262,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2936,7 +2958,7 @@
     "start": 15.75,
     "end": 18.75,
     "crowd": "Meestal druk",
-    "id": 261,
+    "id": 263,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2948,7 +2970,7 @@
     "start": 18,
     "end": 18.75,
     "crowd": "",
-    "id": 262,
+    "id": 264,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2960,7 +2982,7 @@
     "start": 18.25,
     "end": 19,
     "crowd": "Meestal redelijk rustig",
-    "id": 263,
+    "id": 265,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2972,7 +2994,7 @@
     "start": 19,
     "end": 21,
     "crowd": "Meestal redelijk rustig",
-    "id": 264,
+    "id": 266,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2984,7 +3006,7 @@
     "start": 19.25,
     "end": 20,
     "crowd": "Meestal redelijk rustig",
-    "id": 265,
+    "id": 267,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -2996,7 +3018,7 @@
     "start": 9,
     "end": 14.75,
     "crowd": "Meestal druk",
-    "id": 266,
+    "id": 268,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3008,7 +3030,7 @@
     "start": 9,
     "end": 12,
     "crowd": "Meestal redelijk rustig",
-    "id": 267,
+    "id": 269,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3020,7 +3042,7 @@
     "start": 9,
     "end": 13,
     "crowd": "Meestal redelijk rustig",
-    "id": 268,
+    "id": 270,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3032,7 +3054,7 @@
     "start": 10.25,
     "end": 11,
     "crowd": "Meestal redelijk rustig",
-    "id": 269,
+    "id": 271,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3044,7 +3066,7 @@
     "start": 11.25,
     "end": 12,
     "crowd": "Meestal redelijk rustig",
-    "id": 270,
+    "id": 272,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3056,7 +3078,7 @@
     "start": 15.75,
     "end": 18.75,
     "crowd": "Meestal druk",
-    "id": 271,
+    "id": 273,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3068,7 +3090,7 @@
     "start": 18,
     "end": 18.75,
     "crowd": "",
-    "id": 272,
+    "id": 274,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3080,7 +3102,7 @@
     "start": 19.5,
     "end": 20.25,
     "crowd": "",
-    "id": 273,
+    "id": 275,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3092,7 +3114,7 @@
     "start": 20.25,
     "end": 21,
     "crowd": "",
-    "id": 274,
+    "id": 276,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3104,7 +3126,7 @@
     "start": 8.75,
     "end": 12,
     "crowd": "Meestal druk",
-    "id": 275,
+    "id": 277,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3116,7 +3138,7 @@
     "start": 12,
     "end": 13,
     "crowd": "Meestal redelijk rustig",
-    "id": 276,
+    "id": 278,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3128,7 +3150,7 @@
     "start": 13,
     "end": 13.75,
     "crowd": "",
-    "id": 277,
+    "id": 279,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3140,7 +3162,7 @@
     "start": 15,
     "end": 16,
     "crowd": "Meestal druk",
-    "id": 278,
+    "id": 280,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3152,7 +3174,7 @@
     "start": 16,
     "end": 17,
     "crowd": "Meestal druk",
-    "id": 279,
+    "id": 281,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3164,7 +3186,7 @@
     "start": 9,
     "end": 11,
     "crowd": "",
-    "id": 280,
+    "id": 282,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3176,7 +3198,7 @@
     "start": 9,
     "end": 11,
     "crowd": "Meestal redelijk rustig",
-    "id": 281,
+    "id": 283,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3188,7 +3210,7 @@
     "start": 9,
     "end": 9.75,
     "crowd": "",
-    "id": 282,
+    "id": 284,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3200,7 +3222,7 @@
     "start": 9.75,
     "end": 10.5,
     "crowd": "",
-    "id": 283,
+    "id": 285,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3212,7 +3234,7 @@
     "start": 10.5,
     "end": 11.25,
     "crowd": "",
-    "id": 284,
+    "id": 286,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3224,7 +3246,7 @@
     "start": 11,
     "end": 14,
     "crowd": "",
-    "id": 285,
+    "id": 287,
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
@@ -3236,30 +3258,8 @@
     "start": 11.25,
     "end": 12,
     "crowd": "Meestal redelijk rustig",
-    "id": 286,
-    "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
-  },
-  {
-    "bad": "Bijlmer Sportcentrum",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Banenzwemmen",
-    "extra": "Wedstrijdbad",
-    "start": 7.75,
-    "end": 8.75,
-    "id": 287,
-    "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost"
-  },
-  {
-    "bad": "Bijlmer Sportcentrum",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Zed & Sop Zwemles",
-    "extra": "regulier",
-    "start": 9,
-    "end": 14,
     "id": 288,
-    "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost"
+    "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/"
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -3659,46 +3659,13 @@
   },
   {
     "bad": "Sloterparkbad",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Banenzwemmen",
-    "extra": "Wedstrijdbad (25m x 8 banen)",
-    "start": 10.25,
-    "end": 12.25,
-    "id": 325,
-    "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
-  },
-  {
-    "bad": "Sloterparkbad",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Familiezwemmen",
-    "extra": "Recreatiebad. Tijdens het familiezwemmen moeten ongediplomeerde kinderen zwemvleugels dragen én worden begeleid door een meezwemmende volwassene (maximaal 2 ongediplomeerde kinderen per volwassene)",
-    "start": 13,
-    "end": 16,
-    "id": 326,
-    "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
-  },
-  {
-    "bad": "Sloterparkbad",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Zwemfeestje",
-    "extra": "Recreatiebad",
-    "start": 13,
-    "end": 16,
-    "id": 327,
-    "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
-  },
-  {
-    "bad": "Sloterparkbad",
     "dag": "Zondag",
     "date": "2026-12-20",
     "activity": "Banenzwemmen",
     "extra": "Wedstrijdbad (50m x 8 banen)",
     "start": 9,
     "end": 12,
-    "id": 328,
+    "id": 325,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3709,7 +3676,7 @@
     "extra": "Recreatiebad. Tijdens het familiezwemmen moeten ongediplomeerde kinderen zwemvleugels dragen én worden begeleid door een meezwemmende volwassene (maximaal 2 ongediplomeerde kinderen per volwassene)",
     "start": 10,
     "end": 16,
-    "id": 329,
+    "id": 326,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3720,7 +3687,7 @@
     "extra": "Recreatiebad",
     "start": 10,
     "end": 16,
-    "id": 330,
+    "id": 327,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3731,7 +3698,7 @@
     "extra": "Wedstrijdbad (50m x 7 banen)",
     "start": 7,
     "end": 8,
-    "id": 331,
+    "id": 328,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3742,7 +3709,7 @@
     "extra": "Recreatiebad",
     "start": 10,
     "end": 12,
-    "id": 332,
+    "id": 329,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3753,7 +3720,7 @@
     "extra": "Wedstrijdbad (10:15 - 12:15 uur 50m x 5 banen, 12:15 - 13:00 uur 50m x 8 banen)",
     "start": 10.25,
     "end": 13,
-    "id": 333,
+    "id": 330,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3764,7 +3731,7 @@
     "extra": "Ladies Only. Meer info? Mail naar sloterparkbad@optisport.nl",
     "start": 13.75,
     "end": 14.5,
-    "id": 334,
+    "id": 331,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3775,7 +3742,7 @@
     "extra": "Ladies Only. Meer info? Mail naar sloterparkbad@optisport.nl",
     "start": 14.5,
     "end": 15.25,
-    "id": 335,
+    "id": 332,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3786,7 +3753,7 @@
     "extra": "Regulier",
     "start": 16,
     "end": 16.75,
-    "id": 336,
+    "id": 333,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3797,7 +3764,7 @@
     "extra": "Regulier",
     "start": 16.75,
     "end": 17.5,
-    "id": 337,
+    "id": 334,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3808,7 +3775,7 @@
     "extra": "Recreatiebad. Let op; Ladies Only 18+",
     "start": 19,
     "end": 20.5,
-    "id": 338,
+    "id": 335,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3819,7 +3786,7 @@
     "extra": "Recreatiebad. Let op; Ladies Only 18+",
     "start": 20.5,
     "end": 22,
-    "id": 339,
+    "id": 336,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3830,7 +3797,7 @@
     "extra": "Wedstrijdbad (07:00 - 07:30 uur 50m x 5 banen, 07:30 - 08:00 uur 50m x 7 banen)",
     "start": 7,
     "end": 8,
-    "id": 340,
+    "id": 337,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3841,7 +3808,7 @@
     "extra": "Banenzwemmen (Geen muziek, zachte verlichting) Springkuil.",
     "start": 8,
     "end": 9,
-    "id": 341,
+    "id": 338,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3852,7 +3819,7 @@
     "extra": "Recreatiebad",
     "start": 10,
     "end": 12,
-    "id": 342,
+    "id": 339,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3863,7 +3830,7 @@
     "extra": "Wedstrijdbad (10:15 - 12:15 uur 50m x 5 banen, 12:15 - 13:00 uur 50m x 8 banen)",
     "start": 10.25,
     "end": 13,
-    "id": 343,
+    "id": 340,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3874,7 +3841,7 @@
     "extra": "Recreatiebad. Tijdens het familiezwemmen moeten ongediplomeerde kinderen zwemvleugels dragen én worden begeleid door een meezwemmende volwassene (maximaal 2 ongediplomeerde kinderen per volwassene)",
     "start": 14,
     "end": 18,
-    "id": 344,
+    "id": 341,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3885,7 +3852,7 @@
     "extra": "Recreatiebad. Let op; Ladies Only 12+",
     "start": 19,
     "end": 22,
-    "id": 345,
+    "id": 342,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3896,7 +3863,7 @@
     "extra": "Wedstrijdbad (25m ondiep x 8 banen)",
     "start": 20.5,
     "end": 21.5,
-    "id": 346,
+    "id": 343,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3907,7 +3874,7 @@
     "extra": "Wedstrijdbad (50m x 8 banen)",
     "start": 7,
     "end": 8,
-    "id": 347,
+    "id": 344,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3918,7 +3885,7 @@
     "extra": "Men Only. Meer info? Mail naar sloterparkbad@optisport.nl",
     "start": 9,
     "end": 9.75,
-    "id": 348,
+    "id": 345,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3929,7 +3896,7 @@
     "extra": "0 jaar - lopend, Recreatiebad",
     "start": 9,
     "end": 9.75,
-    "id": 349,
+    "id": 346,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3940,7 +3907,7 @@
     "extra": "lopend - 2 jaar, Recreatiebad",
     "start": 9.75,
     "end": 10.5,
-    "id": 350,
+    "id": 347,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3951,7 +3918,7 @@
     "extra": "Wedstrijdbad (10:15 - 12:15 uur 50m x 5 banen, 12:15 - 13:00 uur 50m x 8 banen)",
     "start": 10.25,
     "end": 13,
-    "id": 351,
+    "id": 348,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3962,7 +3929,7 @@
     "extra": "2 - 3 jaar, Recreatiebad",
     "start": 10.5,
     "end": 11.25,
-    "id": 352,
+    "id": 349,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3973,7 +3940,7 @@
     "extra": "3 - 4 jaar, Recreatiebad",
     "start": 11.25,
     "end": 12,
-    "id": 353,
+    "id": 350,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3984,7 +3951,7 @@
     "extra": "Regulier",
     "start": 13,
     "end": 13.75,
-    "id": 354,
+    "id": 351,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -3995,7 +3962,7 @@
     "extra": "Regulier",
     "start": 13.75,
     "end": 14.5,
-    "id": 355,
+    "id": 352,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4006,7 +3973,7 @@
     "extra": "Recreatiebad",
     "start": 14,
     "end": 18,
-    "id": 356,
+    "id": 353,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4017,7 +3984,7 @@
     "extra": "Recreatiebad. Tijdens het familiezwemmen moeten ongediplomeerde kinderen zwemvleugels dragen én worden begeleid door een meezwemmende volwassene (maximaal 2 ongediplomeerde kinderen per volwassene)",
     "start": 14,
     "end": 18,
-    "id": 357,
+    "id": 354,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4028,7 +3995,7 @@
     "extra": "Regulier",
     "start": 14.5,
     "end": 15.25,
-    "id": 358,
+    "id": 355,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4039,7 +4006,7 @@
     "extra": "Regulier",
     "start": 15.5,
     "end": 16.25,
-    "id": 359,
+    "id": 356,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4050,7 +4017,7 @@
     "extra": "Regulier",
     "start": 16.25,
     "end": 17,
-    "id": 360,
+    "id": 357,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4061,7 +4028,7 @@
     "extra": "Wedstrijdbad (25m ondiep x 8 banen)",
     "start": 20,
     "end": 21,
-    "id": 361,
+    "id": 358,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4072,7 +4039,7 @@
     "extra": "Wedstrijdbad (50m x 7 banen)",
     "start": 7,
     "end": 8,
-    "id": 362,
+    "id": 359,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4083,7 +4050,7 @@
     "extra": "Banenzwemmen (Geen muziek, zachte verlichting) Springkuil.",
     "start": 8,
     "end": 9,
-    "id": 363,
+    "id": 360,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4094,7 +4061,7 @@
     "extra": "Recreatiebad",
     "start": 10,
     "end": 12,
-    "id": 364,
+    "id": 361,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4105,7 +4072,7 @@
     "extra": "Wedstrijdbad (10:15 - 12:15 uur 50m x 5 banen, 12:15 - 13:00 uur 50m x 8 banen)",
     "start": 10.25,
     "end": 13,
-    "id": 365,
+    "id": 362,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4116,7 +4083,7 @@
     "extra": "Ladies Only. Meer info? Mail naar sloterparkbad@optisport.nl",
     "start": 10.75,
     "end": 11.5,
-    "id": 366,
+    "id": 363,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4127,7 +4094,7 @@
     "extra": "Ladies Only. Meer info? Mail naar sloterparkbad@optisport.nl",
     "start": 13.75,
     "end": 14.5,
-    "id": 367,
+    "id": 364,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4138,7 +4105,7 @@
     "extra": "Ladies Only. Meer info? Mail naar sloterparkbad@optisport.nl",
     "start": 14.5,
     "end": 15.25,
-    "id": 368,
+    "id": 365,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4149,7 +4116,7 @@
     "extra": "Regulier",
     "start": 16,
     "end": 16.75,
-    "id": 369,
+    "id": 366,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4160,7 +4127,7 @@
     "extra": "Regulier",
     "start": 16.75,
     "end": 17.5,
-    "id": 370,
+    "id": 367,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4171,7 +4138,7 @@
     "extra": "Wedstrijdbad (50m x 8 banen)",
     "start": 9,
     "end": 12,
-    "id": 371,
+    "id": 368,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4182,7 +4149,7 @@
     "extra": "Recreatiebad. Tijdens het familiezwemmen moeten ongediplomeerde kinderen zwemvleugels dragen én worden begeleid door een meezwemmende volwassene (maximaal 2 ongediplomeerde kinderen per volwassene)",
     "start": 10,
     "end": 16,
-    "id": 372,
+    "id": 369,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4193,7 +4160,7 @@
     "extra": "Recreatiebad",
     "start": 10,
     "end": 16,
-    "id": 373,
+    "id": 370,
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam"
   },
   {
@@ -4204,7 +4171,7 @@
     "extra": "vier banen alleen diep",
     "start": 9.5,
     "end": 10.5,
-    "id": 374,
+    "id": 371,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4215,7 +4182,7 @@
     "extra": "diep",
     "start": 10.5,
     "end": 12,
-    "id": 375,
+    "id": 372,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4226,7 +4193,7 @@
     "extra": "3 banen en ondiep alleen voor 14.00 uur en na 14.30 uur",
     "start": 12.5,
     "end": 15.25,
-    "id": 376,
+    "id": 373,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4237,7 +4204,7 @@
     "extra": "drie middelste banen",
     "start": 15.5,
     "end": 16.25,
-    "id": 377,
+    "id": 374,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4248,7 +4215,7 @@
     "extra": "vier banen",
     "start": 16.25,
     "end": 17,
-    "id": 378,
+    "id": 375,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4259,7 +4226,7 @@
     "extra": "twee middelste banen",
     "start": 17,
     "end": 17.5,
-    "id": 379,
+    "id": 376,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4270,7 +4237,7 @@
     "extra": "vier banen",
     "start": 17.5,
     "end": 18,
-    "id": 380,
+    "id": 377,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4281,7 +4248,7 @@
     "extra": "drie banen",
     "start": 20,
     "end": 21,
-    "id": 381,
+    "id": 378,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4292,7 +4259,7 @@
     "extra": "drie banen",
     "start": 7,
     "end": 8,
-    "id": 382,
+    "id": 379,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4303,7 +4270,7 @@
     "extra": "",
     "start": 8,
     "end": 8.75,
-    "id": 383,
+    "id": 380,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4314,7 +4281,7 @@
     "extra": "drie banen diep en ondiep",
     "start": 13.75,
     "end": 15.25,
-    "id": 384,
+    "id": 381,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4325,7 +4292,7 @@
     "extra": "één baan in het midden",
     "start": 15.5,
     "end": 16.25,
-    "id": 385,
+    "id": 382,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4336,7 +4303,7 @@
     "extra": "twee middelste banen",
     "start": 16.25,
     "end": 17.5,
-    "id": 386,
+    "id": 383,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4347,7 +4314,7 @@
     "extra": "vier banen",
     "start": 17.5,
     "end": 18,
-    "id": 387,
+    "id": 384,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4358,7 +4325,7 @@
     "extra": "vier banen",
     "start": 20,
     "end": 21.25,
-    "id": 388,
+    "id": 385,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4369,7 +4336,7 @@
     "extra": "",
     "start": 11,
     "end": 11.75,
-    "id": 389,
+    "id": 386,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4380,7 +4347,7 @@
     "extra": "vier banen",
     "start": 11.75,
     "end": 14,
-    "id": 390,
+    "id": 387,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4391,7 +4358,7 @@
     "extra": "vier banen",
     "start": 7,
     "end": 7.75,
-    "id": 391,
+    "id": 388,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4402,7 +4369,7 @@
     "extra": "",
     "start": 7.75,
     "end": 9,
-    "id": 392,
+    "id": 389,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4413,7 +4380,7 @@
     "extra": "vier banen",
     "start": 11,
     "end": 12,
-    "id": 393,
+    "id": 390,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4424,7 +4391,7 @@
     "extra": "drie banen diep en ondiep",
     "start": 12.5,
     "end": 15.25,
-    "id": 394,
+    "id": 391,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4435,7 +4402,7 @@
     "extra": "twee middelste banen",
     "start": 15.5,
     "end": 16.5,
-    "id": 395,
+    "id": 392,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4446,7 +4413,7 @@
     "extra": "één baan in het midden",
     "start": 16.5,
     "end": 17.25,
-    "id": 396,
+    "id": 393,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4457,7 +4424,7 @@
     "extra": "vier banen",
     "start": 20.25,
     "end": 22,
-    "id": 397,
+    "id": 394,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4468,7 +4435,7 @@
     "extra": "",
     "start": 8,
     "end": 12,
-    "id": 398,
+    "id": 395,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4479,7 +4446,7 @@
     "extra": "",
     "start": 12.5,
     "end": 13,
-    "id": 399,
+    "id": 396,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4490,7 +4457,7 @@
     "extra": "",
     "start": 12.5,
     "end": 14.75,
-    "id": 400,
+    "id": 397,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4501,7 +4468,7 @@
     "extra": "vier banen",
     "start": 13,
     "end": 13.75,
-    "id": 401,
+    "id": 398,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4512,7 +4479,7 @@
     "extra": "3 banen",
     "start": 13.75,
     "end": 15.25,
-    "id": 402,
+    "id": 399,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4523,7 +4490,7 @@
     "extra": "één baan in het midden",
     "start": 15.5,
     "end": 16.25,
-    "id": 403,
+    "id": 400,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4534,7 +4501,7 @@
     "extra": "twee middelste banen",
     "start": 16.25,
     "end": 17.25,
-    "id": 404,
+    "id": 401,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4545,7 +4512,7 @@
     "extra": "vier banen",
     "start": 17.25,
     "end": 18,
-    "id": 405,
+    "id": 402,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4556,7 +4523,7 @@
     "extra": "Let op: iedere laatste vrijdag van de maand discozwemmen en geen les of banenzwemmen",
     "start": 19.5,
     "end": 20.25,
-    "id": 406,
+    "id": 403,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4567,7 +4534,7 @@
     "extra": "vier banen  Let op iedere laatste vrijdag van de maand discozwemmen en geen les of banenzwemmen Let op: iedere laatste vrijdag van de maand discozwemmen en geen les of banenzwemmen",
     "start": 20.25,
     "end": 21.25,
-    "id": 407,
+    "id": 404,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4578,7 +4545,7 @@
     "extra": "drie banen",
     "start": 9,
     "end": 9.75,
-    "id": 408,
+    "id": 405,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4589,7 +4556,7 @@
     "extra": "vier banen",
     "start": 9.75,
     "end": 11.25,
-    "id": 409,
+    "id": 406,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4600,7 +4567,7 @@
     "extra": "twee middelste banen",
     "start": 11.25,
     "end": 11.5,
-    "id": 410,
+    "id": 407,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4611,7 +4578,7 @@
     "extra": "vier banen",
     "start": 11.5,
     "end": 12,
-    "id": 411,
+    "id": 408,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4622,7 +4589,7 @@
     "extra": "vier banen",
     "start": 9.75,
     "end": 10.5,
-    "id": 412,
+    "id": 409,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4633,7 +4600,7 @@
     "extra": "drie banen",
     "start": 10.5,
     "end": 11.25,
-    "id": 413,
+    "id": 410,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4644,7 +4611,7 @@
     "extra": "vier banen",
     "start": 11.25,
     "end": 13.25,
-    "id": 414,
+    "id": 411,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4655,7 +4622,7 @@
     "extra": "",
     "start": 12.25,
     "end": 15,
-    "id": 415,
+    "id": 412,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
   },
   {
@@ -4666,44 +4633,8 @@
     "extra": "vier banen",
     "start": 13.25,
     "end": 15,
-    "id": 416,
+    "id": 413,
     "website": "https://www.diemen.nl/zwembad/Openingstijden"
-  },
-  {
-    "bad": "De Meerkamp (Amstelveen)",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Zwemlessen – Doelgroepen-, Instructie- en Wedstrijdbad (Bad 2)",
-    "extra": "",
-    "start": 9,
-    "end": 13.25,
-    "crowd": "",
-    "id": 417,
-    "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
-  },
-  {
-    "bad": "De Meerkamp (Amstelveen)",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Familiezwemmen – Golfslagbad (Bad 2)",
-    "extra": "Familiezwemmen wil zeggen: jongeren onder de 18 jaar hebben alleen toegang met een zwemvaardige volwassene van 21 jaar of ouder.",
-    "start": 10,
-    "end": 17,
-    "crowd": "",
-    "id": 418,
-    "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
-  },
-  {
-    "bad": "De Meerkamp (Amstelveen)",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Banenzwemmen – Bad 1",
-    "extra": "",
-    "start": 10.5,
-    "end": 13.5,
-    "crowd": "",
-    "id": 419,
-    "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
   },
   {
     "bad": "De Meerkamp (Amstelveen)",
@@ -4714,7 +4645,7 @@
     "start": 9,
     "end": 13,
     "crowd": "",
-    "id": 420,
+    "id": 414,
     "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
   },
   {
@@ -4726,7 +4657,7 @@
     "start": 10,
     "end": 17,
     "crowd": "",
-    "id": 421,
+    "id": 415,
     "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
   },
   {
@@ -4738,7 +4669,7 @@
     "start": 8,
     "end": 12,
     "crowd": "",
-    "id": 422,
+    "id": 416,
     "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
   },
   {
@@ -4750,7 +4681,7 @@
     "start": 8.25,
     "end": 10.25,
     "crowd": "",
-    "id": 423,
+    "id": 417,
     "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
   },
   {
@@ -4762,7 +4693,7 @@
     "start": 10,
     "end": 17,
     "crowd": "",
-    "id": 424,
+    "id": 418,
     "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
   },
   {
@@ -4774,7 +4705,7 @@
     "start": 8,
     "end": 12,
     "crowd": "",
-    "id": 425,
+    "id": 419,
     "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
   },
   {
@@ -4786,7 +4717,7 @@
     "start": 10,
     "end": 16,
     "crowd": "",
-    "id": 426,
+    "id": 420,
     "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
   },
   {
@@ -4798,7 +4729,7 @@
     "start": 11,
     "end": 12,
     "crowd": "",
-    "id": 427,
+    "id": 421,
     "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
   },
   {
@@ -4810,7 +4741,7 @@
     "start": 8,
     "end": 12,
     "crowd": "",
-    "id": 428,
+    "id": 422,
     "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
   },
   {
@@ -4822,7 +4753,7 @@
     "start": 10,
     "end": 17,
     "crowd": "",
-    "id": 429,
+    "id": 423,
     "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
   },
   {
@@ -4834,7 +4765,7 @@
     "start": 8,
     "end": 12,
     "crowd": "",
-    "id": 430,
+    "id": 424,
     "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
   },
   {
@@ -4846,7 +4777,7 @@
     "start": 10,
     "end": 16,
     "crowd": "",
-    "id": 431,
+    "id": 425,
     "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
   },
   {
@@ -4858,19 +4789,32 @@
     "start": 11,
     "end": 12,
     "crowd": "",
-    "id": 432,
+    "id": 426,
     "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
   },
   {
-    "bad": "De Sporthoeve (Badhoevedorp)",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Banenzwemmen",
+    "bad": "De Meerkamp (Amstelveen)",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Banenzwemmen – Bad 1",
     "extra": "",
-    "start": 8,
-    "end": 10.8333,
-    "id": 433,
-    "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
+    "start": 9,
+    "end": 13,
+    "crowd": "",
+    "id": 427,
+    "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
+  },
+  {
+    "bad": "De Meerkamp (Amstelveen)",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Familiezwemmen – Alle baden (Bad 2 – Wedstrijd-, Instructie- en Doelgroepenbad sluiten om 16:00 uur)",
+    "extra": "Familiezwemmen wil zeggen: jongeren onder de 18 jaar hebben alleen toegang met een zwemvaardige volwassene van 21 jaar of ouder.",
+    "start": 10,
+    "end": 17,
+    "crowd": "",
+    "id": 428,
+    "website": "https://amstelveensport.nl/zwembad-de-meerkamp/"
   },
   {
     "bad": "De Sporthoeve (Badhoevedorp)",
@@ -4880,7 +4824,7 @@
     "extra": "",
     "start": 9,
     "end": 10.4167,
-    "id": 434,
+    "id": 429,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -4891,7 +4835,7 @@
     "extra": "",
     "start": 10.5,
     "end": 13.8333,
-    "id": 435,
+    "id": 430,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -4902,7 +4846,7 @@
     "extra": "",
     "start": 9.25,
     "end": 10.5,
-    "id": 436,
+    "id": 431,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -4913,7 +4857,7 @@
     "extra": "",
     "start": 11.5,
     "end": 13.8333,
-    "id": 437,
+    "id": 432,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -4924,7 +4868,7 @@
     "extra": "",
     "start": 10.5,
     "end": 11.5,
-    "id": 438,
+    "id": 433,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -4935,7 +4879,7 @@
     "extra": "",
     "start": 7,
     "end": 8.8333,
-    "id": 439,
+    "id": 434,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -4946,7 +4890,7 @@
     "extra": "",
     "start": 11.5,
     "end": 13.4167,
-    "id": 440,
+    "id": 435,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -4957,7 +4901,7 @@
     "extra": "",
     "start": 9,
     "end": 9.75,
-    "id": 441,
+    "id": 436,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -4968,7 +4912,7 @@
     "extra": "",
     "start": 10,
     "end": 10.75,
-    "id": 442,
+    "id": 437,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -4979,7 +4923,7 @@
     "extra": "",
     "start": 11,
     "end": 11.5,
-    "id": 443,
+    "id": 438,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -4990,7 +4934,7 @@
     "extra": "",
     "start": 12,
     "end": 13.4167,
-    "id": 444,
+    "id": 439,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -5001,7 +4945,7 @@
     "extra": "",
     "start": 20.75,
     "end": 21.8333,
-    "id": 445,
+    "id": 440,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -5012,7 +4956,7 @@
     "extra": "",
     "start": 20,
     "end": 20.75,
-    "id": 446,
+    "id": 441,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -5023,7 +4967,7 @@
     "extra": "",
     "start": 7,
     "end": 8.8333,
-    "id": 447,
+    "id": 442,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -5034,7 +4978,7 @@
     "extra": "",
     "start": 11.5,
     "end": 13.4167,
-    "id": 448,
+    "id": 443,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -5045,7 +4989,7 @@
     "extra": "",
     "start": 9,
     "end": 10.5,
-    "id": 449,
+    "id": 444,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -5056,7 +5000,7 @@
     "extra": "Alleen op woensdag volgens rooster",
     "start": 9,
     "end": 9.5,
-    "id": 450,
+    "id": 445,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -5067,7 +5011,7 @@
     "extra": "",
     "start": 12,
     "end": 13.4167,
-    "id": 451,
+    "id": 446,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -5078,7 +5022,7 @@
     "extra": "",
     "start": 20.75,
     "end": 21.8333,
-    "id": 452,
+    "id": 447,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -5089,7 +5033,7 @@
     "extra": "",
     "start": 20,
     "end": 20.75,
-    "id": 453,
+    "id": 448,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -5100,7 +5044,7 @@
     "extra": "",
     "start": 11.5,
     "end": 13.4167,
-    "id": 454,
+    "id": 449,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -5111,7 +5055,7 @@
     "extra": "",
     "start": 9,
     "end": 10.5,
-    "id": 455,
+    "id": 450,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -5122,7 +5066,7 @@
     "extra": "",
     "start": 9,
     "end": 9.75,
-    "id": 456,
+    "id": 451,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -5133,7 +5077,7 @@
     "extra": "",
     "start": 10,
     "end": 10.75,
-    "id": 457,
+    "id": 452,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -5144,7 +5088,7 @@
     "extra": "",
     "start": 11,
     "end": 11.5,
-    "id": 458,
+    "id": 453,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
@@ -5155,41 +5099,63 @@
     "extra": "",
     "start": 8,
     "end": 10.8333,
-    "id": 459,
+    "id": 454,
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
-    "bad": "De Waterlelie (Aalsmeer)",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
+    "bad": "De Sporthoeve (Badhoevedorp)",
+    "dag": "Zondag",
+    "date": "2026-12-27",
     "activity": "Banenzwemmen",
-    "extra": "Banenbad",
-    "start": 10,
-    "end": 12.5,
-    "id": 460,
-    "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
+    "extra": "",
+    "start": 9,
+    "end": 10.4167,
+    "id": 455,
+    "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
-    "bad": "De Waterlelie (Aalsmeer)",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Zwemles",
-    "extra": "Recreatiebad & instructiebad",
-    "start": 7.75,
-    "end": 12.5,
-    "id": 461,
-    "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
+    "bad": "De Sporthoeve (Badhoevedorp)",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Familiezwemmen",
+    "extra": "",
+    "start": 10.5,
+    "end": 13.8333,
+    "id": 456,
+    "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
-    "bad": "De Waterlelie (Aalsmeer)",
-    "dag": "Zaterdag",
-    "date": "2026-12-19",
-    "activity": "Recreatief zwemmen",
-    "extra": "Recreatiebad & instructiebad",
-    "start": 12.5,
-    "end": 14.5,
-    "id": 462,
-    "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
+    "bad": "De Sporthoeve (Badhoevedorp)",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Baby-Peuter vrijzwemmen",
+    "extra": "",
+    "start": 9.25,
+    "end": 10.5,
+    "id": 457,
+    "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
+  },
+  {
+    "bad": "De Sporthoeve (Badhoevedorp)",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Vrijzwemmen",
+    "extra": "",
+    "start": 11.5,
+    "end": 13.8333,
+    "id": 458,
+    "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
+  },
+  {
+    "bad": "De Sporthoeve (Badhoevedorp)",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Jip's oefenuur",
+    "extra": "",
+    "start": 10.5,
+    "end": 11.5,
+    "id": 459,
+    "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/"
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -5199,7 +5165,7 @@
     "extra": "Banenbad",
     "start": 10,
     "end": 13,
-    "id": 463,
+    "id": 460,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5210,7 +5176,7 @@
     "extra": "Recreatiebad",
     "start": 9,
     "end": 10,
-    "id": 464,
+    "id": 461,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5221,7 +5187,7 @@
     "extra": "Recreatiebad & instructiebad",
     "start": 10,
     "end": 13,
-    "id": 465,
+    "id": 462,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5232,7 +5198,7 @@
     "extra": "Banenbad",
     "start": 7,
     "end": 14,
-    "id": 466,
+    "id": 463,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5243,7 +5209,7 @@
     "extra": "Recreatiebad",
     "start": 11,
     "end": 13,
-    "id": 467,
+    "id": 464,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5254,7 +5220,7 @@
     "extra": "Banenbad",
     "start": 20,
     "end": 21.5,
-    "id": 468,
+    "id": 465,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5265,7 +5231,7 @@
     "extra": "Recreatiebad",
     "start": 19.75,
     "end": 20.5,
-    "id": 469,
+    "id": 466,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5276,7 +5242,7 @@
     "extra": "Recreatiebad",
     "start": 9,
     "end": 11,
-    "id": 470,
+    "id": 467,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5287,7 +5253,7 @@
     "extra": "Alle baden",
     "start": 15,
     "end": 18,
-    "id": 471,
+    "id": 468,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5298,7 +5264,7 @@
     "extra": "Instructiebad",
     "start": 9,
     "end": 9.5,
-    "id": 472,
+    "id": 469,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5309,7 +5275,7 @@
     "extra": "Instructiebad",
     "start": 9.5,
     "end": 10.25,
-    "id": 473,
+    "id": 470,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5320,7 +5286,7 @@
     "extra": "Instructiebad",
     "start": 10.25,
     "end": 11,
-    "id": 474,
+    "id": 471,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5331,7 +5297,7 @@
     "extra": "Banenbad",
     "start": 7,
     "end": 14,
-    "id": 475,
+    "id": 472,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5342,7 +5308,7 @@
     "extra": "Recreatiebad",
     "start": 11,
     "end": 13,
-    "id": 476,
+    "id": 473,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5353,7 +5319,7 @@
     "extra": "Banenbad",
     "start": 20,
     "end": 21.5,
-    "id": 477,
+    "id": 474,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5364,7 +5330,7 @@
     "extra": "Recreatiebad",
     "start": 19,
     "end": 19.75,
-    "id": 478,
+    "id": 475,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5375,7 +5341,7 @@
     "extra": "Recreatiebad",
     "start": 19.75,
     "end": 20.5,
-    "id": 479,
+    "id": 476,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5386,7 +5352,7 @@
     "extra": "Recreatiebad",
     "start": 20.5,
     "end": 21.25,
-    "id": 480,
+    "id": 477,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5397,7 +5363,7 @@
     "extra": "Recreatiebad",
     "start": 21.25,
     "end": 22,
-    "id": 481,
+    "id": 478,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5408,7 +5374,7 @@
     "extra": "Recreatiebad",
     "start": 9,
     "end": 11,
-    "id": 482,
+    "id": 479,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5419,7 +5385,7 @@
     "extra": "Alle baden",
     "start": 15,
     "end": 18,
-    "id": 483,
+    "id": 480,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5430,7 +5396,7 @@
     "extra": "Instructiebad",
     "start": 9,
     "end": 9.5,
-    "id": 484,
+    "id": 481,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5441,7 +5407,7 @@
     "extra": "Instructiebad",
     "start": 9.5,
     "end": 10.25,
-    "id": 485,
+    "id": 482,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5452,7 +5418,7 @@
     "extra": "Instructiebad",
     "start": 10.25,
     "end": 11,
-    "id": 486,
+    "id": 483,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5463,7 +5429,7 @@
     "extra": "Banenbad",
     "start": 7,
     "end": 14,
-    "id": 487,
+    "id": 484,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5474,7 +5440,7 @@
     "extra": "Banenbad",
     "start": 20,
     "end": 21.5,
-    "id": 488,
+    "id": 485,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5485,7 +5451,7 @@
     "extra": "Recreatiebad",
     "start": 20.25,
     "end": 21,
-    "id": 489,
+    "id": 486,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5496,7 +5462,7 @@
     "extra": "Alle baden",
     "start": 15,
     "end": 18,
-    "id": 490,
+    "id": 487,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5507,7 +5473,7 @@
     "extra": "Banenbad",
     "start": 7,
     "end": 14,
-    "id": 491,
+    "id": 488,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5518,7 +5484,7 @@
     "extra": "Recreatiebad",
     "start": 11,
     "end": 13,
-    "id": 492,
+    "id": 489,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5529,7 +5495,7 @@
     "extra": "Banenbad",
     "start": 20,
     "end": 21.5,
-    "id": 493,
+    "id": 490,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5540,7 +5506,7 @@
     "extra": "Recreatiebad",
     "start": 20.75,
     "end": 21.5,
-    "id": 494,
+    "id": 491,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5551,7 +5517,7 @@
     "extra": "Recreatiebad",
     "start": 14,
     "end": 14.75,
-    "id": 495,
+    "id": 492,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5562,7 +5528,7 @@
     "extra": "Recreatiebad",
     "start": 19.75,
     "end": 20.5,
-    "id": 496,
+    "id": 493,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5573,7 +5539,7 @@
     "extra": "Recreatiebad",
     "start": 9,
     "end": 11,
-    "id": 497,
+    "id": 494,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5584,7 +5550,7 @@
     "extra": "Alle baden",
     "start": 15,
     "end": 18,
-    "id": 498,
+    "id": 495,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5595,7 +5561,7 @@
     "extra": "Instructiebad",
     "start": 9,
     "end": 9.5,
-    "id": 499,
+    "id": 496,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5606,7 +5572,7 @@
     "extra": "Instructiebad",
     "start": 9.5,
     "end": 10.25,
-    "id": 500,
+    "id": 497,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5617,7 +5583,7 @@
     "extra": "Instructiebad",
     "start": 10.25,
     "end": 11,
-    "id": 501,
+    "id": 498,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5628,7 +5594,7 @@
     "extra": "Banenbad",
     "start": 7,
     "end": 14,
-    "id": 502,
+    "id": 499,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5639,7 +5605,7 @@
     "extra": "Recreatiebad",
     "start": 11,
     "end": 13,
-    "id": 503,
+    "id": 500,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5650,7 +5616,7 @@
     "extra": "Recreatiebad",
     "start": 9,
     "end": 9.75,
-    "id": 504,
+    "id": 501,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5661,7 +5627,7 @@
     "extra": "Alle baden",
     "start": 14,
     "end": 18,
-    "id": 505,
+    "id": 502,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5672,7 +5638,7 @@
     "extra": "Recreatiebad & instructiebad",
     "start": 13.25,
     "end": 14,
-    "id": 506,
+    "id": 503,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5683,7 +5649,7 @@
     "extra": "Instructiebad",
     "start": 9,
     "end": 9.5,
-    "id": 507,
+    "id": 504,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5694,7 +5660,7 @@
     "extra": "Instructiebad",
     "start": 9.5,
     "end": 10.25,
-    "id": 508,
+    "id": 505,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5705,7 +5671,7 @@
     "extra": "Instructiebad",
     "start": 10.25,
     "end": 11,
-    "id": 509,
+    "id": 506,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5716,7 +5682,7 @@
     "extra": "Banenbad",
     "start": 10,
     "end": 12.5,
-    "id": 510,
+    "id": 507,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5727,7 +5693,7 @@
     "extra": "Recreatiebad & instructiebad",
     "start": 7.75,
     "end": 12.5,
-    "id": 511,
+    "id": 508,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   },
   {
@@ -5738,6 +5704,39 @@
     "extra": "Recreatiebad & instructiebad",
     "start": 12.5,
     "end": 14.5,
+    "id": 509,
+    "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
+  },
+  {
+    "bad": "De Waterlelie (Aalsmeer)",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Banenzwemmen",
+    "extra": "Banenbad",
+    "start": 10,
+    "end": 13,
+    "id": 510,
+    "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
+  },
+  {
+    "bad": "De Waterlelie (Aalsmeer)",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Oefenuurtje",
+    "extra": "Recreatiebad",
+    "start": 9,
+    "end": 10,
+    "id": 511,
+    "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
+  },
+  {
+    "bad": "De Waterlelie (Aalsmeer)",
+    "dag": "Zondag",
+    "date": "2026-12-27",
+    "activity": "Recreatief zwemmen",
+    "extra": "Recreatiebad & instructiebad",
+    "start": 10,
+    "end": 13,
     "id": 512,
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie"
   }
