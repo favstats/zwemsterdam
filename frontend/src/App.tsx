@@ -602,7 +602,7 @@ const WaveXXXLogo: React.FC<{ size?: 'sm' | 'md' | 'lg' }> = ({ size = 'md' }) =
 // ============================================================================
 
 const LoadingSkeleton: React.FC = () => (
-  <div className="bg-base-100 rounded-2xl p-6 shadow-lg border border-base-200">
+  <div className="bg-white rounded-2xl p-6 shadow-lg border border-slate-200">
     <div className="space-y-4">
       <div className="flex gap-4 mb-6">
         <div className="skeleton-loading h-10 w-36 rounded-xl" />
@@ -1018,9 +1018,20 @@ interface DayPillsProps {
   onSelectDay: (day: string) => void;
   selectedWeek: 'this' | 'next';
   availableDates: string[];
+  onlyOpenNow: boolean;
+  openNowCount: number;
+  onToggleOpenNow: () => void;
 }
 
-const DayPills: React.FC<DayPillsProps> = ({ selectedDay, onSelectDay, selectedWeek, availableDates }) => {
+const DayPills: React.FC<DayPillsProps> = ({
+  selectedDay,
+  onSelectDay,
+  selectedWeek,
+  availableDates,
+  onlyOpenNow,
+  openNowCount,
+  onToggleOpenNow,
+}) => {
   const orderedDays = ['Maandag', 'Dinsdag', 'Woensdag', 'Donderdag', 'Vrijdag', 'Zaterdag', 'Zondag'];
   const weekOffset = selectedWeek === 'this' ? 0 : 1;
   const todayStr = formatDateISO(new Date());
@@ -1028,18 +1039,39 @@ const DayPills: React.FC<DayPillsProps> = ({ selectedDay, onSelectDay, selectedW
 
   return (
     <div className="flex flex-wrap gap-1.5 sm:gap-2">
+      {(openNowCount > 0 || onlyOpenNow) && (
+        <button
+          type="button"
+          onClick={onToggleOpenNow}
+          className={`day-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all border ${
+            onlyOpenNow
+              ? 'bg-emerald-600 text-white border-emerald-600 shadow-sm'
+              : 'bg-emerald-50 text-emerald-800 border-emerald-300 hover:bg-emerald-100'
+          }`}
+          title="Toon alleen zwembaden die op dit moment open zijn"
+        >
+          <span className="flex items-center gap-1.5">
+            <span className={`w-2 h-2 rounded-full animate-pulse ${onlyOpenNow ? 'bg-white' : 'bg-emerald-500'}`} />
+            Nu open
+            <span className={`text-[11px] font-bold ${onlyOpenNow ? 'text-emerald-100' : 'text-emerald-700'}`}>
+              ({openNowCount})
+            </span>
+          </span>
+        </button>
+      )}
+
       {isTodayInSelectedWeek && (
         <button
           type="button"
           onClick={() => onSelectDay('Today')}
           className={`day-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all border ${
-            selectedDay === 'Today'
+            selectedDay === 'Today' && !onlyOpenNow
               ? 'bg-[#C8102E] text-white border-[#C8102E] active shadow-sm'
               : 'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200'
           }`}
         >
           <span className="flex items-center gap-1.5">
-            <span className={`w-2 h-2 rounded-full animate-pulse ${selectedDay === 'Today' ? 'bg-white' : 'bg-[#C8102E]'}`} />
+            <span className={`w-2 h-2 rounded-full animate-pulse ${selectedDay === 'Today' && !onlyOpenNow ? 'bg-white' : 'bg-[#C8102E]'}`} />
             Vandaag
           </span>
         </button>
@@ -1049,7 +1081,7 @@ const DayPills: React.FC<DayPillsProps> = ({ selectedDay, onSelectDay, selectedW
         type="button"
         onClick={() => onSelectDay('All Days')}
         className={`day-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all border ${
-          selectedDay === 'All Days'
+          selectedDay === 'All Days' && !onlyOpenNow
             ? 'bg-[#0077B6] text-white border-[#0077B6] shadow-sm'
             : 'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200'
         }`}
@@ -1062,7 +1094,7 @@ const DayPills: React.FC<DayPillsProps> = ({ selectedDay, onSelectDay, selectedW
         const dateStr = formatDateISO(dayDate);
         const isToday = dateStr === todayStr;
         const hasData = availableDates.includes(dateStr);
-        const isSelected = selectedDay === dateStr || (selectedDay === 'Today' && isToday);
+        const isSelected = !onlyOpenNow && (selectedDay === dateStr || (selectedDay === 'Today' && isToday));
 
         return (
           <button
@@ -1073,7 +1105,7 @@ const DayPills: React.FC<DayPillsProps> = ({ selectedDay, onSelectDay, selectedW
             className={`day-pill px-3 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all relative flex items-center gap-1 border ${
               isSelected && selectedDay !== 'Today'
                 ? 'bg-[#0077B6] text-white border-[#0077B6] shadow-sm'
-                : isToday && selectedDay === 'Today'
+                : isToday && selectedDay === 'Today' && !onlyOpenNow
                   ? 'bg-red-50 text-[#C8102E] border-red-200'
                   : hasData
                     ? 'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200'
@@ -1308,7 +1340,7 @@ const Tooltip: React.FC<TooltipProps> = ({ session, x, y, poolColor }) => {
 
   return (
     <div
-      className="fixed z-50 bg-base-100 rounded-2xl shadow-2xl p-4 w-72 pointer-events-none border border-base-200 border-l-4 fade-in"
+      className="fixed z-50 bg-white rounded-2xl shadow-2xl p-4 w-72 pointer-events-none border border-slate-200 border-l-4 fade-in"
       style={{
         left: clampedLeft,
         top: clampedTop,
@@ -1316,16 +1348,16 @@ const Tooltip: React.FC<TooltipProps> = ({ session, x, y, poolColor }) => {
       }}
     >
       <div className="flex items-start justify-between gap-2 mb-2">
-        <div className="font-bold text-base leading-tight flex items-center gap-1.5 flex-wrap">
+        <div className="font-bold text-base leading-tight text-slate-900 flex items-center gap-1.5 flex-wrap">
           {session.bad}
-          {isClosed && <span className="badge badge-ghost badge-xs">Gesloten</span>}
-          {isOther && <span className="badge badge-ghost badge-xs">Overig</span>}
+          {isClosed && <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[10px] font-semibold">Gesloten</span>}
+          {isOther && <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[10px] font-semibold">Overig</span>}
         </div>
-        {isNow && <span className="badge badge-success badge-sm nu-open-badge flex-shrink-0">Nu open</span>}
+        {isNow && <span className="px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-bold nu-open-badge flex-shrink-0">Nu open</span>}
       </div>
 
       <div className="space-y-1.5 text-sm">
-        <div className="flex items-center gap-2 text-base-content/70 text-xs">
+        <div className="flex items-center gap-2 text-slate-500 text-xs">
           <Calendar size={13} />
           <span className="font-medium">
             {session.date ? formatDateLabelFromISO(session.date) : session.dag}
@@ -1334,25 +1366,25 @@ const Tooltip: React.FC<TooltipProps> = ({ session, x, y, poolColor }) => {
 
         {!isClosed && (
           <div className="flex items-center gap-2">
-            <Clock size={14} className="text-primary" />
-            <span className="font-bold text-primary">
+            <Clock size={14} className="text-[#C8102E]" />
+            <span className="font-bold text-[#C8102E]">
               {formatTime(session.start)} - {formatTime(session.end)}
             </span>
           </div>
         )}
 
-        <div className="pt-2 border-t border-base-200">
-          <p className="font-bold text-sm">{session.activity}</p>
+        <div className="pt-2 border-t border-slate-200">
+          <p className="font-bold text-sm text-slate-900">{session.activity}</p>
           <CrowdIndicator crowd={session.crowd} />
           {session.extra && (
-            <div className={`mt-2 text-xs p-2 rounded-lg ${hasNote ? 'bg-warning/20 text-warning-content' : 'bg-base-200/80'}`}>
-              {hasNote && <AlertTriangle size={12} className="inline mr-1 text-warning" />}
+            <div className={`mt-2 text-xs p-2 rounded-lg ${hasNote ? 'bg-amber-50 border border-amber-200 text-amber-950' : 'bg-slate-100 text-slate-700'}`}>
+              {hasNote && <AlertTriangle size={12} className="inline mr-1 text-amber-600" />}
               <span>{session.extra}</span>
             </div>
           )}
         </div>
 
-        <div className="pt-1 text-[11px] text-accent font-semibold">
+        <div className="pt-1 text-[11px] text-[#0891B2] font-semibold">
           Klik voor details &amp; website →
         </div>
       </div>
@@ -1397,16 +1429,16 @@ const SessionModal: React.FC<SessionModalProps> = ({ session, poolColor, poolNot
         style={{ borderLeftColor: poolColor }}
         onClick={e => e.stopPropagation()}
       >
-        <div className="p-5 pb-4 border-b border-base-200">
+        <div className="p-5 pb-4 border-b border-slate-200">
           <div className="flex items-start justify-between gap-4">
             <div>
-              <h2 className="text-xl font-black text-base-content flex items-center gap-2">
+              <h2 className="text-xl font-black text-slate-900 flex items-center gap-2">
                 {session.bad}
                 <a
                   href={getPoolMapLink(session.bad)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-base-content/40 hover:text-primary transition-colors"
+                  className="text-slate-400 hover:text-[#C8102E] transition-colors"
                   title="Open in Google Maps"
                 >
                   <MapPin size={17} />
@@ -1428,23 +1460,23 @@ const SessionModal: React.FC<SessionModalProps> = ({ session, poolColor, poolNot
 
         <div className="p-5 space-y-3.5">
           {!isClosed && (
-            <div className="flex items-center gap-3 p-3.5 bg-primary/10 rounded-xl">
-              <Clock size={22} className="text-primary flex-shrink-0" />
+            <div className="flex items-center gap-3 p-3.5 bg-red-50 border border-red-100 rounded-xl">
+              <Clock size={22} className="text-[#C8102E] flex-shrink-0" />
               <div>
-                <p className="text-xs text-base-content/60 font-medium">Tijdstip</p>
-                <p className="text-lg font-bold text-primary">
+                <p className="text-xs text-slate-500 font-medium">Tijdstip</p>
+                <p className="text-lg font-bold text-[#C8102E]">
                   {formatTime(session.start)} - {formatTime(session.end)}
                 </p>
               </div>
             </div>
           )}
 
-          <div className="p-3.5 bg-base-200/60 rounded-xl">
-            <p className="text-xs text-base-content/60 font-medium mb-1">Activiteit</p>
-            <p className="text-base font-bold">{session.activity}</p>
+          <div className="p-3.5 bg-slate-50 border border-slate-200/80 rounded-xl">
+            <p className="text-xs text-slate-500 font-medium mb-1">Activiteit</p>
+            <p className="text-base font-bold text-slate-900">{session.activity}</p>
             <CrowdIndicator crowd={session.crowd} />
             {session.extra && (
-              <p className="text-sm text-base-content/75 mt-2 leading-relaxed">{session.extra}</p>
+              <p className="text-sm text-slate-600 mt-2 leading-relaxed">{session.extra}</p>
             )}
           </div>
 
@@ -1460,7 +1492,7 @@ const SessionModal: React.FC<SessionModalProps> = ({ session, poolColor, poolNot
                   href={poolNotice.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-secondary font-semibold hover:underline pt-0.5"
+                  className="inline-flex items-center gap-1 text-[#0077B6] font-semibold hover:underline pt-0.5"
                 >
                   Bekijk melding <ExternalLink size={11} />
                 </a>
@@ -1468,9 +1500,9 @@ const SessionModal: React.FC<SessionModalProps> = ({ session, poolColor, poolNot
             </div>
           )}
 
-          <div className="flex items-start gap-2.5 p-3 bg-warning/10 rounded-xl text-xs">
-            <AlertTriangle size={16} className="text-warning flex-shrink-0 mt-0.5" />
-            <p className="text-base-content/70">
+          <div className="flex items-start gap-2.5 p-3 bg-amber-50/70 border border-amber-200/70 rounded-xl text-xs">
+            <AlertTriangle size={16} className="text-amber-600 flex-shrink-0 mt-0.5" />
+            <p className="text-slate-600">
               Controleer altijd de officiële website voor last-minute wijzigingen. Zwemsterdam is geen officiële bron.
             </p>
           </div>
@@ -1480,7 +1512,7 @@ const SessionModal: React.FC<SessionModalProps> = ({ session, poolColor, poolNot
               href={website}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn btn-primary btn-sm sm:btn-md flex-1 gap-2"
+              className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#C8102E] hover:bg-[#a60d26] text-white font-semibold text-sm flex-1 shadow-sm transition-colors"
             >
               <ExternalLink size={16} />
               Officiële website
@@ -1489,7 +1521,7 @@ const SessionModal: React.FC<SessionModalProps> = ({ session, poolColor, poolNot
               href={getPoolMapLink(session.bad)}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn btn-outline btn-sm sm:btn-md flex-1 gap-2"
+              className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 text-slate-700 border border-slate-300 font-semibold text-sm flex-1 transition-colors"
             >
               <MapPin size={16} />
               Google Maps
@@ -1531,18 +1563,18 @@ const AboutModal: React.FC<AboutModalProps> = ({ metadata, onClose }) => {
         className="bg-white rounded-2xl shadow-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto"
         onClick={e => e.stopPropagation()}
       >
-        <div className="sticky top-0 bg-base-100 p-5 pb-4 border-b border-base-200 z-10">
+        <div className="sticky top-0 bg-white p-5 pb-4 border-b border-slate-200 z-10">
           <div className="flex items-start justify-between gap-4">
             <div className="flex items-center gap-3">
-              <div className="p-2 bg-secondary/10 rounded-xl">
-                <Info size={22} className="text-secondary" />
+              <div className="p-2 bg-sky-100 rounded-xl">
+                <Info size={22} className="text-[#0077B6]" />
               </div>
               <div>
-                <h2 className="text-xl font-black text-base-content">Over Zwemsterdam</h2>
-                <p className="text-xs text-base-content/60">Data &amp; Bronnen</p>
+                <h2 className="text-xl font-black text-slate-900">Over Zwemsterdam</h2>
+                <p className="text-xs text-slate-500">Data &amp; Bronnen</p>
               </div>
             </div>
-            <button type="button" onClick={onClose} className="btn btn-ghost btn-sm btn-circle" aria-label="Sluiten">
+            <button type="button" onClick={onClose} className="p-1.5 rounded-full hover:bg-slate-100 text-slate-500 hover:text-slate-800 transition-colors" aria-label="Sluiten">
               <X size={20} />
             </button>
           </div>
@@ -1550,35 +1582,35 @@ const AboutModal: React.FC<AboutModalProps> = ({ metadata, onClose }) => {
 
         <div className="p-5 space-y-5">
           {metadata && (
-            <div className="p-4 bg-accent/10 rounded-xl">
+            <div className="p-4 bg-cyan-50 border border-cyan-200/80 rounded-xl">
               <div className="flex items-center gap-2 mb-1">
-                <Database size={16} className="text-accent" />
-                <span className="font-bold text-sm text-accent">Laatste update</span>
+                <Database size={16} className="text-[#0891B2]" />
+                <span className="font-bold text-sm text-[#0891B2]">Laatste update</span>
               </div>
-              <p className="text-base font-bold">{formatLastUpdated(metadata.lastUpdated)}</p>
-              <p className="text-xs text-base-content/65 mt-0.5">
+              <p className="text-base font-bold text-slate-900">{formatLastUpdated(metadata.lastUpdated)}</p>
+              <p className="text-xs text-slate-600 mt-0.5">
                 {metadata.totalSessions} zwemtijden van {metadata.pools.length} actieve zwembaden (van {ALL_KNOWN_POOLS.length} ondersteunde zwembaden)
               </p>
             </div>
           )}
 
           <div>
-            <h3 className="font-bold text-base mb-2.5 flex items-center gap-2">
-              <ExternalLink size={16} className="text-primary" />
+            <h3 className="font-bold text-base mb-2.5 flex items-center gap-2 text-slate-900">
+              <ExternalLink size={16} className="text-[#C8102E]" />
               Databronnen
             </h3>
             <div className="space-y-2.5">
               {metadata?.dataSources.map((source, idx) => {
                 const sourcePools = Array.isArray(source.pools) ? source.pools : [source.pools];
                 return (
-                  <div key={idx} className="p-3.5 border border-base-300 rounded-xl hover:bg-slate-50 transition-colors">
+                  <div key={idx} className="p-3.5 border border-slate-200 rounded-xl hover:bg-slate-50 transition-colors">
                     <div className="flex items-start justify-between gap-2">
                       <div>
-                        <h4 className="font-bold text-sm">{source.name}</h4>
-                        <p className="text-xs text-base-content/60">{source.description}</p>
+                        <h4 className="font-bold text-sm text-slate-900">{source.name}</h4>
+                        <p className="text-xs text-slate-500">{source.description}</p>
                         <div className="flex flex-wrap gap-1 mt-2">
                           {sourcePools.map(pool => (
-                            <span key={pool} className="badge badge-ghost badge-xs">{pool}</span>
+                            <span key={pool} className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 text-[11px] font-medium">{pool}</span>
                           ))}
                         </div>
                       </div>
@@ -1586,7 +1618,7 @@ const AboutModal: React.FC<AboutModalProps> = ({ metadata, onClose }) => {
                         href={source.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="btn btn-ghost btn-xs btn-circle flex-shrink-0"
+                        className="p-1.5 rounded-lg text-slate-400 hover:text-[#0077B6] hover:bg-sky-50 flex-shrink-0 transition-colors"
                         title={`Bezoek ${source.name}`}
                       >
                         <ExternalLink size={14} />
@@ -1598,14 +1630,14 @@ const AboutModal: React.FC<AboutModalProps> = ({ metadata, onClose }) => {
             </div>
           </div>
 
-          <div className="p-4 bg-warning/10 rounded-xl">
+          <div className="p-4 bg-amber-50 border border-amber-200/80 rounded-xl">
             <div className="flex items-start gap-3">
-              <AlertTriangle size={20} className="text-warning flex-shrink-0 mt-0.5" />
+              <AlertTriangle size={20} className="text-amber-600 flex-shrink-0 mt-0.5" />
               <div>
-                <h4 className="font-bold text-sm text-warning mb-1">Belangrijke disclaimer</h4>
-                <p className="text-xs text-base-content/75 leading-relaxed">
+                <h4 className="font-bold text-sm text-amber-900 mb-1">Belangrijke disclaimer</h4>
+                <p className="text-xs text-amber-950/80 leading-relaxed">
                   Zwemsterdam is een onofficieel hulpmiddel dat openbare data van diverse zwembaden verzamelt.{' '}
-                  <strong className="text-base-content">Dit is geen officiële bron.</strong> Zwemtijden kunnen wijzigen zonder waarschuwing.
+                  <strong className="text-amber-950">Dit is geen officiële bron.</strong> Zwemtijden kunnen wijzigen zonder waarschuwing.
                   Controleer altijd de officiële website van het zwembad voordat je gaat zwemmen.
                 </p>
               </div>
@@ -1621,7 +1653,7 @@ const AboutModal: React.FC<AboutModalProps> = ({ metadata, onClose }) => {
                   href={url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs text-secondary hover:underline flex items-center gap-1 p-1.5 hover:bg-base-200 rounded-lg transition-colors truncate"
+                  className="text-xs text-[#0077B6] hover:underline flex items-center gap-1 p-1.5 hover:bg-slate-100 rounded-lg transition-colors truncate"
                 >
                   <ExternalLink size={11} className="flex-shrink-0" />
                   <span className="truncate">{pool}</span>
@@ -1965,6 +1997,40 @@ const GanttView: React.FC<GanttViewProps> = ({ data, closedSessions, selectedDay
                 );
               })}
             </div>
+            {/* Mirrored compact bottom hour axis when many pools are listed */}
+            {pools.length >= 6 && (
+              <div className="flex border-t border-slate-200 bg-slate-50">
+                <div className="w-40 md:w-48 flex-shrink-0 px-3.5 py-2 bg-slate-100 font-bold text-[11px] uppercase tracking-wide text-slate-500 flex items-center sticky left-0 z-20 border-r border-slate-200">
+                  Tijd
+                </div>
+                <div className="flex-1 relative h-9 bg-slate-50">
+                  {hourMarkers.map((hour, index) => {
+                    const isFirst = index === 0;
+                    const pct = ((hour - MIN_TIME) / TIME_RANGE) * 100;
+                    return (
+                      <div
+                        key={`bottom-${hour}`}
+                        className="absolute top-0 bottom-0 flex items-center justify-center"
+                        style={{
+                          left: `${pct}%`,
+                          transform: isFirst ? 'translateX(4px)' : 'translateX(-50%)',
+                        }}
+                      >
+                        <span className="text-[11px] font-semibold text-slate-500 whitespace-nowrap">
+                          {hour}:00
+                        </span>
+                      </div>
+                    );
+                  })}
+                  {showNowLine && (
+                    <div
+                      className="absolute top-0 bottom-0 w-0.5 bg-[#C8102E]/75 pointer-events-none"
+                      style={{ left: `${nowPercent}%` }}
+                    />
+                  )}
+                </div>
+              </div>
+            )}
           </div>
         </div>
 
@@ -2119,7 +2185,7 @@ const CalendarView: React.FC<CalendarViewProps> = ({ data, closedSessions, selec
   const scrollToDirection = (direction: 'left' | 'right') => {
     const el = scrollContainerRef.current;
     if (!el) return;
-    const scrollAmount = 240;
+    const scrollAmount = Math.max(240, Math.floor(el.clientWidth * 0.55));
     const newScroll = direction === 'left' ? el.scrollLeft - scrollAmount : el.scrollLeft + scrollAmount;
     el.scrollTo({ left: newScroll, behavior: 'smooth' });
   };
@@ -2128,17 +2194,19 @@ const CalendarView: React.FC<CalendarViewProps> = ({ data, closedSessions, selec
 
   const showLeftArrow = scrollMetrics.left > 10;
   const showRightArrow = scrollMetrics.maxScroll > 0 && scrollMetrics.left < scrollMetrics.maxScroll - 10;
+  const hasHorizontalOverflow = scrollMetrics.maxScroll > 10;
   const columnWidth = pools.length > 0 && scrollMetrics.scrollWidth > 0 ? scrollMetrics.scrollWidth / pools.length : 0;
 
   return (
     <>
-      <div className="bg-base-100 rounded-2xl shadow-lg overflow-hidden border border-base-300/80 relative">
+      <div className="bg-white rounded-2xl shadow-lg overflow-hidden border border-slate-200 relative">
         {showLeftArrow && (
           <button
             type="button"
             onClick={() => scrollToDirection('left')}
-            className="absolute left-16 top-1/2 -translate-y-1/2 z-30 bg-base-100/95 shadow-lg rounded-full p-2 hover:bg-base-200 transition-colors md:hidden"
+            className="absolute left-[4.25rem] top-1/2 -translate-y-1/2 z-30 bg-white/95 border border-slate-200 text-slate-700 shadow-lg rounded-full p-2.5 hover:bg-sky-50 hover:text-[#0077B6] transition-all"
             aria-label="Scroll links"
+            title="Scroll naar links"
           >
             <ChevronUp className="rotate-[-90deg]" size={18} />
           </button>
@@ -2148,49 +2216,50 @@ const CalendarView: React.FC<CalendarViewProps> = ({ data, closedSessions, selec
           <button
             type="button"
             onClick={() => scrollToDirection('right')}
-            className="absolute right-2 top-1/2 -translate-y-1/2 z-30 bg-base-100/95 shadow-lg rounded-full p-2 hover:bg-base-200 transition-colors md:hidden"
+            className="absolute right-2.5 top-1/2 -translate-y-1/2 z-30 bg-white/95 border border-slate-200 text-slate-700 shadow-lg rounded-full p-2.5 hover:bg-sky-50 hover:text-[#0077B6] transition-all"
             aria-label="Scroll rechts"
+            title="Scroll naar rechts"
           >
             <ChevronDown className="rotate-[-90deg]" size={18} />
           </button>
         )}
 
         {/* Header */}
-        <div className="sticky top-0 z-20 bg-base-100 border-b-2 border-primary/15">
+        <div className="sticky top-0 z-20 bg-white border-b-2 border-sky-100">
           <div className="flex">
-            <div className="w-16 flex-shrink-0 p-3 bg-base-200/90 font-bold text-xs text-base-content/70">
+            <div className="w-16 flex-shrink-0 p-3 bg-slate-100 font-bold text-xs text-slate-600 border-r border-slate-200">
               Tijd
             </div>
             <div ref={headerScrollRef} className="flex flex-1 overflow-x-hidden">
               {pools.map((pool, idx) => (
                 <div
                   key={pool}
-                  className="flex-shrink-0 w-[calc((100vw-88px)/2)] sm:w-[calc((100vw-88px)/3)] md:flex-1 md:min-w-[130px] p-2 sm:p-3 font-bold text-center border-l border-base-200"
-                  style={{ backgroundColor: `${getPoolColor(pool, idx)}10` }}
+                  className="flex-shrink-0 w-[calc((100vw-88px)/2)] sm:w-[calc((100vw-88px)/3)] md:flex-1 md:min-w-[130px] p-2 sm:p-3 font-bold text-center border-l border-slate-200"
+                  style={{ backgroundColor: `${getPoolColor(pool, idx)}12` }}
                 >
                   <div
                     className="w-2.5 h-2.5 rounded-full mx-auto mb-1"
                     style={{ backgroundColor: getPoolColor(pool, idx) }}
                   />
-                  <span className="text-[11px] sm:text-xs leading-tight line-clamp-2">{pool}</span>
+                  <span className="text-[11px] sm:text-xs leading-tight line-clamp-2 text-slate-800">{pool}</span>
                 </div>
               ))}
             </div>
           </div>
 
-          {pools.length > 2 && (
-            <div className="flex items-center justify-center gap-2 py-2 bg-base-100 border-t border-base-200 md:hidden">
+          {hasHorizontalOverflow && pools.length > 2 && (
+            <div className="flex items-center justify-center gap-2 py-2 px-3 bg-slate-50 border-t border-slate-200">
               <button
                 type="button"
                 onClick={() => scrollToDirection('left')}
-                className={`p-1 rounded-full transition-all ${showLeftArrow ? 'text-primary hover:bg-primary/10' : 'text-base-300 cursor-default'}`}
+                className={`p-1 rounded-full transition-all ${showLeftArrow ? 'text-[#0077B6] hover:bg-sky-100' : 'text-slate-300 cursor-default'}`}
                 disabled={!showLeftArrow}
                 aria-label="Vorige zwembaden"
               >
                 <ChevronUp className="rotate-[-90deg]" size={15} />
               </button>
 
-              <div className="flex gap-1.5">
+              <div className="flex gap-1.5 flex-wrap justify-center">
                 {pools.map((pool, idx) => {
                   const colStart = idx * columnWidth;
                   const colEnd = colStart + columnWidth;
@@ -2208,7 +2277,7 @@ const CalendarView: React.FC<CalendarViewProps> = ({ data, closedSessions, selec
                           scrollContainerRef.current.scrollTo({ left: colStart, behavior: 'smooth' });
                         }
                       }}
-                      className={`w-2.5 h-2.5 rounded-full transition-all ${isVisible ? 'scale-110 ring-1 ring-primary/40' : 'opacity-30 hover:opacity-60'}`}
+                      className={`w-2.5 h-2.5 rounded-full transition-all ${isVisible ? 'scale-110 ring-2 ring-[#0077B6]/40' : 'opacity-35 hover:opacity-75'}`}
                       style={{ backgroundColor: getPoolColor(pool, idx) }}
                       title={pool}
                       aria-label={`Ga naar ${pool}`}
@@ -2220,7 +2289,7 @@ const CalendarView: React.FC<CalendarViewProps> = ({ data, closedSessions, selec
               <button
                 type="button"
                 onClick={() => scrollToDirection('right')}
-                className={`p-1 rounded-full transition-all ${showRightArrow ? 'text-primary hover:bg-primary/10' : 'text-base-300 cursor-default'}`}
+                className={`p-1 rounded-full transition-all ${showRightArrow ? 'text-[#0077B6] hover:bg-sky-100' : 'text-slate-300 cursor-default'}`}
                 disabled={!showRightArrow}
                 aria-label="Volgende zwembaden"
               >
@@ -2232,13 +2301,13 @@ const CalendarView: React.FC<CalendarViewProps> = ({ data, closedSessions, selec
 
         {/* Time grid */}
         <div className="flex">
-          <div className="w-16 flex-shrink-0 relative bg-slate-50/80">
+          <div className="w-16 flex-shrink-0 relative bg-slate-50">
             {showNowLine && (
               <div
-                className="absolute left-0 right-0 h-0.5 bg-error z-20"
+                className="absolute left-0 right-0 h-0.5 bg-[#C8102E] z-20"
                 style={{ top: `${(currentTime - MIN_TIME) * HOUR_HEIGHT}px` }}
               >
-                <div className="absolute left-1 -top-2.5 bg-error text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full shadow-md whitespace-nowrap">
+                <div className="absolute left-1 -top-2.5 bg-[#C8102E] text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full shadow-md whitespace-nowrap">
                   {formatTime(currentTime)}
                 </div>
               </div>
@@ -2246,7 +2315,7 @@ const CalendarView: React.FC<CalendarViewProps> = ({ data, closedSessions, selec
             {hourSlots.map(hour => (
               <div
                 key={hour}
-                className="border-b border-base-200 last:border-0 p-2 text-xs font-bold text-base-content/60 bg-slate-50/80 border-r"
+                className="border-b border-slate-200 last:border-0 p-2 text-xs font-bold text-slate-500 bg-slate-50 border-r border-slate-200"
                 style={{ height: `${HOUR_HEIGHT}px` }}
               >
                 {hour}:00
@@ -2257,7 +2326,7 @@ const CalendarView: React.FC<CalendarViewProps> = ({ data, closedSessions, selec
           <div
             ref={scrollContainerRef}
             onScroll={handleScroll}
-            className="flex flex-1 overflow-x-auto scroll-smooth snap-x snap-mandatory md:snap-none scrollbar-hide"
+            className="flex flex-1 overflow-x-auto scroll-smooth snap-x snap-mandatory md:snap-none calendar-scroll"
           >
             {pools.map((pool, poolIdx) => {
               const poolColor = getPoolColor(pool, poolIdx);
@@ -2267,20 +2336,20 @@ const CalendarView: React.FC<CalendarViewProps> = ({ data, closedSessions, selec
               return (
                 <div
                   key={pool}
-                  className="flex-shrink-0 w-[calc((100vw-88px)/2)] sm:w-[calc((100vw-88px)/3)] md:flex-1 md:w-auto md:min-w-[130px] border-l border-base-200 relative snap-start"
+                  className="flex-shrink-0 w-[calc((100vw-88px)/2)] sm:w-[calc((100vw-88px)/3)] md:flex-1 md:w-auto md:min-w-[130px] border-l border-slate-200 relative snap-start"
                   style={{ height: `${hourSlots.length * HOUR_HEIGHT}px` }}
                 >
                   {hourSlots.map(hour => (
                     <div
                       key={hour}
-                      className="absolute left-0 right-0 border-b border-base-200/80"
+                      className="absolute left-0 right-0 border-b border-slate-100"
                       style={{ top: `${(hour - MIN_TIME) * HOUR_HEIGHT}px`, height: `${HOUR_HEIGHT}px` }}
                     />
                   ))}
 
                   {showNowLine && (
                     <div
-                      className="absolute left-0 right-0 h-0.5 bg-error z-20"
+                      className="absolute left-0 right-0 h-0.5 bg-[#C8102E]/85 z-20"
                       style={{ top: `${(currentTime - MIN_TIME) * HOUR_HEIGHT}px` }}
                     />
                   )}
@@ -2377,62 +2446,62 @@ const ListView: React.FC<ListViewProps> = ({ data, onSessionClick }) => {
         return (
           <div
             key={session.id}
-            className={`card bg-base-100 shadow-md hover:shadow-xl transition-all border border-base-200/80 border-l-4 cursor-pointer active:scale-[0.99] ${
+            className={`bg-white rounded-2xl shadow-md hover:shadow-xl transition-all border border-slate-200 border-l-4 cursor-pointer active:scale-[0.99] ${
               isNow ? 'ring-2 ring-emerald-500' : ''
             } ${isClosed ? 'opacity-75' : ''} ${isOther ? 'border-dashed' : ''}`}
             style={{ borderLeftColor: poolColor }}
             onClick={() => onSessionClick(session, poolColor)}
           >
-            <div className="card-body p-4 gap-2">
+            <div className="p-4 flex flex-col gap-2">
               <div className="flex justify-between items-start gap-2">
-                <h2 className="card-title text-base font-bold flex items-center gap-1.5 leading-snug">
+                <h2 className="text-base font-bold text-slate-900 flex items-center gap-1.5 leading-snug">
                   {session.bad}
                   <a
                     href={getPoolMapLink(session.bad)}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={e => e.stopPropagation()}
-                    className="text-base-content/40 hover:text-primary transition-colors"
+                    className="text-slate-400 hover:text-[#C8102E] transition-colors"
                     title="Open in Google Maps"
                   >
                     <MapPin size={14} />
                   </a>
                 </h2>
                 <div className="flex gap-1 flex-wrap justify-end flex-shrink-0">
-                  {isClosed && <span className="badge badge-ghost badge-sm">Gesloten</span>}
-                  {isOther && <span className="badge badge-ghost badge-sm">Overig</span>}
-                  {isNow && <span className="badge badge-success badge-sm nu-open-badge">Nu open</span>}
-                  <span className="badge badge-ghost badge-sm">
+                  {isClosed && <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[11px] font-semibold">Gesloten</span>}
+                  {isOther && <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[11px] font-semibold">Overig</span>}
+                  {isNow && <span className="px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[11px] font-bold nu-open-badge">Nu open</span>}
+                  <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[11px] font-semibold">
                     {session.date ? formatDateLabelFromISO(session.date) : DAY_ABBREVIATIONS[session.dag]}
                   </span>
                 </div>
               </div>
 
               {!isClosed && (
-                <div className="flex items-center gap-2 text-primary font-bold text-sm">
+                <div className="flex items-center gap-2 text-[#C8102E] font-bold text-sm">
                   <Clock size={15} />
                   <span>{formatTime(session.start)} - {formatTime(session.end)}</span>
-                  {hasNote && <span className="text-warning">*</span>}
+                  {hasNote && <span className="text-amber-600">*</span>}
                 </div>
               )}
 
-              <div className="pt-2 border-t border-base-200">
-                <p className="font-semibold text-sm flex items-center gap-1.5">
+              <div className="pt-2 border-t border-slate-100">
+                <p className="font-semibold text-sm text-slate-800 flex items-center gap-1.5">
                   {isOther && <span className="text-slate-400">●</span>}
                   {session.activity}
                 </p>
                 <CrowdIndicator crowd={session.crowd} />
                 {session.extra && (
-                  <div className={`mt-2 text-xs p-2 rounded-lg ${hasNote ? 'bg-warning/15 border border-warning/30' : 'bg-base-200/75'}`}>
-                    {hasNote && <AlertTriangle size={12} className="inline mr-1 text-warning" />}
-                    <span className="text-base-content/75">{session.extra}</span>
+                  <div className={`mt-2 text-xs p-2 rounded-lg ${hasNote ? 'bg-amber-50 border border-amber-200 text-amber-950' : 'bg-slate-50 text-slate-600 border border-slate-200/70'}`}>
+                    {hasNote && <AlertTriangle size={12} className="inline mr-1 text-amber-600" />}
+                    <span>{session.extra}</span>
                   </div>
                 )}
               </div>
 
               <div className="mt-1 flex items-center justify-between text-xs">
-                <span className="text-accent font-semibold">Klik voor details →</span>
-                <ExternalLink size={13} className="text-base-content/40" />
+                <span className="text-[#0891B2] font-semibold">Klik voor details →</span>
+                <ExternalLink size={13} className="text-slate-400" />
               </div>
             </div>
           </div>
@@ -2451,7 +2520,9 @@ interface EmptyStateProps {
   closedDaySessions: SwimmingSession[];
   hasPoolFilter: boolean;
   isSpecificActivity: boolean;
+  onlyOpenNow: boolean;
   canJumpTomorrow: boolean;
+  onClearOpenNow: () => void;
   onJumpTomorrow: () => void;
   onShowAllActivities: () => void;
   onShowAllPools: () => void;
@@ -2463,7 +2534,9 @@ const EmptyState: React.FC<EmptyStateProps> = ({
   closedDaySessions,
   hasPoolFilter,
   isSpecificActivity,
+  onlyOpenNow,
   canJumpTomorrow,
+  onClearOpenNow,
   onJumpTomorrow,
   onShowAllActivities,
   onShowAllPools,
@@ -2477,29 +2550,29 @@ const EmptyState: React.FC<EmptyStateProps> = ({
     const domain = getDomainLabel(website);
 
     return (
-      <div className="flex flex-col items-center justify-center p-10 text-center bg-base-100 rounded-2xl shadow-lg border border-base-200">
-        <div className="bg-sky-100/80 p-5 rounded-full mb-4">
+      <div className="flex flex-col items-center justify-center p-10 text-center bg-white rounded-2xl shadow-lg border border-slate-200">
+        <div className="bg-sky-100 p-5 rounded-full mb-4">
           <span className="text-4xl">❄️</span>
         </div>
-        <h3 className="text-xl font-bold mb-2">
+        <h3 className="text-xl font-bold text-slate-900 mb-2">
           {closedOutdoorPools.length === 1
             ? `${pool} is buiten het seizoen gesloten`
             : 'Geselecteerde buitenbaden zijn gesloten'}
         </h3>
-        <p className="text-sm text-base-content/65 max-w-md mb-5">
+        <p className="text-sm text-slate-600 max-w-md mb-5">
           {closedOutdoorPools.length === 1 && info
             ? info.shortNote
             : 'Deze buitenbaden zijn alleen tijdens het zomerseizoen geopend.'}
         </p>
         <div className="flex flex-wrap justify-center gap-2">
           {closedOutdoorPools.length === 1 && website !== '#' && (
-            <a href={website} target="_blank" rel="noopener noreferrer" className="btn btn-outline btn-sm gap-2">
+            <a href={website} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-300 hover:bg-slate-50 transition-colors">
               <ExternalLink size={14} />
               Meer info op {domain}
             </a>
           )}
           {hasPoolFilter && (
-            <button type="button" onClick={onShowAllPools} className="btn btn-primary btn-sm">
+            <button type="button" onClick={onShowAllPools} className="px-3.5 py-2 rounded-xl text-xs font-semibold bg-[#C8102E] hover:bg-[#a60d26] text-white shadow-sm transition-colors">
               Toon alle zwembaden
             </button>
           )}
@@ -2515,12 +2588,12 @@ const EmptyState: React.FC<EmptyStateProps> = ({
     ).sort((a, b) => a.bad.localeCompare(b.bad, 'nl'));
 
     return (
-      <div className="flex flex-col items-center justify-center p-8 sm:p-10 text-center bg-base-100 rounded-2xl shadow-lg border border-base-200">
-        <div className="bg-amber-100/80 p-4 rounded-full mb-3.5 text-amber-700">
+      <div className="flex flex-col items-center justify-center p-8 sm:p-10 text-center bg-white rounded-2xl shadow-lg border border-slate-200">
+        <div className="bg-amber-100 p-4 rounded-full mb-3.5 text-amber-700">
           <Calendar size={34} />
         </div>
-        <h3 className="text-xl font-bold mb-1.5">Geen open sessies gevonden op deze dag</h3>
-        <p className="text-sm text-base-content/65 max-w-lg mb-5">
+        <h3 className="text-xl font-bold text-slate-900 mb-1.5">Geen open sessies gevonden op deze dag</h3>
+        <p className="text-sm text-slate-600 max-w-lg mb-5">
           Veel zwembaden zijn gesloten of hebben een aangepast feestdagenrooster voor deze filterselectie.
         </p>
 
@@ -2538,20 +2611,20 @@ const EmptyState: React.FC<EmptyStateProps> = ({
 
         <div className="flex flex-wrap justify-center gap-2">
           {canJumpTomorrow && (
-            <button type="button" onClick={onJumpTomorrow} className="btn btn-primary btn-sm">
+            <button type="button" onClick={onJumpTomorrow} className="px-4 py-2 rounded-xl text-xs font-semibold bg-[#C8102E] hover:bg-[#a60d26] text-white shadow-sm transition-colors">
               Bekijk morgen
             </button>
           )}
-          <button type="button" onClick={onShowWholeWeek} className="btn btn-secondary btn-sm">
+          <button type="button" onClick={onShowWholeWeek} className="px-4 py-2 rounded-xl text-xs font-semibold bg-[#0077B6] hover:bg-[#005f92] text-white shadow-sm transition-colors">
             Bekijk hele week
           </button>
           {isSpecificActivity && (
-            <button type="button" onClick={onShowAllActivities} className="btn btn-outline btn-sm">
+            <button type="button" onClick={onShowAllActivities} className="px-4 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-300 hover:bg-slate-50 transition-colors">
               Alle activiteiten
             </button>
           )}
           {hasPoolFilter && (
-            <button type="button" onClick={onShowAllPools} className="btn btn-outline btn-sm">
+            <button type="button" onClick={onShowAllPools} className="px-4 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-300 hover:bg-slate-50 transition-colors">
               Toon alle zwembaden
             </button>
           )}
@@ -2562,30 +2635,35 @@ const EmptyState: React.FC<EmptyStateProps> = ({
 
   // Case 3: Generic no matching sessions
   return (
-    <div className="flex flex-col items-center justify-center p-10 text-center bg-base-100 rounded-2xl shadow-lg border border-base-200">
-      <div className="bg-base-200 p-5 rounded-full mb-4">
-        <Waves size={40} className="text-secondary" />
+    <div className="flex flex-col items-center justify-center p-10 text-center bg-white rounded-2xl shadow-lg border border-slate-200">
+      <div className="bg-sky-50 p-5 rounded-full mb-4">
+        <Waves size={40} className="text-[#0077B6]" />
       </div>
-      <h3 className="text-xl font-bold mb-2">Geen zwemtijden gevonden</h3>
-      <p className="text-sm text-base-content/65 max-w-md mb-5">
+      <h3 className="text-xl font-bold text-slate-900 mb-2">Geen zwemtijden gevonden</h3>
+      <p className="text-sm text-slate-600 max-w-md mb-5">
         Er zijn geen sessies die overeenkomen met je huidige filters.
       </p>
       <div className="flex flex-wrap justify-center gap-2">
+        {onlyOpenNow && (
+          <button type="button" onClick={onClearOpenNow} className="px-4 py-2 rounded-xl text-xs font-semibold bg-[#C8102E] hover:bg-[#a60d26] text-white shadow-sm transition-colors">
+            Toon hele dag
+          </button>
+        )}
         {canJumpTomorrow && (
-          <button type="button" onClick={onJumpTomorrow} className="btn btn-primary btn-sm">
+          <button type="button" onClick={onJumpTomorrow} className="px-4 py-2 rounded-xl text-xs font-semibold bg-[#C8102E] hover:bg-[#a60d26] text-white shadow-sm transition-colors">
             Bekijk morgen
           </button>
         )}
-        <button type="button" onClick={onShowWholeWeek} className="btn btn-secondary btn-sm">
+        <button type="button" onClick={onShowWholeWeek} className="px-4 py-2 rounded-xl text-xs font-semibold bg-[#0077B6] hover:bg-[#005f92] text-white shadow-sm transition-colors">
           Hele week
         </button>
         {isSpecificActivity && (
-          <button type="button" onClick={onShowAllActivities} className="btn btn-outline btn-sm">
+          <button type="button" onClick={onShowAllActivities} className="px-4 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-300 hover:bg-slate-50 transition-colors">
             Alle activiteiten
           </button>
         )}
         {hasPoolFilter && (
-          <button type="button" onClick={onShowAllPools} className="btn btn-outline btn-sm">
+          <button type="button" onClick={onShowAllPools} className="px-4 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-300 hover:bg-slate-50 transition-colors">
             Toon alle zwembaden
           </button>
         )}
@@ -2667,7 +2745,7 @@ const MapView: React.FC<MapViewProps> = ({ data, noticesByPool, onSessionClick }
   const center: [number, number] = [52.3676, 4.9041];
 
   return (
-    <div className="bg-base-100 rounded-2xl shadow-lg overflow-hidden border border-base-300/80">
+    <div className="bg-white rounded-2xl shadow-lg overflow-hidden border border-slate-200">
       <div className="h-[520px] md:h-[600px] relative">
         <MapContainer center={center} zoom={12} className="h-full w-full z-0" scrollWheelZoom={true}>
           <TileLayer
@@ -2718,7 +2796,7 @@ const MapView: React.FC<MapViewProps> = ({ data, noticesByPool, onSessionClick }
                               type="button"
                               onClick={() => onSessionClick(session, color)}
                               className={`w-full text-left p-2 rounded-lg text-xs transition-colors relative ${
-                                isNow ? 'bg-emerald-50 border border-emerald-400' : 'bg-base-200/80 hover:bg-base-300/80'
+                                isNow ? 'bg-emerald-50 border border-emerald-400' : 'bg-slate-100 hover:bg-slate-200'
                               } ${isClosed ? 'opacity-65' : ''}`}
                             >
                               <span className="absolute top-1.5 right-2 text-[10px] text-base-content/45 font-semibold uppercase">
@@ -2773,14 +2851,14 @@ const MapView: React.FC<MapViewProps> = ({ data, noticesByPool, onSessionClick }
           })}
         </MapContainer>
 
-        <div className="absolute bottom-4 left-4 bg-base-100/95 backdrop-blur-sm rounded-xl shadow-lg p-3 z-10 border border-base-200">
-          <h4 className="text-[11px] font-bold mb-1.5 text-base-content/70 uppercase tracking-wide">Legenda</h4>
-          <div className="flex items-center gap-2 text-xs mb-1">
+        <div className="absolute bottom-4 left-4 bg-white/95 backdrop-blur-sm rounded-xl shadow-lg p-3 z-10 border border-slate-200">
+          <h4 className="text-[11px] font-bold mb-1.5 text-slate-500 uppercase tracking-wide">Legenda</h4>
+          <div className="flex items-center gap-2 text-xs text-slate-700 mb-1">
             <div className="w-3 h-3 rounded-full bg-emerald-500 animate-pulse" />
             <span>Nu open</span>
           </div>
-          <div className="flex items-center gap-2 text-xs">
-            <div className="w-3 h-3 rounded-full bg-base-300" />
+          <div className="flex items-center gap-2 text-xs text-slate-700">
+            <div className="w-3 h-3 rounded-full bg-slate-300" />
             <span>Later open / gesloten</span>
           </div>
         </div>
@@ -2952,6 +3030,7 @@ const App: React.FC = () => {
   const [selectedWeek, setSelectedWeek] = useState<'this' | 'next'>('this');
   const [selectedDay, setSelectedDay] = useState('Today');
   const [selectedActivity, setSelectedActivity] = useState('category:lap');
+  const [onlyOpenNow, setOnlyOpenNow] = useState(false);
 
   // Load data and metadata
   useEffect(() => {
@@ -3051,7 +3130,36 @@ const App: React.FC = () => {
     [dateAndPoolFiltered]
   );
 
-  // Final filtered sessions including activity filter
+  // Count sessions open right now matching pool + search + activity filters
+  const openNowCount = useMemo(() => {
+    let result = data;
+    if (activePools.length > 0) {
+      result = result.filter(item => activePools.includes(item.bad));
+    }
+    if (searchTerm.trim()) {
+      const term = searchTerm.trim().toLowerCase();
+      result = result.filter(
+        item =>
+          item.bad.toLowerCase().includes(term) ||
+          item.activity.toLowerCase().includes(term) ||
+          (item.extra && item.extra.toLowerCase().includes(term))
+      );
+    }
+    if (selectedActivity !== 'All Activities') {
+      if (selectedActivity.startsWith('category:')) {
+        const category = selectedActivity.replace('category:', '');
+        result = result.filter(item => categorizeActivity(item.activity) === category);
+      } else if (selectedActivity === 'Aqua') {
+        result = result.filter(item => categorizeActivity(item.activity) === 'aqua');
+      } else {
+        const q = selectedActivity.toLowerCase();
+        result = result.filter(item => item.activity.toLowerCase().includes(q));
+      }
+    }
+    return deduplicateSessions(result).filter(s => isSessionNow(s)).length;
+  }, [data, activePools, searchTerm, selectedActivity]);
+
+  // Final filtered sessions including activity & "Nu open" filter
   const filteredData = useMemo(() => {
     let result = dateAndPoolFiltered;
 
@@ -3067,8 +3175,12 @@ const App: React.FC = () => {
       }
     }
 
+    if (onlyOpenNow) {
+      result = result.filter(item => isSessionNow(item));
+    }
+
     return result;
-  }, [dateAndPoolFiltered, selectedActivity]);
+  }, [dateAndPoolFiltered, selectedActivity, onlyOpenNow]);
 
   const openFilteredSessions = useMemo(
     () => filteredData.filter(s => !isClosedActivity(s.activity)),
@@ -3100,8 +3212,24 @@ const App: React.FC = () => {
   };
 
   const handleJumpToNow = () => {
+    setOnlyOpenNow(false);
     setSelectedWeek('this');
     setSelectedDay('Today');
+  };
+
+  const handleToggleOpenNow = () => {
+    if (onlyOpenNow) {
+      setOnlyOpenNow(false);
+    } else {
+      setSelectedWeek('this');
+      setSelectedDay('Today');
+      setOnlyOpenNow(true);
+    }
+  };
+
+  const handleSelectDay = (day: string) => {
+    setOnlyOpenNow(false);
+    setSelectedDay(day);
   };
 
   const tomorrowDate = useMemo(() => {
@@ -3113,6 +3241,7 @@ const App: React.FC = () => {
   const canJumpTomorrow = availableDates.includes(tomorrowISO) && selectedDay !== tomorrowISO;
 
   const handleJumpTomorrow = () => {
+    setOnlyOpenNow(false);
     const thisWeek = getWeekInfo(0);
     if (tomorrowISO >= thisWeek.startISO && tomorrowISO <= thisWeek.endISO) {
       setSelectedWeek('this');
@@ -3302,6 +3431,12 @@ const App: React.FC = () => {
                 Filters
               </span>
               <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">{selectedDayDisplay}</span>
+              {onlyOpenNow && (
+                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 text-xs font-semibold">
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                  Nu open
+                </span>
+              )}
               <span className="px-2.5 py-0.5 rounded-full bg-cyan-50 text-cyan-800 text-xs font-semibold">{selectedActivityDisplay}</span>
               {activePools.length > 0 && (
                 <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 text-xs font-semibold">
@@ -3326,6 +3461,7 @@ const App: React.FC = () => {
               <WeekSelector
                 selectedWeek={selectedWeek}
                 onSelectWeek={week => {
+                  setOnlyOpenNow(false);
                   setSelectedWeek(week);
                   if (week === 'next' && selectedDay === 'Today') {
                     setSelectedDay('All Days');
@@ -3337,14 +3473,17 @@ const App: React.FC = () => {
               />
 
               <div>
-                <label className="text-[11px] font-bold text-base-content/55 uppercase tracking-wider mb-2 block">
+                <label className="text-[11px] font-bold text-slate-500 uppercase tracking-wider mb-2 block">
                   Dag
                 </label>
                 <DayPills
                   selectedDay={selectedDay}
-                  onSelectDay={setSelectedDay}
+                  onSelectDay={handleSelectDay}
                   selectedWeek={selectedWeek}
                   availableDates={availableDates}
+                  onlyOpenNow={onlyOpenNow}
+                  openNowCount={openNowCount}
+                  onToggleOpenNow={handleToggleOpenNow}
                 />
               </div>
 
@@ -3478,11 +3617,16 @@ const App: React.FC = () => {
               closedDaySessions={closedDaySessions}
               hasPoolFilter={activePools.length > 0}
               isSpecificActivity={selectedActivity !== 'All Activities'}
+              onlyOpenNow={onlyOpenNow}
               canJumpTomorrow={canJumpTomorrow}
+              onClearOpenNow={() => setOnlyOpenNow(false)}
               onJumpTomorrow={handleJumpTomorrow}
               onShowAllActivities={() => setSelectedActivity('All Activities')}
               onShowAllPools={showAllTemporarily}
-              onShowWholeWeek={() => setSelectedDay('All Days')}
+              onShowWholeWeek={() => {
+                setOnlyOpenNow(false);
+                setSelectedDay('All Days');
+              }}
             />
           ) : viewMode === 'timeline' ? (
             <GanttView
@@ -3525,7 +3669,7 @@ const App: React.FC = () => {
         <button
           type="button"
           onClick={handleJumpToNow}
-          className="fixed bottom-24 md:bottom-8 right-4 md:right-8 btn btn-primary btn-circle shadow-lg z-40"
+          className="fixed bottom-24 md:bottom-8 right-4 md:right-8 w-12 h-12 rounded-full bg-[#C8102E] hover:bg-[#a60d26] text-white flex items-center justify-center shadow-lg hover:shadow-xl active:scale-95 transition-all z-40"
           title="Spring naar vandaag"
           aria-label="Spring naar vandaag"
         >
@@ -3568,13 +3712,13 @@ const App: React.FC = () => {
       </nav>
 
       {/* Footer */}
-      <footer className="mt-10 px-4 md:px-6 py-5 border-t border-base-300/70 bg-base-100/50">
+      <footer className="mt-10 px-4 md:px-6 py-5 border-t border-slate-200 bg-white/80">
         <div className="max-w-5xl mx-auto space-y-3">
-          <div className="flex items-center gap-2 p-2.5 bg-warning/10 border border-warning/20 rounded-xl text-xs sm:text-sm">
-            <AlertTriangle size={15} className="text-warning flex-shrink-0" />
-            <span className="text-base-content/75">
-              <strong className="text-warning-content">Let op:</strong> Controleer altijd{' '}
-              <button type="button" onClick={() => setShowAbout(true)} className="text-secondary font-semibold hover:underline">
+          <div className="flex items-center gap-2 p-2.5 bg-amber-50 border border-amber-200/80 rounded-xl text-xs sm:text-sm">
+            <AlertTriangle size={15} className="text-amber-600 flex-shrink-0" />
+            <span className="text-slate-700">
+              <strong className="text-amber-900">Let op:</strong> Controleer altijd{' '}
+              <button type="button" onClick={() => setShowAbout(true)} className="text-[#0077B6] font-semibold hover:underline">
                 officiële bronnen
               </button>
               , vooral tijdens feestdagen en vakanties.

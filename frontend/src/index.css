@@ -149,7 +149,7 @@ body {
   animation: badge-pulse 2s ease-in-out infinite;
 }
 
-/* Hide scrollbar for mobile calendar swipe */
+/* Hide scrollbar for mobile calendar swipe, show sleek aqua scrollbar on desktop */
 .scrollbar-hide {
   -ms-overflow-style: none;
   scrollbar-width: none;
@@ -157,6 +157,37 @@ body {
 
 .scrollbar-hide::-webkit-scrollbar {
   display: none;
+}
+
+@media (max-width: 767px) {
+  .calendar-scroll {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .calendar-scroll::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .calendar-scroll::-webkit-scrollbar {
+    height: 8px;
+  }
+
+  .calendar-scroll::-webkit-scrollbar-track {
+    background: #E2EFF5;
+    border-radius: 999px;
+  }
+
+  .calendar-scroll::-webkit-scrollbar-thumb {
+    background: #0077B6;
+    border-radius: 999px;
+  }
+
+  .calendar-scroll::-webkit-scrollbar-thumb:hover {
+    background: #005a8c;
+  }
 }
 
 /* Map marker pulse animation */

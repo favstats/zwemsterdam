@@ -37,15 +37,17 @@ get_pool_notices <- function() {
   unname(pool_notices_env$notices)
 }
 
-# Resilient HTTP helpers (timeout + retry + HTTP/1.1 fallback on retry so one flaky site never breaks the run)
-safe_get <- function(url, query = NULL, headers_vec = NULL, timeout_sec = 15, retries = 1) {
-  ua <- user_agent("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36")
+# Resilient HTTP helpers (timeout + retry + honest-UA/HTTP1.1 fallback so SiteGround/JA3 & HTTP/2 hosts never fail)
+safe_get <- function(url, query = NULL, headers_vec = NULL, timeout_sec = 15, retries = 1, use_default_ua = FALSE) {
+  browser_ua <- user_agent("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36")
   for (attempt in seq_len(retries + 1)) {
     res <- tryCatch(
       {
-        # Use default HTTP on first attempt; fall back to HTTP/1.1 (http_version = 2L) on retry to recover HTTP/2 PROTOCOL_ERROR hosts
+        # On retry (or when use_default_ua is TRUE), omit spoofed Chrome UA so SiteGround/JA3 WAFs accept honest libcurl UA
+        # Also fall back to HTTP/1.1 (http_version = 2L) on retry to recover HTTP/2 PROTOCOL_ERROR hosts
         cfg <- if (attempt > 1) config(connecttimeout = 10, ipresolve = 1L, http_version = 2L) else config(connecttimeout = 10, ipresolve = 1L)
-        args <- list(url = url, ua, timeout(timeout_sec), cfg)
+        args <- list(url = url, timeout(timeout_sec), cfg)
+        if (!use_default_ua && attempt == 1) args <- c(args, list(browser_ua))
         if (!is.null(query)) args$query <- query
         if (!is.null(headers_vec)) args <- c(args, list(add_headers(.headers = headers_vec)))
         do.call(GET, args)
@@ -57,7 +59,7 @@ safe_get <- function(url, query = NULL, headers_vec = NULL, timeout_sec = 15, re
         NULL
       }
     )
-    if (!is.null(res) && status_code(res) < 500) {
+    if (!is.null(res) && status_code(res) < 500 && !(status_code(res) == 403 && !use_default_ua && attempt == 1)) {
       return(res)
     }
     if (attempt <= retries) Sys.sleep(0.5 * attempt)
@@ -65,13 +67,15 @@ safe_get <- function(url, query = NULL, headers_vec = NULL, timeout_sec = 15, re
   NULL
 }
 
-safe_head <- function(url, timeout_sec = 10, retries = 1) {
-  ua <- user_agent("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36")
+safe_head <- function(url, timeout_sec = 10, retries = 1, use_default_ua = FALSE) {
+  browser_ua <- user_agent("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36")
   for (attempt in seq_len(retries + 1)) {
     res <- tryCatch(
       {
         cfg <- if (attempt > 1) config(connecttimeout = 8, ipresolve = 1L, http_version = 2L) else config(connecttimeout = 8, ipresolve = 1L)
-        HEAD(url, ua, timeout(timeout_sec), cfg)
+        args <- list(url = url, timeout(timeout_sec), cfg)
+        if (!use_default_ua && attempt == 1) args <- c(args, list(browser_ua))
+        do.call(HEAD, args)
       },
       error = function(e) NULL
     )
@@ -83,13 +87,14 @@ safe_head <- function(url, timeout_sec = 10, retries = 1) {
   NULL
 }
 
-safe_post <- function(url, body, encode = "raw", content_type_hdr = NULL, headers_vec = NULL, timeout_sec = 15, retries = 1) {
-  ua <- user_agent("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36")
+safe_post <- function(url, body, encode = "raw", content_type_hdr = NULL, headers_vec = NULL, timeout_sec = 15, retries = 1, use_default_ua = FALSE) {
+  browser_ua <- user_agent("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36")
   for (attempt in seq_len(retries + 1)) {
     res <- tryCatch(
       {
         cfg <- if (attempt > 1) config(connecttimeout = 10, ipresolve = 1L, http_version = 2L) else config(connecttimeout = 10, ipresolve = 1L)
-        args <- list(url = url, body = body, encode = encode, ua, timeout(timeout_sec), cfg)
+        args <- list(url = url, body = body, encode = encode, timeout(timeout_sec), cfg)
+        if (!use_default_ua && attempt == 1) args <- c(args, list(browser_ua))
         if (!is.null(content_type_hdr)) args <- c(args, list(content_type(content_type_hdr)))
         if (!is.null(headers_vec)) args <- c(args, list(add_headers(.headers = headers_vec)))
         do.call(POST, args)
@@ -101,7 +106,7 @@ safe_post <- function(url, body, encode = "raw", content_type_hdr = NULL, header
         NULL
       }
     )
-    if (!is.null(res) && status_code(res) < 500) {
+    if (!is.null(res) && status_code(res) < 500 && !(status_code(res) == 403 && !use_default_ua && attempt == 1)) {
       return(res)
     }
     if (attempt <= retries) Sys.sleep(0.5 * attempt)
@@ -281,12 +286,12 @@ extract_dutch_date_range <- function(text, ref_date = Sys.Date()) {
   list(start = start_date, end = end_date)
 }
 
-# Extract text from a PDF URL via pdftotext (if installed)
-extract_pdf_text_from_url <- function(pdf_url) {
+# Extract text from a PDF URL via pdftotext (if installed); layout = TRUE preserves table columns
+extract_pdf_text_from_url <- function(pdf_url, layout = FALSE) {
   if (!nzchar(Sys.which("pdftotext")) || is.null(pdf_url) || !nzchar(pdf_url)) {
     return(NULL)
   }
-  res <- safe_get(pdf_url, timeout_sec = 25, retries = 1)
+  res <- safe_get(pdf_url, timeout_sec = 25, retries = 2)
   if (is.null(res) || status_code(res) != 200) return(NULL)
 
   tmp_pdf <- tempfile(fileext = ".pdf")
@@ -295,7 +300,8 @@ extract_pdf_text_from_url <- function(pdf_url) {
 
   txt <- tryCatch(
     {
-      out <- system2("pdftotext", c("-enc", "UTF-8", tmp_pdf, "-"), stdout = TRUE, stderr = FALSE)
+      pdf_args <- c(if (isTRUE(layout)) "-layout", "-enc", "UTF-8", tmp_pdf, "-")
+      out <- system2("pdftotext", pdf_args, stdout = TRUE, stderr = FALSE)
       Encoding(out) <- "UTF-8"
       paste(out, collapse = "\n")
     },
@@ -688,30 +694,35 @@ get_duranbad_timetable <- function() {
     header_line <- lines[str_detect(tolower(lines), "openingstijden|roosterwijziging|vakantie|feestdag")][1]
 
     month_pat <- paste(names(dutch_months_map), collapse = "|")
+    # Matches single-date ("Maandag 21 december") and multi-date ("Maandag 22 en 29 december", "Vrijdag 25 & 26 december") headers
     day_date_pat <- paste0(
-      "(?i)^(", paste(zwemsterdam_day_names, collapse = "|"), ")\\s+(\\d{1,2})\\s+(",
+      "(?i)^(", paste(zwemsterdam_day_names, collapse = "|"), ")\\s+",
+      "(\\d{1,2}(?:\\s*(?:,|en|&)\\s*\\d{1,2})*)\\s+(",
       month_pat, ")(?:\\s+(20\\d{2}))?(.*)$"
     )
 
     current_day <- NULL
-    current_date <- as.Date(NA)
+    current_dates <- as.Date(character())
     current_day_has_slots <- FALSE
     day_notes <- character()
     change_slots <- list()
 
     flush_closed_if_needed <- function() {
-      if (!is.na(current_date) && !current_day_has_slots && length(day_notes) > 0) {
+      if (length(current_dates) > 0 && !current_day_has_slots && length(day_notes) > 0) {
         note_str <- str_squish(paste(day_notes, collapse = " - "))
         if (str_detect(tolower(note_str), "gesloten|kerstdag|nieuwjaar|paasdag|pinkster|koningsdag|hemelvaart|feestdag")) {
-          change_slots[[length(change_slots) + 1]] <<- tibble(
-            bad = "Duranbad (Diemen)",
-            dag = current_day,
-            date = as.character(current_date),
-            activity = "Gesloten",
-            extra = note_str,
-            start = 0,
-            end = 24
-          )
+          for (cd_str in as.character(current_dates)) {
+            cd_obj <- as.Date(cd_str)
+            change_slots[[length(change_slots) + 1]] <<- tibble(
+              bad = "Duranbad (Diemen)",
+              dag = get_dutch_day_name(cd_obj),
+              date = cd_str,
+              activity = "Gesloten",
+              extra = note_str,
+              start = 0,
+              end = 24
+            )
+          }
         }
       }
     }
@@ -724,22 +735,35 @@ get_duranbad_timetable <- function() {
         yr <- suppressWarnings(as.integer(ddm[1, 5]))
         # Use detected range year context when year is omitted on the day header
         ref_d <- if (!is.null(changes_range)) changes_range$start else today
-        current_date <- resolve_dutch_date(ddm[1, 3], ddm[1, 4], yr, ref_date = ref_d)
+        day_nums <- as.integer(str_extract_all(ddm[1, 3], "\\d{1,2}")[[1]])
+        resolved_vec <- as.Date(character())
+        for (dn in day_nums) {
+          rd <- resolve_dutch_date(dn, ddm[1, 4], yr, ref_date = ref_d)
+          if (!is.na(rd)) resolved_vec <- c(resolved_vec, rd)
+        }
+        current_dates <- unique(resolved_vec)
         current_day_has_slots <- FALSE
         day_notes <- character()
-        if (!is.na(current_date)) {
-          override_dates <- c(override_dates, current_date)
+        if (length(current_dates) > 0) {
+          override_dates <- c(override_dates, current_dates)
         }
         trailing <- str_squish(ddm[1, 6])
         if (nzchar(trailing)) day_notes <- c(day_notes, trailing)
         next
       }
 
-      if (is.na(current_date)) next
+      if (length(current_dates) == 0) next
 
-      parsed <- parse_duranbad_slot_line(line, current_day, current_date)
-      if (!is.null(parsed) && nrow(parsed) > 0) {
-        change_slots[[length(change_slots) + 1]] <- parsed
+      matched_any <- FALSE
+      for (cd_str in as.character(current_dates)) {
+        cd_obj <- as.Date(cd_str)
+        parsed <- parse_duranbad_slot_line(line, get_dutch_day_name(cd_obj), cd_obj)
+        if (!is.null(parsed) && nrow(parsed) > 0) {
+          change_slots[[length(change_slots) + 1]] <- parsed
+          matched_any <- TRUE
+        }
+      }
+      if (matched_any) {
         current_day_has_slots <- TRUE
       } else if (str_detect(tolower(line), "gesloten|kerstdag|nieuwjaar|paasdag|pinkster|koningsdag|hemelvaart")) {
         day_notes <- c(day_notes, line)
@@ -795,7 +819,9 @@ get_meerkamp_timetable <- function() {
 
   message("Fetching De Meerkamp (Amstelveen)...")
 
-  response <- safe_get(main_url, timeout_sec = 25, retries = 2)
+  # amstelveensport.nl runs SiteGround Anti-Bot AI which rejects spoofed Chrome UAs paired with libcurl TLS;
+  # using default httr/libcurl UA succeeds cleanly on attempt 1.
+  response <- safe_get(main_url, timeout_sec = 25, retries = 2, use_default_ua = TRUE)
   if (is.null(response) || status_code(response) != 200) {
     message("Could not fetch De Meerkamp schedule")
     return(NULL)
@@ -805,18 +831,24 @@ get_meerkamp_timetable <- function() {
   page_html <- read_html(page_content)
   target_dates <- get_target_dates(include_current_week_start = FALSE)
 
-  # Check for "Aangepaste openingstijden" notice block on the page
+  # Check for "Aangepaste openingstijden" notice block on the page (only emit if active for target_dates)
   notice_blocks <- page_html %>% html_elements(".elementor-widget-text-editor") %>% html_text2()
   adj_block <- notice_blocks[str_detect(tolower(notice_blocks), "aangepaste openingstijden")][1]
   if (!is.na(adj_block) && nzchar(adj_block)) {
-    clean_notice <- str_squish(adj_block)
-    add_pool_notice(
-      pool = "De Meerkamp (Amstelveen)",
-      title = "Aangepaste openingstijden",
-      summary = str_trunc(clean_notice, 220),
-      url = main_url,
-      type = "holiday"
-    )
+    clean_notice <- str_squish(str_replace_all(adj_block, "\\u2013|\\u2014", "-"))
+    mentioned_dates <- unique(c(
+      extract_dutch_dates_from_text(clean_notice, ref_date = Sys.Date()),
+      match_holiday_label_dates(tolower(clean_notice), target_dates)
+    ))
+    if (length(mentioned_dates) == 0 || any(mentioned_dates %in% target_dates)) {
+      add_pool_notice(
+        pool = "De Meerkamp (Amstelveen)",
+        title = "Aangepaste openingstijden",
+        summary = str_trunc(clean_notice, 220),
+        url = main_url,
+        type = "holiday"
+      )
+    }
   }
 
   parse_time_dec <- function(hours, minutes) {
@@ -842,6 +874,7 @@ get_meerkamp_timetable <- function() {
         html_text2() %||% ""
       title_text <- title_text %>%
         str_replace_all("\\u00a0", " ") %>%
+        str_replace_all("\\u2013|\\u2014|\\u2212", "-") %>%
         str_replace_all("\\r", "\n")
 
       title_lines <- str_split(title_text, "\n+")[[1]] %>%
@@ -917,7 +950,8 @@ get_meerkamp_timetable <- function() {
           "X-Requested-With" = "XMLHttpRequest"
         ),
         timeout_sec = 25,
-        retries = 2
+        retries = 2,
+        use_default_ua = TRUE
       )
 
       if (!is.null(ajax_response) && status_code(ajax_response) == 200) {
@@ -1097,8 +1131,14 @@ parse_sportfondsen_holiday_rules <- function(text, pool_name, target_dates, base
             )
           }
         }
-      } else if (str_detect(rule_lower, "gesloten") && !str_detect(rule_lower, "vanaf|tot|avond")) {
-        # Case C: Full-day closure
+      } else if (str_detect(rule_lower, "gesloten") && !str_detect(rule_lower, "vanaf|tot\\s+\\d|avond")) {
+        # Case C: Full-day closure (including multi-day closed ranges like "gesloten van 25 december t/m 1 januari")
+        closed_range <- extract_dutch_date_range(cur_line, ref_date = Sys.Date())
+        if (!is.null(closed_range)) {
+          rng_days <- seq(closed_range$start, closed_range$end, by = "1 day")
+          rng_days <- rng_days[rng_days %in% target_dates]
+          if (length(rng_days) > 0) label_dates <- unique(c(label_dates, rng_days))
+        }
         for (d_str in as.character(label_dates)) {
           closed_dates <- c(closed_dates, as.Date(d_str))
           closed_reasons[[d_str]] <- if (cur_line == rule_text) cur_line else str_squish(paste0(cur_line, " - ", rule_text))
@@ -1111,13 +1151,13 @@ parse_sportfondsen_holiday_rules <- function(text, pool_name, target_dates, base
 
   # 2) Handle vacation-wide daily banenzwemmen override (e.g. Sportfondsenbad Oost Kerstvakantie:
   #    "Je bent in deze periode dagelijks welkom voor banenzwemmen tussen 08:30 tot 13:00 uur."
-  #    + "vervallen tijdens de kerstvakantie alle groepsactiviteiten")
+  #    + broader Dutch phrasings like "elke dag banenzwemmen van 08:30 tot 13:00 uur")
   if (length(period_dates) > 0) {
     daily_banen <- str_match(
       full_lower,
-      "dagelijks\\s+welkom\\s+voor\\s+banenzwemmen\\s+tussen\\s+(\\d{1,2})[:\\.](\\d{2})\\s*(?:tot|en|-)\\s*(\\d{1,2})[:\\.](\\d{2})\\s*uur"
+      "(?:dagelijks|elke\\s+dag|iedere\\s+dag)[^\\.\\n]{0,45}banenzwemmen[^\\.\\n]{0,25}(?:tussen|van)\\s+(\\d{1,2})[:\\.](\\d{2})\\s*(?:tot|en|t/m|-)\\s*(\\d{1,2})[:\\.](\\d{2})\\s*uur"
     )
-    cancels_groups <- str_detect(full_lower, "vervallen.*groepsactiviteiten")
+    cancels_groups <- str_detect(full_lower, "vervallen.*groepsactiviteiten|geen\\s+groepsactiviteiten|groepslessen\\s+vervallen")
     if (!is.na(daily_banen[1, 1])) {
       s_t <- as.numeric(daily_banen[1, 2]) + as.numeric(daily_banen[1, 3]) / 60
       e_t <- as.numeric(daily_banen[1, 4]) + as.numeric(daily_banen[1, 5]) / 60
@@ -1153,11 +1193,20 @@ parse_sportfondsen_holiday_rules <- function(text, pool_name, target_dates, base
   )
 }
 
-# Inspect a Sportfondsen site for active urgentarticle or holiday latestNews articles
+# Inspect a Sportfondsen site for active urgentarticle AND holiday latestNews articles (deduplicated)
 check_sportfondsen_holiday_articles <- function(base_url, pool_name, page_data, target_dates, base_sessions) {
   pp <- page_data$props$pageProps
   article_urls <- character()
   article_titles <- character()
+  article_is_urgent <- logical()
+
+  add_candidate <- function(u, title, is_urg) {
+    norm_u <- str_remove(as.character(u %||% ""), paste0("^", str_replace_all(base_url, "([\\W])", "\\\\\\1")))
+    if (!nzchar(norm_u) || norm_u %in% article_urls) return(invisible(NULL))
+    article_urls <<- c(article_urls, norm_u)
+    article_titles <<- c(article_titles, as.character(title %||% "Aangepast rooster"))
+    article_is_urgent <<- c(article_is_urgent, isTRUE(is_urg))
+  }
 
   # 1) Check urgentarticle banner
   urgent <- pp$urgentarticle
@@ -1165,26 +1214,26 @@ check_sportfondsen_holiday_articles <- function(base_url, pool_name, page_data, 
     u_title <- as.character(urgent$urgentArticle$title %||% "Aangepast rooster")
     u_url <- as.character(urgent$urgentArticle$url)
     if (str_detect(tolower(u_title), "feest|kerst|vakantie|rooster|openingstijd|gesloten|paas|pinkster|hemelvaart|zomer|herfst|voorjaar|mei")) {
-      article_urls <- c(article_urls, u_url)
-      article_titles <- c(article_titles, u_title)
+      add_candidate(u_url, u_title, TRUE)
     }
   }
 
-  # 2) Also check homepage latestNews (e.g. Sportfondsenbad Oost puts Kerstvakantie in latestNews)
-  if (length(article_urls) == 0) {
-    home_data <- fetch_sportfondsen_next_data(paste0(base_url, "/"))
-    if (!is.null(home_data)) {
-      home_json <- jsonlite::toJSON(home_data$props$pageProps, auto_unbox = TRUE)
-      news_urls <- str_extract_all(
-        home_json,
-        '"url":"(/nieuws/[^"]*(?:kerst|feest|vakantie|aangepast-rooster|openingstijd|gesloten)[^"]*)"'
-      )[[1]]
-      if (length(news_urls) > 0) {
-        extracted <- str_match(news_urls, '"url":"([^"]+)"')[, 2]
-        # Prefer general schedule articles over zwemles-only articles
-        extracted <- extracted[order(str_detect(tolower(extracted), "zwemles"))]
-        article_urls <- c(article_urls, unique(extracted)[1])
-        article_titles <- c(article_titles, "Aangepast vakantierooster")
+  # 2) Also check homepage latestNews (even if urgentarticle exists, deduplicated by URL)
+  home_data <- fetch_sportfondsen_next_data(paste0(base_url, "/"))
+  if (!is.null(home_data)) {
+    home_json <- jsonlite::toJSON(home_data$props$pageProps, auto_unbox = TRUE)
+    news_urls <- str_extract_all(
+      home_json,
+      '"url":"(/nieuws/[^"]*(?:kerst|feest|vakantie|aangepast-rooster|openingstijd|gesloten)[^"]*)"'
+    )[[1]]
+    if (length(news_urls) > 0) {
+      extracted <- unique(str_match(news_urls, '"url":"([^"]+)"')[, 2])
+      # Skip zwemles-only posts if we already found general schedule posts
+      extracted <- extracted[order(str_detect(tolower(extracted), "zwemles"))]
+      for (nu in head(extracted, 2)) {
+        if (!str_detect(tolower(nu), "zwemles")) {
+          add_candidate(nu, "Aangepast vakantierooster", FALSE)
+        }
       }
     }
   }
@@ -1234,9 +1283,12 @@ check_sportfondsen_holiday_articles <- function(base_url, pool_name, page_data, 
 
     period_range <- extract_dutch_date_range(combined_text, ref_date = Sys.Date())
     in_period <- !is.null(period_range) && any(target_dates >= period_range$start & target_dates <= period_range$end)
+    # Only emit notice when active now (or an urgent banner without an expired period range)
+    urgent_without_expired_range <- isTRUE(article_is_urgent[idx]) && (is.null(period_range) || in_period)
 
-    if (has_active_override || in_period || (!is.null(urgent) && isTRUE(urgent$live))) {
-      clean_summary <- str_squish(str_replace_all(paste(art_body, pdf_text), "<[^>]+>", " "))
+    if (has_active_override || in_period || urgent_without_expired_range) {
+      clean_summary <- str_squish(str_replace_all(paste(art_body, pdf_text), "</?[a-zA-Z][^>]*>", " "))
+      clean_summary <- str_replace_all(clean_summary, "\\u2013|\\u2014|\\u2212", "-")
       add_pool_notice(
         pool = pool_name,
         title = art_title,
@@ -1328,8 +1380,102 @@ get_sportfondsen_timetable <- function(base_url, pool_name, schedule_path = "/ti
 }
 
 # ==============================================================================
-# 6. De Sporthoeve (Badhoevedorp) - Official PDF schedule + live holiday parser
+# 6. De Sporthoeve (Badhoevedorp) - Live Openingstijden PDF parser + holiday parser
 # ==============================================================================
+parse_sporthoeve_openingstijden_pdf <- function(pdf_url) {
+  raw_txt <- extract_pdf_text_from_url(pdf_url, layout = TRUE)
+  if (is.null(raw_txt)) return(NULL)
+
+  raw_txt <- str_replace_all(raw_txt, "\\u2013|\\u2014|\\u2212", "-")
+  raw_txt <- str_replace_all(raw_txt, "\\u2018|\\u2019", "'")
+  lines <- str_split(raw_txt, "\n")[[1]]
+
+  # Locate header row containing Dutch weekday names
+  hdr_idx <- which(str_detect(lines, "Maandag") & str_detect(lines, "Dinsdag") & str_detect(lines, "Zondag"))[1]
+  if (is.na(hdr_idx)) return(NULL)
+
+  hdr_line <- lines[hdr_idx]
+  col_centers <- numeric(length(zwemsterdam_day_names))
+  names(col_centers) <- zwemsterdam_day_names
+  first_col_start <- NA_real_
+
+  for (dn in zwemsterdam_day_names) {
+    loc <- str_locate(hdr_line, fixed(dn))
+    if (is.na(loc[1, 1])) return(NULL)
+    col_centers[[dn]] <- (loc[1, 1] + loc[1, 2]) / 2
+    if (dn == "Maandag") first_col_start <- loc[1, 1]
+  }
+  label_cutoff <- max(10L, as.integer(first_col_start) - 4L)
+
+  # Collect footnotes like "**Uitzwemmen tot 10:00 mogelijk"
+  footnote_lines <- str_squish(lines[(hdr_idx + 1):length(lines)])
+  dbl_star_note <- footnote_lines[str_starts(footnote_lines, fixed("**"))][1]
+  dbl_star_note <- if (!is.na(dbl_star_note)) str_squish(str_remove(dbl_star_note, "^\\*+\\s*")) else ""
+
+  time_re <- "(\\d{1,2})[:\\.](\\d{2})\\s*-\\s*(\\d{1,2})[:\\.](\\d{2})(\\*+)?"
+  parsed_rows <- list()
+  current_activity <- ""
+  last_row_indices <- integer()
+
+  for (idx in seq(hdr_idx + 1, length(lines))) {
+    ln <- lines[idx]
+    trimmed <- str_squish(ln)
+    if (!nzchar(trimmed)) next
+    if (str_detect(trimmed, "^DE SPORTHOEVE$|^\\*|^Snelliuslaan")) break
+
+    left_part <- str_squish(if (nchar(ln) >= label_cutoff) substr(ln, 1, label_cutoff) else ln)
+    # Strip trailing time text if a wide label ever gets close
+    left_part <- str_squish(str_remove(left_part, "\\d{1,2}[:\\.]\\d{2}.*$"))
+
+    locs <- str_locate_all(ln, time_re)[[1]]
+    matches <- str_match_all(ln, time_re)[[1]]
+
+    if (nrow(matches) == 0) {
+      # Wrapped continuation of an activity label (e.g. "Baby-Peuter" + "vrijzwemmen*")
+      if (nzchar(left_part) && length(last_row_indices) > 0) {
+        clean_cont <- str_squish(str_remove_all(left_part, "\\*+"))
+        if (nzchar(clean_cont)) {
+          current_activity <- str_squish(paste(current_activity, clean_cont))
+          for (ri in last_row_indices) {
+            parsed_rows[[ri]]$activity <- current_activity
+          }
+        }
+      }
+      next
+    }
+
+    if (nzchar(left_part)) {
+      current_activity <- str_squish(str_remove_all(left_part, "\\*+"))
+      last_row_indices <- integer()
+    }
+    if (!nzchar(current_activity)) next
+
+    for (m_i in seq_len(nrow(matches))) {
+      mid_x <- (locs[m_i, 1] + locs[m_i, 2]) / 2
+      nearest_day <- names(col_centers)[which.min(abs(col_centers - mid_x))]
+      s_str <- sprintf("%02d:%02d", as.integer(matches[m_i, 2]), as.integer(matches[m_i, 3]))
+      e_str <- sprintf("%02d:%02d", as.integer(matches[m_i, 4]), as.integer(matches[m_i, 5]))
+      stars <- matches[m_i, 6]
+      extra_txt <- if (!is.na(stars) && stars == "**" && nzchar(dbl_star_note)) dbl_star_note else ""
+
+      parsed_rows[[length(parsed_rows) + 1]] <- tibble(
+        dag = nearest_day,
+        activity = current_activity,
+        extra = extra_txt,
+        start_time = s_str,
+        end_time = e_str
+      )
+      last_row_indices <- c(last_row_indices, length(parsed_rows))
+    }
+  }
+
+  if (length(parsed_rows) < 12) return(NULL)
+  out_df <- bind_rows(parsed_rows) %>%
+    distinct(dag, activity, start_time, end_time, .keep_all = TRUE)
+  if (!any(str_detect(tolower(out_df$activity), "banen"))) return(NULL)
+  out_df
+}
+
 get_sporthoeve_timetable <- function() {
   base_url <- "https://sporthoeve.sportfondsen.nl"
   page_url <- paste0(base_url, "/tijden-en-tarieven/")
@@ -1337,7 +1483,7 @@ get_sporthoeve_timetable <- function() {
 
   target_dates <- get_target_dates(include_current_week_start = FALSE)
 
-  schedule <- tribble(
+  fallback_schedule <- tribble(
     ~dag, ~activity, ~extra, ~start_time, ~end_time,
     "Maandag", "Banenzwemmen", "", "07:00", "08:50",
     "Maandag", "Banenzwemmen", "", "11:30", "13:25",
@@ -1350,7 +1496,7 @@ get_sporthoeve_timetable <- function() {
     "Woensdag", "Banenzwemmen", "", "07:00", "08:50",
     "Woensdag", "Banenzwemmen", "", "11:30", "13:25",
     "Woensdag", "Baby- peuterzwemmen", "", "09:00", "10:30",
-    "Woensdag", "Aquavitaal", "Alleen op woensdag volgens rooster", "09:00", "09:30",
+    "Woensdag", "Aquavitaal", "Uitzwemmen tot 10:00 mogelijk", "09:00", "09:30",
     "Donderdag", "Banenzwemmen", "", "12:00", "13:25",
     "Donderdag", "Banenzwemmen", "", "20:45", "21:50",
     "Donderdag", "Aqua Power diep/ondiep", "", "20:00", "20:45",
@@ -1367,23 +1513,42 @@ get_sporthoeve_timetable <- function() {
     "Zondag", "Jip's oefenuur", "", "10:30", "11:30"
   )
 
-  sessions <- expand_weekly_pool_schedule("De Sporthoeve (Badhoevedorp)", schedule, target_dates)
+  schedule <- fallback_schedule
 
-  # Dynamically check live page body + urgentarticle for holiday closures/adjustments
+  # Dynamically fetch live page body, parse linked Openingstijden PDF, and apply holiday closures/adjustments
   page_data <- fetch_sportfondsen_next_data(page_url)
+  body_html <- ""
   if (!is.null(page_data)) {
     body_blocks <- page_data$props$pageProps$page$body
-    body_html <- ""
     if (is.list(body_blocks)) {
       body_html <- paste(map_chr(body_blocks, ~as.character(.x$value %||% "")), collapse = "\n")
     }
-    if (nzchar(body_html)) {
-      # Warn if a newer Openingstijden PDF is linked
-      pdf_links <- str_extract_all(body_html, "https://[^\"'<> ]+Openingstijden[^\"'<> ]+\\.pdf")[[1]]
-      if (length(pdf_links) > 0 && !any(str_detect(pdf_links, "Openingstijden_2026_k4nxl8a\\.pdf"))) {
-        message(paste("IMPORTANT: De Sporthoeve openingstijden PDF changed:", paste(pdf_links, collapse = ", ")))
-      }
 
+    # Discover the official Openingstijden PDF URL dynamically from __NEXT_DATA__ and parse live!
+    full_json_str <- tryCatch(jsonlite::toJSON(page_data$props$pageProps, auto_unbox = TRUE), error = function(e) body_html)
+    pdf_links <- unique(str_extract_all(full_json_str, "https://[^\"'<> \\\\]+Openingstijden[^\"'<> \\\\]+\\.pdf")[[1]])
+    if (length(pdf_links) > 0) {
+      live_pdf_sched <- tryCatch(parse_sporthoeve_openingstijden_pdf(pdf_links[1]), error = function(e) NULL)
+      if (!is.null(live_pdf_sched) && nrow(live_pdf_sched) >= 12) {
+        schedule <- live_pdf_sched
+        message(paste("Parsed", nrow(schedule), "live weekly slots from De Sporthoeve PDF:", basename(pdf_links[1])))
+      } else if (!any(str_detect(pdf_links, "Openingstijden_2026_k4nxl8a\\.pdf"))) {
+        message(paste("IMPORTANT: De Sporthoeve new Openingstijden PDF could not be parsed:", pdf_links[1]))
+        add_pool_notice(
+          pool = "De Sporthoeve (Badhoevedorp)",
+          title = "Nieuw openingstijdenoverzicht beschikbaar",
+          summary = "Bekijk het nieuwste openingstijden-PDF op de website van De Sporthoeve voor eventuele wijzigingen.",
+          url = page_url,
+          type = "info"
+        )
+      }
+    }
+  }
+
+  sessions <- expand_weekly_pool_schedule("De Sporthoeve (Badhoevedorp)", schedule, target_dates)
+
+  if (!is.null(page_data)) {
+    if (nzchar(body_html)) {
       body_rules <- parse_sportfondsen_holiday_rules(body_html, "De Sporthoeve (Badhoevedorp)", target_dates, sessions)
       if (length(body_rules$closed_dates) > 0 || length(body_rules$early_close_map) > 0 || length(body_rules$custom_day_sessions) > 0) {
         message(paste(
@@ -1402,7 +1567,7 @@ get_sporthoeve_timetable <- function() {
       }
     }
 
-    # Also inspect urgentarticle (e.g. Kerstvakantie rooster) for notices & extra rules
+    # Also inspect urgentarticle & latestNews (e.g. Kerstvakantie rooster) for notices & extra rules
     sessions <- check_sportfondsen_holiday_articles(base_url, "De Sporthoeve (Badhoevedorp)", page_data, target_dates, sessions)
   }
 
@@ -1850,6 +2015,7 @@ get_de_breek_timetable <- function() {
   extra <- "Openluchtzwembad. Banenzwemmen mogelijk tijdens reguliere openingstijden (zonder reservering)."
 
   source_response <- safe_get(source_url, timeout_sec = 20, retries = 1)
+  poster_changed <- FALSE
   if (!is.null(source_response) && status_code(source_response) == 200) {
     source_content <- content(source_response, "text", encoding = "UTF-8")
     poster_urls <- str_extract_all(
@@ -1859,6 +2025,7 @@ get_de_breek_timetable <- function() {
     matching_poster <- poster_urls[str_detect(poster_urls, fixed(expected_poster))]
 
     if (length(matching_poster) == 0) {
+      poster_changed <- TRUE
       message(paste("IMPORTANT: De Breek source poster may have changed. Re-check:", source_url))
     } else {
       poster_head <- safe_head(matching_poster[[1]], timeout_sec = 15, retries = 1)
@@ -1872,12 +2039,24 @@ get_de_breek_timetable <- function() {
             poster_length != expected_poster_length ||
             poster_last_modified != expected_poster_last_modified
         ) {
+          poster_changed <- TRUE
           message(paste("IMPORTANT: De Breek source poster metadata changed. Re-check:", source_url))
         }
       }
     }
   } else {
     message("IMPORTANT: Could not check De Breek source page")
+  }
+
+  # Surface a visible notice if De Breek publishes a new seasonal poster (e.g. 2027) before manual update
+  if (poster_changed && month(Sys.Date()) %in% 4:9) {
+    add_pool_notice(
+      pool = "De Breek (Landsmeer)",
+      title = "Nieuwe seizoensposter gedetecteerd",
+      summary = "De Breek heeft een bijgewerkte openingstijdenposter geplaatst. Controleer debreek.nl voor de actuele tijden.",
+      url = source_url,
+      type = "info"
+    )
   }
 
   make_schedule <- function(...) {

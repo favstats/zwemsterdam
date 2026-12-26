@@ -54,43 +54,55 @@ async function main() {
       let hasMore = true;
       
       while (hasMore && currentPage <= 10) {
-        const result = await page.evaluate(async ({ apiUrl, locationId, pageNum, token }) => {
-          const res = await fetch(apiUrl, {
-            method: 'POST',
-            credentials: 'same-origin',
-            headers: {
-              'Content-Type': 'application/json',
-              'Accept': 'application/json',
-              ...(token ? { 'X-CSRF-Token': token } : {})
-            },
-            body: JSON.stringify({ page: pageNum - 1, locationId, results: 50 })  // API uses 0-indexed pages
-          });
-          
-          if (!res.ok) {
-            return { error: res.status, message: await res.text() };
+        let result = null;
+        for (let attempt = 1; attempt <= 2; attempt++) {
+          result = await page.evaluate(async ({ apiUrl, locationId, pageNum, token }) => {
+            try {
+              const res = await fetch(apiUrl, {
+                method: 'POST',
+                credentials: 'same-origin',
+                headers: {
+                  'Content-Type': 'application/json',
+                  'Accept': 'application/json',
+                  ...(token ? { 'X-CSRF-Token': token } : {})
+                },
+                body: JSON.stringify({ page: pageNum - 1, locationId, results: 50 })  // API uses 0-indexed pages
+              });
+
+              if (!res.ok) {
+                return { error: res.status, message: await res.text() };
+              }
+              return await res.json();
+            } catch (err) {
+              return { error: 'network', message: err.message };
+            }
+          }, { apiUrl: API_URL, locationId: pool.locationId, pageNum: currentPage, token: csrfToken });
+
+          if (!result.error || (typeof result.error === 'number' && result.error < 500)) {
+            break;
           }
-          return await res.json();
-        }, { apiUrl: API_URL, locationId: pool.locationId, pageNum: currentPage, token: csrfToken });
-        
+          await page.waitForTimeout(1000 * attempt);
+        }
+
         if (result.error) {
           console.log(`   ❌ Error: ${result.error} - ${result.message?.substring(0, 100)}`);
           break;
         }
-        
+
         if (result.schedule?.length > 0) {
           allSchedule = allSchedule.concat(result.schedule);
           console.log(`   Page ${currentPage}: ${result.schedule.length} days`);
         } else {
           console.log(`   Page ${currentPage}: no data`);
         }
-        
+
         if (result.next_page && result.next_page > currentPage) {
           currentPage = result.next_page;
         } else {
           hasMore = false;
         }
       }
-      
+
       if (allSchedule.length > 0) {
         let events = [];
         for (const day of allSchedule) {
@@ -98,12 +110,12 @@ async function main() {
             events.push({ ...event, dateLabel: day.date, dayName: day.day });
           }
         }
-        
+
         console.log(`   ✅ Total: ${events.length} events across ${allSchedule.length} days`);
-        
+
         const activities = [...new Set(events.map(e => e.title))];
         console.log(`   🏊 Activities: ${activities.slice(0, 5).join(', ')}${activities.length > 5 ? '...' : ''}`);
-        
+
         allPoolData[pool.name] = {
           locationId: pool.locationId,
           schedule: allSchedule,
@@ -114,16 +126,26 @@ async function main() {
         console.log(`   ⚠️  No schedule data available`);
       }
     }
-    
-    // Save
+
+    // Merge per-pool with existing cache so one failing pool never wipes out another pool's data
     if (Object.keys(allPoolData).length > 0) {
       if (!fs.existsSync('data')) fs.mkdirSync('data');
-      fs.writeFileSync('data/optisport_data.json', JSON.stringify(allPoolData, null, 2));
+      const outPath = 'data/optisport_data.json';
+      let existingData = {};
+      if (fs.existsSync(outPath)) {
+        try {
+          existingData = JSON.parse(fs.readFileSync(outPath, 'utf8'));
+        } catch (err) {
+          console.log(`   ⚠️  Could not read existing ${outPath}: ${err.message}`);
+        }
+      }
+      const mergedData = { ...existingData, ...allPoolData };
+      fs.writeFileSync(outPath, JSON.stringify(mergedData, null, 2));
       console.log('\n💾 Saved to data/optisport_data.json');
-      
+
       console.log('\n📊 Summary:');
-      for (const [name, data] of Object.entries(allPoolData)) {
-        console.log(`   ${name}: ${data.events.length} events (ID: ${data.locationId})`);
+      for (const [name, data] of Object.entries(mergedData)) {
+        console.log(`   ${name}: ${data.events?.length || 0} events (ID: ${data.locationId})`);
       }
     }
     
