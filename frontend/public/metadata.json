@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-26T13:13:01Z",
-  "lastUpdatedLocal": "26-12-2026 13:13",
-  "totalSessions": 537,
-  "pools": ["Duranbad (Diemen)", "Het Marnix", "Sportfondsenbad Oost", "Sportplaza Mercator", "Brediusbad", "De Mirandabad", "De Slag (Zaandam)", "De Sporthoeve (Badhoevedorp)", "De Waterlelie (Aalsmeer)", "Flevoparkbad", "Noorderparkbad", "Zuiderbad", "Bijlmer Sportcentrum", "De Meerkamp (Amstelveen)", "Sloterparkbad"],
+  "lastUpdated": "2026-12-26T14:29:43Z",
+  "lastUpdatedLocal": "26-12-2026 14:29",
+  "totalSessions": 541,
+  "pools": ["Duranbad (Diemen)", "Het Marnix", "Sportfondsenbad Oost", "Sportplaza Mercator", "Brediusbad", "De Meerkamp (Amstelveen)", "De Mirandabad", "De Slag (Zaandam)", "De Sporthoeve (Badhoevedorp)", "De Waterlelie (Aalsmeer)", "Flevoparkbad", "Noorderparkbad", "Zuiderbad", "Bijlmer Sportcentrum", "Sloterparkbad"],
   "poolNotices": [
     {
       "pool": "Sportfondsenbad Oost",
@@ -26,6 +26,13 @@
       "type": "holiday"
     },
     {
+      "pool": "De Meerkamp (Amstelveen)",
+      "title": "Aangepaste openingstijden",
+      "summary": "Aangepaste openingstijden op: Dinsdag 22 december: open tot 16:00 uur Donderdag 24 december (kerstavond): open tot 16:00 uur Vrijdag 25 & zaterdag 26 december (eerste en tweede kerstdag): gesloten Donderdag 31 decembe...",
+      "url": "https://amstelveensport.nl/zwembad-de-meerkamp/",
+      "type": "holiday"
+    },
+    {
       "pool": "De Sporthoeve (Badhoevedorp)",
       "title": "Kerstvakantie rooster",
       "summary": "Tijdens de kerstvakantie (21 december t/m 3 januari) hanteren wij het reguliere openingstijdenrooster m.u.v. onderstaande wijzigingen. Op de volgende dagen is De Sporthoeve volledig gesloten : 25 d...",
@@ -37,13 +44,6 @@
       "title": "Kerstvakantie: aangepaste openingstijden!",
       "summary": "Actuele vakantietijden en speciale activiteiten zijn direct uit het ESA-rooster geladen.",
       "url": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-      "type": "holiday"
-    },
-    {
-      "pool": "De Slag (Zaandam)",
-      "title": "Aangepaste openingstijden feestdagen",
-      "summary": "Met de feestdagen hanteren wij aangepaste openingstijden. | DONDERDAG 24 DECEMBER – GESLOTEN VANAF 18:00 UUR | Kerstavond | VRIJDAG 25 DECEMBER – GESLOTEN | Eerste Kerstdag | ZATERDAG 26 DECEMBER – GESLOTEN | Tweede K...",
-      "url": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
       "type": "holiday"
     }
   ],
