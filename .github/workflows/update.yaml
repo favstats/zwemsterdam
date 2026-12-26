@@ -54,7 +54,8 @@ jobs:
           libcurl4-openssl-dev \
           libxml2-dev \
           libharfbuzz-dev \
-          libfribidi-dev
+          libfribidi-dev \
+          poppler-utils
           
       - name: Setup R
         uses: r-lib/actions/setup-r@v2

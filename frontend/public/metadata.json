@@ -1,8 +1,52 @@
 {
-  "lastUpdated": "2026-12-26T11:24:28Z",
-  "lastUpdatedLocal": "26-12-2026 11:24",
-  "totalSessions": 449,
-  "pools": ["Zuiderbad", "Noorderparkbad", "De Mirandabad", "Flevoparkbad", "Brediusbad", "Het Marnix", "Sportfondsenbad Oost", "Sportplaza Mercator", "Bijlmer Sportcentrum", "Sloterparkbad", "Duranbad (Diemen)", "De Meerkamp (Amstelveen)", "De Sporthoeve (Badhoevedorp)", "De Waterlelie (Aalsmeer)"],
+  "lastUpdated": "2026-12-26T13:00:39Z",
+  "lastUpdatedLocal": "26-12-2026 14:00",
+  "totalSessions": 537,
+  "pools": ["Duranbad (Diemen)", "Het Marnix", "Sportfondsenbad Oost", "Sportplaza Mercator", "Brediusbad", "De Mirandabad", "De Slag (Zaandam)", "De Sporthoeve (Badhoevedorp)", "De Waterlelie (Aalsmeer)", "Flevoparkbad", "Noorderparkbad", "Zuiderbad", "Bijlmer Sportcentrum", "De Meerkamp (Amstelveen)", "Sloterparkbad"],
+  "poolNotices": [
+    {
+      "pool": "Sportfondsenbad Oost",
+      "title": "Aangepast rooster tijdens de kerstvakantie",
+      "summary": "Je bent in deze periode dagelijks welkom voor banenzwemmen tussen 08:30 tot 13:00 uur . Daarnaast vervallen tijdens de kerstvakantie alle groepsactiviteiten. Het gaat om de volgende lessen: Volwass...",
+      "url": "https://amsterdamoost.sportfondsen.nl/nieuws/aangepast-rooster-tijdens-de-kerstvakantie/",
+      "type": "holiday"
+    },
+    {
+      "pool": "Sportplaza Mercator",
+      "title": "Feestdagenrooster 2026",
+      "summary": "Tijdens de feestdagen hanteren wij bij het zwembad en de fitness een aangepast rooster. Houd hier rekening mee bij het plannen van je bezoek. Bekijk hieronder de aangepaste openingstijden in decemb...",
+      "url": "https://mercator.sportfondsen.nl/nieuws/feestdagenrooster-2026/",
+      "type": "holiday"
+    },
+    {
+      "pool": "Duranbad (Diemen)",
+      "title": "Kerstvakantie maandag 21 december 2026 tot en met 3 januari 2027",
+      "summary": "Aangepaste openingstijden zijn verwerkt vanuit de pagina Roosterwijzigingen.",
+      "url": "https://www.diemen.nl/zwembad/Roosterwijzigingen",
+      "type": "holiday"
+    },
+    {
+      "pool": "De Sporthoeve (Badhoevedorp)",
+      "title": "Kerstvakantie rooster",
+      "summary": "Tijdens de kerstvakantie (21 december t/m 3 januari) hanteren wij het reguliere openingstijdenrooster m.u.v. onderstaande wijzigingen. Op de volgende dagen is De Sporthoeve volledig gesloten : 25 d...",
+      "url": "https://sporthoeve.sportfondsen.nl/nieuws/kerstvakantie-rooster/",
+      "type": "holiday"
+    },
+    {
+      "pool": "De Waterlelie (Aalsmeer)",
+      "title": "Kerstvakantie: aangepaste openingstijden!",
+      "summary": "Actuele vakantietijden en speciale activiteiten zijn direct uit het ESA-rooster geladen.",
+      "url": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
+      "type": "holiday"
+    },
+    {
+      "pool": "De Slag (Zaandam)",
+      "title": "Aangepaste openingstijden feestdagen",
+      "summary": "Met de feestdagen hanteren wij aangepaste openingstijden. | DONDERDAG 24 DECEMBER – GESLOTEN VANAF 18:00 UUR | Kerstavond | VRIJDAG 25 DECEMBER – GESLOTEN | Eerste Kerstdag | ZATERDA...",
+      "url": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
+      "type": "holiday"
+    }
+  ],
   "dataSources": [
     {
       "name": "Gemeente Amsterdam",
@@ -14,7 +58,7 @@
       "name": "Het Marnix",
       "description": "Zwembad in Amsterdam West",
       "url": "https://hetmarnix.nl/",
-      "pools": "Het Marnix"
+      "pools": ["Het Marnix"]
     },
     {
       "name": "Sportfondsen Amsterdam",
@@ -32,43 +76,43 @@
       "name": "Duran Sportcentrum",
       "description": "Zwembad in Diemen (bij Amsterdam)",
       "url": "https://www.diemen.nl/zwembad/",
-      "pools": "Duranbad (Diemen)"
+      "pools": ["Duranbad (Diemen)"]
     },
     {
       "name": "AmstelveenSport",
       "description": "Zwembad in Amstelveen (bij Amsterdam)",
       "url": "https://amstelveensport.nl/zwembad-de-meerkamp/",
-      "pools": "De Meerkamp (Amstelveen)"
+      "pools": ["De Meerkamp (Amstelveen)"]
     },
     {
       "name": "Sportfondsen De Sporthoeve",
       "description": "Zwembad in Badhoevedorp (bij Amsterdam)",
       "url": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-      "pools": "De Sporthoeve (Badhoevedorp)"
+      "pools": ["De Sporthoeve (Badhoevedorp)"]
     },
     {
       "name": "Sport in Aalsmeer",
       "description": "Zwembad in Aalsmeer (bij Amsterdam)",
       "url": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-      "pools": "De Waterlelie (Aalsmeer)"
+      "pools": ["De Waterlelie (Aalsmeer)"]
     },
     {
       "name": "Sportbedrijf Zaanstad",
       "description": "Zwembad in Zaandam (bij Amsterdam)",
       "url": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-      "pools": "De Slag (Zaandam)"
+      "pools": ["De Slag (Zaandam)"]
     },
     {
       "name": "Zwembad De Breek",
       "description": "Seizoensgebonden openluchtzwembad in Landsmeer",
       "url": "https://www.debreek.nl/openingstijden/",
-      "pools": "De Breek (Landsmeer)"
+      "pools": ["De Breek (Landsmeer)"]
     },
     {
       "name": "Het Amstelbad",
       "description": "Seizoensgebonden openluchtzwembad in Ouderkerk aan de Amstel",
       "url": "https://www.amstelbad.nl/praktische-info/openingstijden/",
-      "pools": "Amstelbad (Ouderkerk aan de Amstel)"
+      "pools": ["Amstelbad (Ouderkerk aan de Amstel)"]
     }
   ]
 }

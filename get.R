@@ -1,7 +1,8 @@
-
 library(tidyverse)
 library(jsonlite)
-source("utils.R")
+source("utils.R", encoding = "UTF-8")
+
+reset_pool_notices()
 
 # Create directories if they don't exist
 if (!dir.exists("data")) dir.create("data")
@@ -32,7 +33,7 @@ empty_swimming_data <- function() {
   )
 }
 
-append_cached_pool_rows <- function(current_data, required_pools, source_name) {
+append_cached_pool_rows <- function(current_data, required_pools, source_name, backfill_missing_dates = FALSE) {
   found_pools <- if (!is.null(current_data) && nrow(current_data) > 0) {
     unique(current_data$bad)
   } else {
@@ -40,34 +41,49 @@ append_cached_pool_rows <- function(current_data, required_pools, source_name) {
   }
 
   missing_pools <- setdiff(required_pools, found_pools)
+  target_dates <- as.character(get_target_dates(include_current_week_start = FALSE))
 
-  if (length(missing_pools) > 0) {
-    target_dates <- as.character(seq(Sys.Date(), Sys.Date() + 7, by = "1 day"))
-    cached_pool_data <- if (!is.null(previous_data) && nrow(previous_data) > 0) {
-      previous_data %>%
-        filter(
-          bad %in% missing_pools,
-          date %in% target_dates
-        ) %>%
-        select(any_of(c("bad", "dag", "date", "activity", "crowd", "extra", "start", "end")))
-    } else {
-      empty_swimming_data()
+  if (!is.null(previous_data) && nrow(previous_data) > 0) {
+    cached_pool_data <- empty_swimming_data()
+
+    if (length(missing_pools) > 0) {
+      cached_pool_data <- bind_rows(
+        cached_pool_data,
+        previous_data %>%
+          filter(bad %in% missing_pools, date %in% target_dates) %>%
+          select(any_of(c("bad", "dag", "date", "activity", "crowd", "extra", "start", "end")))
+      )
+    }
+
+    if (backfill_missing_dates && !is.null(current_data) && nrow(current_data) > 0) {
+      for (pool_name in intersect(required_pools, found_pools)) {
+        present_dates <- unique(current_data$date[current_data$bad == pool_name])
+        missed_dates <- setdiff(target_dates, present_dates)
+        if (length(missed_dates) > 0) {
+          cached_pool_data <- bind_rows(
+            cached_pool_data,
+            previous_data %>%
+              filter(bad == pool_name, date %in% missed_dates) %>%
+              select(any_of(c("bad", "dag", "date", "activity", "crowd", "extra", "start", "end")))
+          )
+        }
+      }
     }
 
     if (nrow(cached_pool_data) > 0) {
       message(
         paste(
           source_name,
-          "source unavailable or incomplete for:",
-          paste(missing_pools, collapse = ", "),
-          "- using rows from the last committed data cache."
+          "source incomplete for:",
+          paste(unique(cached_pool_data$bad), collapse = ", "),
+          "- backfilling", nrow(cached_pool_data), "rows from last committed cache."
         )
       )
 
       cache_note <- paste(
         "Laatste succesvolle",
         source_name,
-        "update; officiële site tijdelijk niet bereikbaar"
+        "update; offici\u00eble site tijdelijk niet bereikbaar"
       )
 
       cached_pool_data <- cached_pool_data %>%
@@ -80,7 +96,7 @@ append_cached_pool_rows <- function(current_data, required_pools, source_name) {
         )
 
       current_data <- bind_rows(current_data, cached_pool_data)
-    } else {
+    } else if (length(missing_pools) > 0) {
       message(
         paste(
           source_name,
@@ -99,6 +115,16 @@ append_cached_pool_rows <- function(current_data, required_pools, source_name) {
   } else {
     empty_swimming_data()
   }
+}
+
+safe_scrape <- function(expr, label) {
+  tryCatch(
+    expr,
+    error = function(e) {
+      message(paste("Error scraping", label, ":", e$message))
+      empty_swimming_data()
+    }
+  )
 }
 
 # Pool website URLs for linking
@@ -123,67 +149,76 @@ pool_websites <- list(
 )
 
 # 1. Municipal Pools (Amsterdam.nl API)
-# Only these 5 pools are available in the Amsterdam zwembaden API
 municipal_pools <- c("zuiderbad", "noorderparkbad", "de-mirandabad", "flevoparkbad", "brediusbad")
 
 print("Fetching municipal pools...")
-muni_data <- municipal_pools %>%
-  map_dfr(get_amsterdam_timetables)
+muni_data <- safe_scrape(
+  municipal_pools %>% map_dfr(get_amsterdam_timetables),
+  "Gemeente Amsterdam"
+)
+muni_data <- append_cached_pool_rows(
+  muni_data,
+  c("Zuiderbad", "Noorderparkbad", "De Mirandabad", "Flevoparkbad", "Brediusbad"),
+  "Gemeente Amsterdam",
+  backfill_missing_dates = TRUE
+)
 
 # 2. Het Marnix
 print("Fetching Het Marnix...")
-marnix_data <- get_marnix_timetable()
+marnix_data <- safe_scrape(get_marnix_timetable(), "Het Marnix")
+marnix_data <- append_cached_pool_rows(marnix_data, "Het Marnix", "Het Marnix")
 
-# 3. Sportfondsen Pools
-# NOTE: The Sportfondsen websites have migrated to new URL structure!
-# Old: sportfondsenbadamsterdamoost.nl -> New: amsterdamoost.sportfondsen.nl
-# Old: sportplazamercator.nl -> New: mercator.sportfondsen.nl
-# Each pool has different URL paths for their schedule pages
+# 3. Sportfondsen Pools (with live holiday/special schedule awareness)
 print("Fetching Sportfondsen pools...")
 sportfondsen_pools <- list(
   list(url = "https://amsterdamoost.sportfondsen.nl", name = "Sportfondsenbad Oost", path = "/tijden-en-tarieven/"),
   list(url = "https://mercator.sportfondsen.nl", name = "Sportplaza Mercator", path = "/tijden-tarieven-van-mercator/")
 )
 
-sportfondsen_data <- sportfondsen_pools %>%
-  map_dfr(~get_sportfondsen_timetable(.x$url, .x$name, .x$path))
-
-required_sportfondsen_pools <- c("Sportfondsenbad Oost", "Sportplaza Mercator")
+sportfondsen_data <- safe_scrape(
+  sportfondsen_pools %>% map_dfr(~get_sportfondsen_timetable(.x$url, .x$name, .x$path)),
+  "Sportfondsen"
+)
 sportfondsen_data <- append_cached_pool_rows(
   sportfondsen_data,
-  required_sportfondsen_pools,
+  c("Sportfondsenbad Oost", "Sportplaza Mercator"),
   "Sportfondsen"
 )
 
 # 4. Optisport Pools (Bijlmer, Sloterparkbad)
-# These require Playwright to bypass Cloudflare - data fetched separately
 print("Loading Optisport pools (requires 'node explore_optisport.js' to be run first)...")
-optisport_data <- get_optisport_data()
-
-# 5. Duranbad (Diemen)
-# Plain HTML parsing from diemen.nl - also checks for roosterwijzigingen
-print("Fetching Duranbad (Diemen)...")
-duranbad_data <- get_duranbad_timetable()
-
-# 6. De Meerkamp (Amstelveen)
-# Modern Events Calendar timetable from amstelveensport.nl
-print("Fetching De Meerkamp (Amstelveen)...")
-meerkamp_data <- get_meerkamp_timetable()
-meerkamp_data <- append_cached_pool_rows(
-  meerkamp_data,
-  "De Meerkamp (Amstelveen)",
-  "De Meerkamp"
+optisport_data <- safe_scrape(get_optisport_data(), "Optisport")
+optisport_data <- append_cached_pool_rows(
+  optisport_data,
+  c("Bijlmer Sportcentrum", "Sloterparkbad"),
+  "Optisport"
 )
 
-# 7. Nearby pools around Amsterdam
-print("Fetching nearby regional pools...")
-sporthoeve_data <- get_sporthoeve_timetable()
-waterlelie_data <- get_waterlelie_timetable()
-de_slag_data <- get_de_slag_timetable()
-de_breek_data <- get_de_breek_timetable()
-amstelbad_data <- get_amstelbad_timetable()
+# 5. Duranbad (Diemen) - regular schedule + live Roosterwijzigingen
+print("Fetching Duranbad (Diemen)...")
+duranbad_data <- safe_scrape(get_duranbad_timetable(), "Duranbad")
+duranbad_data <- append_cached_pool_rows(duranbad_data, "Duranbad (Diemen)", "Duranbad")
 
-# Combine all data
+# 6. De Meerkamp (Amstelveen)
+print("Fetching De Meerkamp (Amstelveen)...")
+meerkamp_data <- safe_scrape(get_meerkamp_timetable(), "De Meerkamp")
+meerkamp_data <- append_cached_pool_rows(meerkamp_data, "De Meerkamp (Amstelveen)", "De Meerkamp")
+
+# 7. Nearby regional pools around Amsterdam
+print("Fetching nearby regional pools...")
+sporthoeve_data <- safe_scrape(get_sporthoeve_timetable(), "De Sporthoeve")
+sporthoeve_data <- append_cached_pool_rows(sporthoeve_data, "De Sporthoeve (Badhoevedorp)", "De Sporthoeve")
+
+waterlelie_data <- safe_scrape(get_waterlelie_timetable(), "De Waterlelie")
+waterlelie_data <- append_cached_pool_rows(waterlelie_data, "De Waterlelie (Aalsmeer)", "De Waterlelie")
+
+de_slag_data <- safe_scrape(get_de_slag_timetable(), "De Slag")
+de_slag_data <- append_cached_pool_rows(de_slag_data, "De Slag (Zaandam)", "De Slag")
+
+de_breek_data <- safe_scrape(get_de_breek_timetable(), "De Breek")
+amstelbad_data <- safe_scrape(get_amstelbad_timetable(), "Amstelbad")
+
+# Combine all data safely
 all_swimming_data <- bind_rows(
   muni_data,
   marnix_data,
@@ -198,96 +233,103 @@ all_swimming_data <- bind_rows(
   amstelbad_data
 ) %>%
   mutate(
-    # Ensure consistency in day names
-    dag = str_to_title(dag),
-    # Add a unique ID for the frontend
-    id = row_number(),
-    # Add pool website URL
-    website = unlist(pool_websites[bad])
+    dag = if_else(
+      is.na(dag) | !nzchar(str_squish(dag)),
+      get_dutch_day_name(as.Date(date)),
+      str_to_title(str_squish(dag))
+    ),
+    crowd = replace_na(as.character(crowd), ""),
+    extra = replace_na(as.character(extra), ""),
+    activity = str_squish(as.character(activity)),
+    website = unname(vapply(bad, function(b) pool_websites[[b]] %||% "", character(1)))
   ) %>%
-  filter(!is.na(start), !is.na(end))
+  filter(!is.na(start), !is.na(end), !is.na(date), nzchar(activity)) %>%
+  distinct(bad, date, activity, crowd, extra, start, end, .keep_all = TRUE) %>%
+  arrange(date, bad, start) %>%
+  mutate(id = row_number())
 
 # Export as RDS for legacy and JSON for the new frontend
 saveRDS(all_swimming_data, "data/fin.rds")
 write_json(all_swimming_data, "frontend/public/data.json", pretty = TRUE)
 
-# Create metadata with last update time and data sources
+# Create metadata with last update time, data sources (always JSON arrays), and live pool notices
 metadata <- list(
   lastUpdated = format(Sys.time(), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC"),
   lastUpdatedLocal = format(Sys.time(), "%d-%m-%Y %H:%M"),
   totalSessions = nrow(all_swimming_data),
-  pools = unique(all_swimming_data$bad),
+  pools = I(unique(all_swimming_data$bad)),
+  poolNotices = I(get_pool_notices()),
   dataSources = list(
     list(
       name = "Gemeente Amsterdam",
       description = "Gemeentelijke zwembaden van Amsterdam",
       url = "https://www.amsterdam.nl/sport/zwembaden/",
-      pools = c("Zuiderbad", "Noorderparkbad", "De Mirandabad", "Flevoparkbad", "Brediusbad")
+      pools = I(c("Zuiderbad", "Noorderparkbad", "De Mirandabad", "Flevoparkbad", "Brediusbad"))
     ),
     list(
       name = "Het Marnix",
       description = "Zwembad in Amsterdam West",
       url = "https://hetmarnix.nl/",
-      pools = c("Het Marnix")
+      pools = I(c("Het Marnix"))
     ),
     list(
       name = "Sportfondsen Amsterdam",
       description = "Sportfondsen zwembaden",
       url = "https://www.sportfondsen.nl/",
-      pools = c("Sportfondsenbad Oost", "Sportplaza Mercator")
+      pools = I(c("Sportfondsenbad Oost", "Sportplaza Mercator"))
     ),
     list(
       name = "Optisport",
       description = "Optisport zwembaden",
       url = "https://www.optisport.nl/",
-      pools = c("Bijlmer Sportcentrum", "Sloterparkbad")
+      pools = I(c("Bijlmer Sportcentrum", "Sloterparkbad"))
     ),
     list(
       name = "Duran Sportcentrum",
       description = "Zwembad in Diemen (bij Amsterdam)",
       url = "https://www.diemen.nl/zwembad/",
-      pools = c("Duranbad (Diemen)")
+      pools = I(c("Duranbad (Diemen)"))
     ),
     list(
       name = "AmstelveenSport",
       description = "Zwembad in Amstelveen (bij Amsterdam)",
       url = "https://amstelveensport.nl/zwembad-de-meerkamp/",
-      pools = c("De Meerkamp (Amstelveen)")
+      pools = I(c("De Meerkamp (Amstelveen)"))
     ),
     list(
       name = "Sportfondsen De Sporthoeve",
       description = "Zwembad in Badhoevedorp (bij Amsterdam)",
       url = "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-      pools = c("De Sporthoeve (Badhoevedorp)")
+      pools = I(c("De Sporthoeve (Badhoevedorp)"))
     ),
     list(
       name = "Sport in Aalsmeer",
       description = "Zwembad in Aalsmeer (bij Amsterdam)",
       url = "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-      pools = c("De Waterlelie (Aalsmeer)")
+      pools = I(c("De Waterlelie (Aalsmeer)"))
     ),
     list(
       name = "Sportbedrijf Zaanstad",
       description = "Zwembad in Zaandam (bij Amsterdam)",
       url = "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-      pools = c("De Slag (Zaandam)")
+      pools = I(c("De Slag (Zaandam)"))
     ),
     list(
       name = "Zwembad De Breek",
       description = "Seizoensgebonden openluchtzwembad in Landsmeer",
       url = "https://www.debreek.nl/openingstijden/",
-      pools = c("De Breek (Landsmeer)")
+      pools = I(c("De Breek (Landsmeer)"))
     ),
     list(
       name = "Het Amstelbad",
       description = "Seizoensgebonden openluchtzwembad in Ouderkerk aan de Amstel",
       url = "https://www.amstelbad.nl/praktische-info/openingstijden/",
-      pools = c("Amstelbad (Ouderkerk aan de Amstel)")
+      pools = I(c("Amstelbad (Ouderkerk aan de Amstel)"))
     )
   )
 )
 
 write_json(metadata, "frontend/public/metadata.json", pretty = TRUE, auto_unbox = TRUE)
 
-print(paste("Data collection complete. Found", nrow(all_swimming_data), "sessions."))
+print(paste("Data collection complete. Found", nrow(all_swimming_data), "sessions across", length(unique(all_swimming_data$bad)), "pools and", length(get_pool_notices()), "active pool notices."))
 print("Exported to data/fin.rds, frontend/public/data.json, and frontend/public/metadata.json")

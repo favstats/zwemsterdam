@@ -10,32 +10,46 @@
   --deep-navy: #0F172A;
 }
 
-/* Water-inspired background */
-.bg-water-gradient {
-  background: linear-gradient(135deg, #F0F7FA 0%, #E0EEF4 50%, #ffffff 100%);
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-/* Wave animation for decorative elements */
+body {
+  overflow-x: hidden;
+  color: #0F172A;
+}
+
+/* Water-inspired subtle ambient background */
+.bg-water-gradient {
+  background:
+    radial-gradient(circle at 12% 0%, rgba(6, 182, 212, 0.12) 0%, transparent 40%),
+    radial-gradient(circle at 88% 8%, rgba(0, 119, 182, 0.10) 0%, transparent 42%),
+    linear-gradient(160deg, #F4F9FC 0%, #E7F2F8 48%, #F8FBFD 100%);
+}
+
+/* Wave animation for logo */
 @keyframes wave {
   0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-5px); }
+  50% { transform: translateY(-4px); }
 }
 
 .animate-wave {
-  animation: wave 2s ease-in-out infinite;
+  animation: wave 2.4s ease-in-out infinite;
 }
 
 .animate-wave-delay-1 {
-  animation: wave 2s ease-in-out infinite 0.2s;
+  animation: wave 2.4s ease-in-out infinite 0.2s;
 }
 
 .animate-wave-delay-2 {
-  animation: wave 2s ease-in-out infinite 0.4s;
+  animation: wave 2.4s ease-in-out infinite 0.4s;
 }
 
 /* Smooth transitions for filter changes */
 .transition-filter {
-  transition: all 0.3s ease-in-out;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 /* Custom scrollbar for the Gantt chart */
@@ -44,13 +58,13 @@
 }
 
 .gantt-scroll::-webkit-scrollbar-track {
-  background: #E0EEF4;
-  border-radius: 4px;
+  background: #E2EFF5;
+  border-radius: 999px;
 }
 
 .gantt-scroll::-webkit-scrollbar-thumb {
   background: #0077B6;
-  border-radius: 4px;
+  border-radius: 999px;
 }
 
 .gantt-scroll::-webkit-scrollbar-thumb:hover {
@@ -59,95 +73,75 @@
 
 /* Skeleton loading animation */
 @keyframes skeleton-pulse {
-  0%, 100% { opacity: 0.4; }
-  50% { opacity: 0.7; }
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 0.8; }
 }
 
 .skeleton-loading {
   animation: skeleton-pulse 1.5s ease-in-out infinite;
-  background: linear-gradient(90deg, #E0EEF4 25%, #F0F7FA 50%, #E0EEF4 75%);
+  background: linear-gradient(90deg, #E2EFF5 25%, #F4F9FC 50%, #E2EFF5 75%);
   background-size: 200% 100%;
 }
 
 /* Session bar hover effect */
 .session-bar {
-  transition: all 0.2s ease;
+  transition: transform 0.16s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.16s ease, filter 0.16s ease;
 }
 
 .session-bar:hover {
-  transform: scale(1.02);
-  box-shadow: 0 4px 12px rgba(0, 119, 182, 0.3);
-  z-index: 20;
+  transform: translateY(-1px) scale(1.015);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.2);
+  filter: brightness(1.04);
+  z-index: 25;
 }
 
-/* Now indicator pulse */
+/* Now indicator subtle pulse */
 @keyframes now-pulse {
   0%, 100% { opacity: 1; }
-  50% { opacity: 0.5; }
+  50% { opacity: 0.65; }
 }
 
 .now-indicator {
-  animation: now-pulse 2s ease-in-out infinite;
+  animation: now-pulse 2.2s ease-in-out infinite;
 }
 
 /* Day pill active state */
 .day-pill {
-  transition: all 0.2s ease;
+  transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
 }
 
-.day-pill:hover {
+.day-pill:not(:disabled):hover {
   transform: translateY(-1px);
 }
 
 .day-pill.active {
-  box-shadow: 0 2px 8px rgba(200, 16, 46, 0.3);
+  box-shadow: 0 3px 10px rgba(200, 16, 46, 0.28);
 }
 
-/* Mobile bottom nav */
+/* Mobile bottom nav safe area */
 @media (max-width: 768px) {
   .mobile-bottom-nav {
     padding-bottom: env(safe-area-inset-bottom);
   }
 }
 
-/* Grid lines for Gantt chart */
-.gantt-grid-line {
-  background: repeating-linear-gradient(
-    90deg,
-    transparent,
-    transparent calc(100% / 17 - 1px),
-    #E0EEF4 calc(100% / 17 - 1px),
-    #E0EEF4 calc(100% / 17)
-  );
-}
-
-/* Fade in animation */
+/* Subtle fade in animation (never starts hidden on critical data rows) */
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(10px); }
+  from { opacity: 0.75; transform: translateY(3px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
 .fade-in {
-  animation: fadeIn 0.3s ease-out;
+  animation: fadeIn 0.16s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
-/* Stagger children animation */
 .stagger-children > * {
-  animation: fadeIn 0.3s ease-out forwards;
-  opacity: 0;
+  opacity: 1;
 }
-
-.stagger-children > *:nth-child(1) { animation-delay: 0.05s; }
-.stagger-children > *:nth-child(2) { animation-delay: 0.1s; }
-.stagger-children > *:nth-child(3) { animation-delay: 0.15s; }
-.stagger-children > *:nth-child(4) { animation-delay: 0.2s; }
-.stagger-children > *:nth-child(5) { animation-delay: 0.25s; }
-.stagger-children > *:nth-child(6) { animation-delay: 0.3s; }
-.stagger-children > *:nth-child(7) { animation-delay: 0.35s; }
 
 /* Nu Open badge pulse */
 @keyframes badge-pulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(5, 150, 105, 0.4); }
+  0%, 100% { box-shadow: 0 0 0 0 rgba(5, 150, 105, 0.45); }
   50% { box-shadow: 0 0 0 6px rgba(5, 150, 105, 0); }
 }
 
@@ -167,38 +161,36 @@
 
 /* Map marker pulse animation */
 @keyframes pulse {
-  0%, 100% { 
-    box-shadow: 0 0 0 0 rgba(5, 150, 105, 0.4);
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(5, 150, 105, 0.45);
     transform: scale(1);
   }
-  50% { 
+  50% {
     box-shadow: 0 0 0 8px rgba(5, 150, 105, 0);
-    transform: scale(1.05);
+    transform: scale(1.06);
   }
 }
 
 /* Leaflet popup styling */
 .leaflet-popup-content-wrapper {
-  border-radius: 12px !important;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.16) !important;
 }
 
 .leaflet-popup-content {
-  margin: 8px !important;
-  min-width: 200px;
+  margin: 10px !important;
+  min-width: 220px;
 }
 
 .leaflet-popup-tip {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
 }
 
-/* Custom pool marker styling */
 .custom-pool-marker {
   background: transparent !important;
   border: none !important;
 }
 
-/* Leaflet container fix for z-index */
 .leaflet-container {
   font-family: inherit;
   z-index: 0;

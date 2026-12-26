@@ -13,7 +13,8 @@ Zwemsterdam is een web-app die automatisch zwemtijden verzamelt van alle openbar
 - **📊 Tijdlijn weergave** – Horizontale tijdbalk per zwembad, ideaal voor een snel overzicht
 - **📅 Kalender weergave** – Klassieke rooster-weergave met sessions die hun werkelijke duur tonen
 - **📋 Lijst weergave** – Alle sessies op een rij, perfect voor mobiel
-- **🔍 Slim filteren** – Filter op dag, activiteit (banenzwemmen, recreatief, etc.) en zwembad
+- **🔍 Slim filteren & Favorieten** – Filter op dag, activiteit en zwembad, en bewaar je vaste zwembaden automatisch in je browser
+- **📅 Feestdagen & speciale roosters** – Verwerkt automatisch aangepaste vakantietijden, sluitingen en meldingen van zwembaden
 - **⏰ Live "Nu" indicator** – Zie direct welke sessies nu open zijn
 - **📱 Responsive** – Werkt perfect op telefoon, tablet en desktop
 - **🔗 Directe links** – Klik door naar de officiële website van elk zwembad
@@ -83,7 +84,7 @@ De app draait nu op `http://localhost:5173`
 Rscript -e "install.packages(c('tidyverse', 'jsonlite', 'httr', 'rvest'))"
 
 # Run data collection
-Rscript fin.R
+Rscript get.R
 ```
 
 ### Production build
@@ -110,7 +111,7 @@ zwemsterdam/
 │   │   ├── data.json      # Swimming session data
 │   │   └── metadata.json  # Last update info
 │   └── package.json
-├── fin.R                   # Main data collection script
+├── get.R                   # Main data collection script
 ├── utils.R                 # Scraping utilities
 ├── data/                   # Raw data storage
 └── .github/workflows/      # Automated updates
