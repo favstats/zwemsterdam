@@ -2224,7 +2224,7 @@
     "dag": "Donderdag",
     "date": "2026-12-31",
     "activity": "Recreatiezwemmen",
-    "extra": "10:00 - 16:00 Golfslagbad (Bad 2) 12:00 - 16:00 Wedstrijd-, Instructie- en Doelgroepenbad (Bad 2)",
+    "extra": "10:00 - 16:00 Golfslagbad",
     "start": 10,
     "end": 16,
     "crowd": "",
@@ -5787,10 +5787,10 @@
     "bad": "Het Marnix",
     "dag": "Dinsdag",
     "date": "2027-01-05",
-    "activity": "Aqua HIIT",
+    "activity": "Banenzwemmen",
     "extra": "",
-    "start": 7.5,
-    "end": 8.5,
+    "start": 7,
+    "end": 16.5,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
     "id": 483
@@ -5799,10 +5799,10 @@
     "bad": "Het Marnix",
     "dag": "Dinsdag",
     "date": "2027-01-05",
-    "activity": "Banenzwemmen",
+    "activity": "Aqua HIIT",
     "extra": "",
-    "start": 9.5,
-    "end": 16.5,
+    "start": 7.5,
+    "end": 8.5,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
     "id": 484
@@ -7083,7 +7083,7 @@
     "bad": "Het Marnix",
     "dag": "Woensdag",
     "date": "2027-01-06",
-    "activity": "Aqua Bootcamp",
+    "activity": "Duurtraining",
     "extra": "",
     "start": 19,
     "end": 20,
@@ -7095,13 +7095,37 @@
     "bad": "Het Marnix",
     "dag": "Woensdag",
     "date": "2027-01-06",
+    "activity": "Aqua Bootcamp",
+    "extra": "",
+    "start": 19,
+    "end": 20,
+    "crowd": "",
+    "website": "https://hetmarnix.nl/schedule/tijden/",
+    "id": 592
+  },
+  {
+    "bad": "Het Marnix",
+    "dag": "Woensdag",
+    "date": "2027-01-06",
     "activity": "Aqua BBB",
     "extra": "",
     "start": 20,
     "end": 21,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 592
+    "id": 593
+  },
+  {
+    "bad": "Het Marnix",
+    "dag": "Woensdag",
+    "date": "2027-01-06",
+    "activity": "Banenzwemmen",
+    "extra": "",
+    "start": 21,
+    "end": 22,
+    "crowd": "",
+    "website": "https://hetmarnix.nl/schedule/tijden/",
+    "id": 594
   },
   {
     "bad": "Noorderparkbad",
@@ -7113,7 +7137,7 @@
     "end": 14,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 593
+    "id": 595
   },
   {
     "bad": "Noorderparkbad",
@@ -7125,7 +7149,7 @@
     "end": 8.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 594
+    "id": 596
   },
   {
     "bad": "Noorderparkbad",
@@ -7137,7 +7161,7 @@
     "end": 9.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 595
+    "id": 597
   },
   {
     "bad": "Noorderparkbad",
@@ -7149,7 +7173,7 @@
     "end": 10,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 596
+    "id": 598
   },
   {
     "bad": "Noorderparkbad",
@@ -7161,7 +7185,7 @@
     "end": 10.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 597
+    "id": 599
   },
   {
     "bad": "Noorderparkbad",
@@ -7173,7 +7197,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 598
+    "id": 600
   },
   {
     "bad": "Noorderparkbad",
@@ -7185,7 +7209,7 @@
     "end": 20.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 599
+    "id": 601
   },
   {
     "bad": "Noorderparkbad",
@@ -7197,7 +7221,7 @@
     "end": 22,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 600
+    "id": 602
   },
   {
     "bad": "Noorderparkbad",
@@ -7209,7 +7233,7 @@
     "end": 22,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 601
+    "id": 603
   },
   {
     "bad": "Sloterparkbad",
@@ -7221,7 +7245,7 @@
     "end": 8,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 602
+    "id": 604
   },
   {
     "bad": "Sloterparkbad",
@@ -7233,7 +7257,7 @@
     "end": 9.75,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 603
+    "id": 605
   },
   {
     "bad": "Sloterparkbad",
@@ -7245,7 +7269,7 @@
     "end": 9.75,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 604
+    "id": 606
   },
   {
     "bad": "Sloterparkbad",
@@ -7257,7 +7281,7 @@
     "end": 10.5,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 605
+    "id": 607
   },
   {
     "bad": "Sloterparkbad",
@@ -7269,7 +7293,7 @@
     "end": 13,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 606
+    "id": 608
   },
   {
     "bad": "Sloterparkbad",
@@ -7281,7 +7305,7 @@
     "end": 11.25,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 607
+    "id": 609
   },
   {
     "bad": "Sloterparkbad",
@@ -7293,7 +7317,7 @@
     "end": 12,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 608
+    "id": 610
   },
   {
     "bad": "Sloterparkbad",
@@ -7305,7 +7329,7 @@
     "end": 13.75,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 609
+    "id": 611
   },
   {
     "bad": "Sloterparkbad",
@@ -7317,7 +7341,7 @@
     "end": 14,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 610
+    "id": 612
   },
   {
     "bad": "Sloterparkbad",
@@ -7329,7 +7353,7 @@
     "end": 14.5,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 611
+    "id": 613
   },
   {
     "bad": "Sloterparkbad",
@@ -7341,7 +7365,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 612
+    "id": 614
   },
   {
     "bad": "Sloterparkbad",
@@ -7353,7 +7377,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 613
+    "id": 615
   },
   {
     "bad": "Sloterparkbad",
@@ -7365,7 +7389,7 @@
     "end": 14.75,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 614
+    "id": 616
   },
   {
     "bad": "Sloterparkbad",
@@ -7377,7 +7401,7 @@
     "end": 15.25,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 615
+    "id": 617
   },
   {
     "bad": "Sloterparkbad",
@@ -7389,7 +7413,7 @@
     "end": 16.25,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 616
+    "id": 618
   },
   {
     "bad": "Sloterparkbad",
@@ -7401,7 +7425,7 @@
     "end": 17,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 617
+    "id": 619
   },
   {
     "bad": "Sloterparkbad",
@@ -7413,7 +7437,7 @@
     "end": 21,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 618
+    "id": 620
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -7425,7 +7449,7 @@
     "end": 10,
     "crowd": "Meestal redelijk rustig",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 619
+    "id": 621
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -7437,7 +7461,7 @@
     "end": 10.75,
     "crowd": "Meestal redelijk rustig",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 620
+    "id": 622
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -7449,7 +7473,7 @@
     "end": 12,
     "crowd": "Meestal redelijk rustig",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 621
+    "id": 623
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -7461,7 +7485,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 622
+    "id": 624
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -7473,7 +7497,7 @@
     "end": 11.75,
     "crowd": "",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 623
+    "id": 625
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -7485,7 +7509,7 @@
     "end": 15,
     "crowd": "Meestal druk",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 624
+    "id": 626
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -7497,7 +7521,7 @@
     "end": 18.25,
     "crowd": "",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 625
+    "id": 627
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -7509,7 +7533,7 @@
     "end": 18.5,
     "crowd": "Meestal redelijk rustig",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 626
+    "id": 628
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -7521,7 +7545,7 @@
     "end": 21,
     "crowd": "Meestal druk",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 627
+    "id": 629
   },
   {
     "bad": "Sportplaza Mercator",
@@ -7533,7 +7557,7 @@
     "end": 15.25,
     "crowd": "Meestal druk",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 628
+    "id": 630
   },
   {
     "bad": "Sportplaza Mercator",
@@ -7545,7 +7569,7 @@
     "end": 15.25,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 629
+    "id": 631
   },
   {
     "bad": "Sportplaza Mercator",
@@ -7557,7 +7581,7 @@
     "end": 13,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 630
+    "id": 632
   },
   {
     "bad": "Sportplaza Mercator",
@@ -7569,7 +7593,7 @@
     "end": 18,
     "crowd": "Meestal druk",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 631
+    "id": 633
   },
   {
     "bad": "Sportplaza Mercator",
@@ -7581,7 +7605,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 632
+    "id": 634
   },
   {
     "bad": "Sportplaza Mercator",
@@ -7593,7 +7617,7 @@
     "end": 21,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 633
+    "id": 635
   },
   {
     "bad": "Sportplaza Mercator",
@@ -7605,7 +7629,7 @@
     "end": 20,
     "crowd": "Meestal druk",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 634
+    "id": 636
   },
   {
     "bad": "Sportplaza Mercator",
@@ -7617,7 +7641,7 @@
     "end": 21,
     "crowd": "Meestal druk",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 635
+    "id": 637
   },
   {
     "bad": "Zuiderbad",
@@ -7629,7 +7653,7 @@
     "end": 9,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 636
+    "id": 638
   },
   {
     "bad": "Zuiderbad",
@@ -7641,7 +7665,7 @@
     "end": 9.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 637
+    "id": 639
   },
   {
     "bad": "Zuiderbad",
@@ -7653,7 +7677,7 @@
     "end": 12,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 638
+    "id": 640
   },
   {
     "bad": "Zuiderbad",
@@ -7665,7 +7689,7 @@
     "end": 16,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 639
+    "id": 641
   },
   {
     "bad": "Zuiderbad",
@@ -7677,7 +7701,7 @@
     "end": 14.25,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 640
+    "id": 642
   },
   {
     "bad": "Zuiderbad",
@@ -7689,7 +7713,7 @@
     "end": 15.25,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 641
+    "id": 643
   },
   {
     "bad": "Zuiderbad",
@@ -7701,7 +7725,7 @@
     "end": 16.25,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 642
+    "id": 644
   },
   {
     "bad": "Zuiderbad",
@@ -7713,7 +7737,7 @@
     "end": 22,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 643
+    "id": 645
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -7725,7 +7749,7 @@
     "end": 9.5,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 644
+    "id": 646
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -7737,7 +7761,7 @@
     "end": 10.25,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 645
+    "id": 647
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -7749,7 +7773,7 @@
     "end": 12.5,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 646
+    "id": 648
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -7761,7 +7785,7 @@
     "end": 17.5,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 647
+    "id": 649
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -7773,7 +7797,7 @@
     "end": 19.25,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 648
+    "id": 650
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -7785,7 +7809,7 @@
     "end": 20.25,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 649
+    "id": 651
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -7797,7 +7821,7 @@
     "end": 21.75,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 650
+    "id": 652
   },
   {
     "bad": "Brediusbad",
@@ -7809,7 +7833,7 @@
     "end": 0,
     "crowd": "",
     "website": "https://www.amsterdam.nl/brediusbad/rooster/",
-    "id": 651
+    "id": 653
   },
   {
     "bad": "De Mirandabad",
@@ -7821,7 +7845,7 @@
     "end": 9,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 652
+    "id": 654
   },
   {
     "bad": "De Mirandabad",
@@ -7833,7 +7857,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 653
+    "id": 655
   },
   {
     "bad": "De Mirandabad",
@@ -7845,7 +7869,7 @@
     "end": 21.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 654
+    "id": 656
   },
   {
     "bad": "De Mirandabad",
@@ -7857,7 +7881,7 @@
     "end": 15,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 655
+    "id": 657
   },
   {
     "bad": "De Mirandabad",
@@ -7869,7 +7893,7 @@
     "end": 10.25,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 656
+    "id": 658
   },
   {
     "bad": "De Mirandabad",
@@ -7881,7 +7905,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 657
+    "id": 659
   },
   {
     "bad": "De Mirandabad",
@@ -7893,7 +7917,7 @@
     "end": 11.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 658
+    "id": 660
   },
   {
     "bad": "De Mirandabad",
@@ -7905,7 +7929,7 @@
     "end": 15,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 659
+    "id": 661
   },
   {
     "bad": "De Mirandabad",
@@ -7917,7 +7941,7 @@
     "end": 19,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 660
+    "id": 662
   },
   {
     "bad": "De Mirandabad",
@@ -7929,7 +7953,7 @@
     "end": 20,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 661
+    "id": 663
   },
   {
     "bad": "De Mirandabad",
@@ -7941,7 +7965,7 @@
     "end": 21,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 662
+    "id": 664
   },
   {
     "bad": "De Mirandabad",
@@ -7953,7 +7977,7 @@
     "end": 22.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 663
+    "id": 665
   },
   {
     "bad": "De Slag (Zaandam)",
@@ -7965,7 +7989,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-    "id": 664
+    "id": 666
   },
   {
     "bad": "De Slag (Zaandam)",
@@ -7977,7 +8001,7 @@
     "end": 11.75,
     "crowd": "",
     "website": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-    "id": 665
+    "id": 667
   },
   {
     "bad": "De Slag (Zaandam)",
@@ -7989,7 +8013,7 @@
     "end": 13,
     "crowd": "",
     "website": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-    "id": 666
+    "id": 668
   },
   {
     "bad": "De Slag (Zaandam)",
@@ -8001,7 +8025,7 @@
     "end": 13,
     "crowd": "",
     "website": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-    "id": 667
+    "id": 669
   },
   {
     "bad": "De Slag (Zaandam)",
@@ -8013,7 +8037,7 @@
     "end": 12.75,
     "crowd": "",
     "website": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-    "id": 668
+    "id": 670
   },
   {
     "bad": "De Sporthoeve (Badhoevedorp)",
@@ -8025,7 +8049,7 @@
     "end": 13.4167,
     "crowd": "",
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 669
+    "id": 671
   },
   {
     "bad": "De Sporthoeve (Badhoevedorp)",
@@ -8037,7 +8061,7 @@
     "end": 20.75,
     "crowd": "",
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 670
+    "id": 672
   },
   {
     "bad": "De Sporthoeve (Badhoevedorp)",
@@ -8049,7 +8073,7 @@
     "end": 21.8333,
     "crowd": "",
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 671
+    "id": 673
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -8061,7 +8085,7 @@
     "end": 14,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 672
+    "id": 674
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -8073,7 +8097,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 673
+    "id": 675
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -8085,7 +8109,7 @@
     "end": 9.5,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 674
+    "id": 676
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -8097,7 +8121,7 @@
     "end": 10.25,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 675
+    "id": 677
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -8109,7 +8133,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 676
+    "id": 678
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -8121,7 +8145,7 @@
     "end": 13,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 677
+    "id": 679
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -8133,7 +8157,7 @@
     "end": 14.75,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 678
+    "id": 680
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -8145,7 +8169,7 @@
     "end": 17.25,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 679
+    "id": 681
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -8157,7 +8181,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 680
+    "id": 682
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -8169,7 +8193,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 681
+    "id": 683
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -8181,7 +8205,7 @@
     "end": 21.5,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 682
+    "id": 684
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -8193,7 +8217,7 @@
     "end": 21.5,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 683
+    "id": 685
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -8205,7 +8229,7 @@
     "end": 7.75,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 684
+    "id": 686
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -8217,7 +8241,7 @@
     "end": 9,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 685
+    "id": 687
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -8229,7 +8253,7 @@
     "end": 12,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 686
+    "id": 688
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -8241,7 +8265,7 @@
     "end": 15.25,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 687
+    "id": 689
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -8253,7 +8277,7 @@
     "end": 16.5,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 688
+    "id": 690
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -8265,7 +8289,7 @@
     "end": 17.25,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 689
+    "id": 691
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -8277,7 +8301,7 @@
     "end": 22,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 690
+    "id": 692
   },
   {
     "bad": "Flevoparkbad",
@@ -8289,7 +8313,7 @@
     "end": 17.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/flevoparkbad/rooster/",
-    "id": 691
+    "id": 693
   },
   {
     "bad": "Het Marnix",
@@ -8301,7 +8325,7 @@
     "end": 9,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 692
+    "id": 694
   },
   {
     "bad": "Het Marnix",
@@ -8313,7 +8337,7 @@
     "end": 10,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 693
+    "id": 695
   },
   {
     "bad": "Het Marnix",
@@ -8325,7 +8349,7 @@
     "end": 13,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 694
+    "id": 696
   },
   {
     "bad": "Het Marnix",
@@ -8337,7 +8361,7 @@
     "end": 11.5,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 695
+    "id": 697
   },
   {
     "bad": "Het Marnix",
@@ -8349,7 +8373,7 @@
     "end": 12.5,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 696
+    "id": 698
   },
   {
     "bad": "Het Marnix",
@@ -8361,7 +8385,7 @@
     "end": 13.5,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 697
+    "id": 699
   },
   {
     "bad": "Het Marnix",
@@ -8373,7 +8397,7 @@
     "end": 14.5,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 698
+    "id": 700
   },
   {
     "bad": "Het Marnix",
@@ -8385,7 +8409,7 @@
     "end": 15.75,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 699
+    "id": 701
   },
   {
     "bad": "Noorderparkbad",
@@ -8397,7 +8421,7 @@
     "end": 14,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 700
+    "id": 702
   },
   {
     "bad": "Noorderparkbad",
@@ -8409,7 +8433,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 701
+    "id": 703
   },
   {
     "bad": "Noorderparkbad",
@@ -8421,7 +8445,7 @@
     "end": 10.25,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 702
+    "id": 704
   },
   {
     "bad": "Noorderparkbad",
@@ -8433,7 +8457,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 703
+    "id": 705
   },
   {
     "bad": "Sloterparkbad",
@@ -8445,7 +8469,7 @@
     "end": 8,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 704
+    "id": 706
   },
   {
     "bad": "Sloterparkbad",
@@ -8457,7 +8481,7 @@
     "end": 9,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 705
+    "id": 707
   },
   {
     "bad": "Sloterparkbad",
@@ -8469,7 +8493,7 @@
     "end": 12,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 706
+    "id": 708
   },
   {
     "bad": "Sloterparkbad",
@@ -8481,7 +8505,7 @@
     "end": 13,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 707
+    "id": 709
   },
   {
     "bad": "Sloterparkbad",
@@ -8493,7 +8517,7 @@
     "end": 11.5,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 708
+    "id": 710
   },
   {
     "bad": "Sloterparkbad",
@@ -8505,7 +8529,7 @@
     "end": 14.5,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 709
+    "id": 711
   },
   {
     "bad": "Sloterparkbad",
@@ -8517,7 +8541,7 @@
     "end": 15.25,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 710
+    "id": 712
   },
   {
     "bad": "Sloterparkbad",
@@ -8529,7 +8553,7 @@
     "end": 16.75,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 711
+    "id": 713
   },
   {
     "bad": "Sloterparkbad",
@@ -8541,7 +8565,7 @@
     "end": 17.5,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 712
+    "id": 714
   },
   {
     "bad": "Sloterparkbad",
@@ -8553,7 +8577,7 @@
     "end": 20.5,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 713
+    "id": 715
   },
   {
     "bad": "Sloterparkbad",
@@ -8565,7 +8589,7 @@
     "end": 21.5,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 714
+    "id": 716
   },
   {
     "bad": "Sloterparkbad",
@@ -8577,7 +8601,7 @@
     "end": 22,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 715
+    "id": 717
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -8589,7 +8613,7 @@
     "end": 13,
     "crowd": "Meestal redelijk rustig",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 716
+    "id": 718
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -8601,7 +8625,7 @@
     "end": 10,
     "crowd": "Meestal redelijk rustig",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 717
+    "id": 719
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -8613,7 +8637,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 718
+    "id": 720
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -8625,7 +8649,7 @@
     "end": 10.5,
     "crowd": "Meestal redelijk rustig",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 719
+    "id": 721
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -8637,7 +8661,7 @@
     "end": 11,
     "crowd": "Meestal redelijk rustig",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 720
+    "id": 722
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -8649,7 +8673,7 @@
     "end": 11.5,
     "crowd": "Meestal rustig",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 721
+    "id": 723
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -8661,7 +8685,7 @@
     "end": 12,
     "crowd": "",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 722
+    "id": 724
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -8673,7 +8697,7 @@
     "end": 12,
     "crowd": "Meestal redelijk rustig",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 723
+    "id": 725
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -8685,7 +8709,7 @@
     "end": 18,
     "crowd": "Meestal redelijk rustig",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 724
+    "id": 726
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -8697,7 +8721,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 725
+    "id": 727
   },
   {
     "bad": "Sportplaza Mercator",
@@ -8709,7 +8733,7 @@
     "end": 11,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 726
+    "id": 728
   },
   {
     "bad": "Sportplaza Mercator",
@@ -8721,7 +8745,7 @@
     "end": 9.75,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 727
+    "id": 729
   },
   {
     "bad": "Sportplaza Mercator",
@@ -8733,7 +8757,7 @@
     "end": 20.5,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 728
+    "id": 730
   },
   {
     "bad": "Sportplaza Mercator",
@@ -8745,7 +8769,7 @@
     "end": 20.5,
     "crowd": "",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 729
+    "id": 731
   },
   {
     "bad": "Sportplaza Mercator",
@@ -8757,7 +8781,7 @@
     "end": 10.5,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 730
+    "id": 732
   },
   {
     "bad": "Sportplaza Mercator",
@@ -8769,7 +8793,7 @@
     "end": 11.25,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 731
+    "id": 733
   },
   {
     "bad": "Sportplaza Mercator",
@@ -8781,7 +8805,7 @@
     "end": 12,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 732
+    "id": 734
   },
   {
     "bad": "Sportplaza Mercator",
@@ -8793,7 +8817,7 @@
     "end": 14,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 733
+    "id": 735
   },
   {
     "bad": "Sportplaza Mercator",
@@ -8805,7 +8829,7 @@
     "end": 18.75,
     "crowd": "Meestal druk",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 734
+    "id": 736
   },
   {
     "bad": "Sportplaza Mercator",
@@ -8817,7 +8841,7 @@
     "end": 18.75,
     "crowd": "",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 735
+    "id": 737
   },
   {
     "bad": "Sportplaza Mercator",
@@ -8829,7 +8853,7 @@
     "end": 19,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 736
+    "id": 738
   },
   {
     "bad": "Sportplaza Mercator",
@@ -8841,7 +8865,7 @@
     "end": 21,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 737
+    "id": 739
   },
   {
     "bad": "Sportplaza Mercator",
@@ -8853,7 +8877,7 @@
     "end": 20,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 738
+    "id": 740
   },
   {
     "bad": "Zuiderbad",
@@ -8865,7 +8889,7 @@
     "end": 15.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 739
+    "id": 741
   },
   {
     "bad": "Zuiderbad",
@@ -8877,7 +8901,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 740
+    "id": 742
   },
   {
     "bad": "Zuiderbad",
@@ -8889,7 +8913,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 741
+    "id": 743
   },
   {
     "bad": "Zuiderbad",
@@ -8901,7 +8925,7 @@
     "end": 16.25,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 742
+    "id": 744
   },
   {
     "bad": "Zuiderbad",
@@ -8913,7 +8937,7 @@
     "end": 16.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 743
+    "id": 745
   },
   {
     "bad": "Zuiderbad",
@@ -8925,7 +8949,7 @@
     "end": 16.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 744
+    "id": 746
   },
   {
     "bad": "Zuiderbad",
@@ -8937,7 +8961,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 745
+    "id": 747
   },
   {
     "bad": "Zuiderbad",
@@ -8949,7 +8973,7 @@
     "end": 17.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 746
+    "id": 748
   },
   {
     "bad": "Zuiderbad",
@@ -8961,7 +8985,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 747
+    "id": 749
   },
   {
     "bad": "Zuiderbad",
@@ -8973,7 +8997,7 @@
     "end": 19.25,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 748
+    "id": 750
   },
   {
     "bad": "Zuiderbad",
@@ -8985,7 +9009,7 @@
     "end": 22,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 749
+    "id": 751
   },
   {
     "bad": "Zuiderbad",
@@ -8997,7 +9021,7 @@
     "end": 20.25,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 750
+    "id": 752
   },
   {
     "bad": "Zuiderbad",
@@ -9009,7 +9033,7 @@
     "end": 21,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 751
+    "id": 753
   },
   {
     "bad": "Zuiderbad",
@@ -9021,7 +9045,7 @@
     "end": 21.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 752
+    "id": 754
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -9033,7 +9057,7 @@
     "end": 9.5,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 753
+    "id": 755
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -9045,7 +9069,7 @@
     "end": 9.5,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 754
+    "id": 756
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -9057,7 +9081,7 @@
     "end": 10.25,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 755
+    "id": 757
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -9069,7 +9093,7 @@
     "end": 10.75,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 756
+    "id": 758
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -9081,7 +9105,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 757
+    "id": 759
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -9093,7 +9117,7 @@
     "end": 11.75,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 758
+    "id": 760
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -9105,7 +9129,7 @@
     "end": 17.5,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 759
+    "id": 761
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -9117,7 +9141,7 @@
     "end": 19.25,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 760
+    "id": 762
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -9129,7 +9153,7 @@
     "end": 22.25,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 761
+    "id": 763
   },
   {
     "bad": "Brediusbad",
@@ -9141,7 +9165,7 @@
     "end": 0,
     "crowd": "",
     "website": "https://www.amsterdam.nl/brediusbad/rooster/",
-    "id": 762
+    "id": 764
   },
   {
     "bad": "De Mirandabad",
@@ -9153,7 +9177,7 @@
     "end": 9,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 763
+    "id": 765
   },
   {
     "bad": "De Mirandabad",
@@ -9165,7 +9189,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 764
+    "id": 766
   },
   {
     "bad": "De Mirandabad",
@@ -9177,7 +9201,7 @@
     "end": 21.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 765
+    "id": 767
   },
   {
     "bad": "De Mirandabad",
@@ -9189,7 +9213,7 @@
     "end": 15,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 766
+    "id": 768
   },
   {
     "bad": "De Mirandabad",
@@ -9201,7 +9225,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 767
+    "id": 769
   },
   {
     "bad": "De Mirandabad",
@@ -9213,7 +9237,7 @@
     "end": 22,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 768
+    "id": 770
   },
   {
     "bad": "De Mirandabad",
@@ -9225,7 +9249,7 @@
     "end": 21,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 769
+    "id": 771
   },
   {
     "bad": "De Slag (Zaandam)",
@@ -9237,7 +9261,7 @@
     "end": 8,
     "crowd": "",
     "website": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-    "id": 770
+    "id": 772
   },
   {
     "bad": "De Slag (Zaandam)",
@@ -9249,7 +9273,7 @@
     "end": 13,
     "crowd": "",
     "website": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-    "id": 771
+    "id": 773
   },
   {
     "bad": "De Slag (Zaandam)",
@@ -9261,7 +9285,7 @@
     "end": 9.75,
     "crowd": "",
     "website": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-    "id": 772
+    "id": 774
   },
   {
     "bad": "De Slag (Zaandam)",
@@ -9273,7 +9297,7 @@
     "end": 9.75,
     "crowd": "",
     "website": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-    "id": 773
+    "id": 775
   },
   {
     "bad": "De Slag (Zaandam)",
@@ -9285,7 +9309,7 @@
     "end": 11.75,
     "crowd": "",
     "website": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-    "id": 774
+    "id": 776
   },
   {
     "bad": "De Slag (Zaandam)",
@@ -9297,7 +9321,7 @@
     "end": 14,
     "crowd": "",
     "website": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-    "id": 775
+    "id": 777
   },
   {
     "bad": "De Slag (Zaandam)",
@@ -9309,7 +9333,7 @@
     "end": 13,
     "crowd": "",
     "website": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-    "id": 776
+    "id": 778
   },
   {
     "bad": "De Slag (Zaandam)",
@@ -9321,7 +9345,7 @@
     "end": 21,
     "crowd": "",
     "website": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-    "id": 777
+    "id": 779
   },
   {
     "bad": "De Sporthoeve (Badhoevedorp)",
@@ -9333,7 +9357,7 @@
     "end": 10.5,
     "crowd": "",
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 778
+    "id": 780
   },
   {
     "bad": "De Sporthoeve (Badhoevedorp)",
@@ -9345,7 +9369,7 @@
     "end": 9.75,
     "crowd": "",
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 779
+    "id": 781
   },
   {
     "bad": "De Sporthoeve (Badhoevedorp)",
@@ -9357,7 +9381,7 @@
     "end": 10.75,
     "crowd": "",
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 780
+    "id": 782
   },
   {
     "bad": "De Sporthoeve (Badhoevedorp)",
@@ -9369,7 +9393,7 @@
     "end": 11.5,
     "crowd": "",
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 781
+    "id": 783
   },
   {
     "bad": "De Sporthoeve (Badhoevedorp)",
@@ -9381,7 +9405,7 @@
     "end": 13.4167,
     "crowd": "",
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 782
+    "id": 784
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -9393,7 +9417,7 @@
     "end": 14,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 783
+    "id": 785
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -9405,7 +9429,7 @@
     "end": 9.5,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 784
+    "id": 786
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -9417,7 +9441,7 @@
     "end": 9.75,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 785
+    "id": 787
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -9429,7 +9453,7 @@
     "end": 10.25,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 786
+    "id": 788
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -9441,7 +9465,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 787
+    "id": 789
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -9453,7 +9477,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 788
+    "id": 790
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -9465,7 +9489,7 @@
     "end": 11.5,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 789
+    "id": 791
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -9477,7 +9501,7 @@
     "end": 13,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 790
+    "id": 792
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -9489,7 +9513,7 @@
     "end": 14.75,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 791
+    "id": 793
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -9501,7 +9525,7 @@
     "end": 14.75,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 792
+    "id": 794
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -9513,7 +9537,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 793
+    "id": 795
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -9525,7 +9549,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 794
+    "id": 796
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -9537,7 +9561,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 795
+    "id": 797
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -9549,7 +9573,7 @@
     "end": 12,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 796
+    "id": 798
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -9561,7 +9585,7 @@
     "end": 13,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 797
+    "id": 799
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -9573,7 +9597,7 @@
     "end": 14.75,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 798
+    "id": 800
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -9585,7 +9609,7 @@
     "end": 13.75,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 799
+    "id": 801
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -9597,7 +9621,7 @@
     "end": 15.25,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 800
+    "id": 802
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -9609,7 +9633,7 @@
     "end": 16.25,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 801
+    "id": 803
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -9621,7 +9645,7 @@
     "end": 17.25,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 802
+    "id": 804
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -9633,7 +9657,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 803
+    "id": 805
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -9645,7 +9669,7 @@
     "end": 20.25,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 804
+    "id": 806
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -9657,7 +9681,7 @@
     "end": 21.25,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 805
+    "id": 807
   },
   {
     "bad": "Flevoparkbad",
@@ -9669,7 +9693,7 @@
     "end": 17.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/flevoparkbad/rooster/",
-    "id": 806
+    "id": 808
   },
   {
     "bad": "Het Marnix",
@@ -9681,7 +9705,7 @@
     "end": 9,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 807
+    "id": 809
   },
   {
     "bad": "Het Marnix",
@@ -9693,7 +9717,7 @@
     "end": 10,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 808
+    "id": 810
   },
   {
     "bad": "Het Marnix",
@@ -9705,7 +9729,7 @@
     "end": 14,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 809
+    "id": 811
   },
   {
     "bad": "Het Marnix",
@@ -9717,7 +9741,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 810
+    "id": 812
   },
   {
     "bad": "Het Marnix",
@@ -9729,7 +9753,7 @@
     "end": 12,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 811
+    "id": 813
   },
   {
     "bad": "Het Marnix",
@@ -9741,7 +9765,7 @@
     "end": 13,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 812
+    "id": 814
   },
   {
     "bad": "Het Marnix",
@@ -9753,7 +9777,7 @@
     "end": 17,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 813
+    "id": 815
   },
   {
     "bad": "Noorderparkbad",
@@ -9765,7 +9789,7 @@
     "end": 8.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 814
+    "id": 816
   },
   {
     "bad": "Noorderparkbad",
@@ -9777,7 +9801,7 @@
     "end": 14,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 815
+    "id": 817
   },
   {
     "bad": "Noorderparkbad",
@@ -9789,7 +9813,7 @@
     "end": 9.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 816
+    "id": 818
   },
   {
     "bad": "Noorderparkbad",
@@ -9801,7 +9825,7 @@
     "end": 10,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 817
+    "id": 819
   },
   {
     "bad": "Noorderparkbad",
@@ -9813,7 +9837,7 @@
     "end": 10.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 818
+    "id": 820
   },
   {
     "bad": "Noorderparkbad",
@@ -9825,7 +9849,7 @@
     "end": 19.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 819
+    "id": 821
   },
   {
     "bad": "Noorderparkbad",
@@ -9837,7 +9861,7 @@
     "end": 20.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 820
+    "id": 822
   },
   {
     "bad": "Sloterparkbad",
@@ -9849,7 +9873,7 @@
     "end": 8,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 821
+    "id": 823
   },
   {
     "bad": "Sloterparkbad",
@@ -9861,7 +9885,7 @@
     "end": 10,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 822
+    "id": 824
   },
   {
     "bad": "Sloterparkbad",
@@ -9873,7 +9897,7 @@
     "end": 13,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 823
+    "id": 825
   },
   {
     "bad": "Sloterparkbad",
@@ -9885,7 +9909,7 @@
     "end": 22,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 824
+    "id": 826
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -9897,7 +9921,7 @@
     "end": 13,
     "crowd": "Meestal druk",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 825
+    "id": 827
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -9909,7 +9933,7 @@
     "end": 20.5,
     "crowd": "Meestal redelijk rustig",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 826
+    "id": 828
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -9921,7 +9945,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 827
+    "id": 829
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -9933,7 +9957,7 @@
     "end": 19.5,
     "crowd": "",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 828
+    "id": 830
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -9945,7 +9969,7 @@
     "end": 20.5,
     "crowd": "",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 829
+    "id": 831
   },
   {
     "bad": "Sportplaza Mercator",
@@ -9957,7 +9981,7 @@
     "end": 14.75,
     "crowd": "Meestal druk",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 830
+    "id": 832
   },
   {
     "bad": "Sportplaza Mercator",
@@ -9969,7 +9993,7 @@
     "end": 12,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 831
+    "id": 833
   },
   {
     "bad": "Sportplaza Mercator",
@@ -9981,7 +10005,7 @@
     "end": 13,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 832
+    "id": 834
   },
   {
     "bad": "Sportplaza Mercator",
@@ -9993,7 +10017,7 @@
     "end": 11,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 833
+    "id": 835
   },
   {
     "bad": "Sportplaza Mercator",
@@ -10005,7 +10029,7 @@
     "end": 12,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 834
+    "id": 836
   },
   {
     "bad": "Sportplaza Mercator",
@@ -10017,7 +10041,7 @@
     "end": 18.75,
     "crowd": "Meestal druk",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 835
+    "id": 837
   },
   {
     "bad": "Sportplaza Mercator",
@@ -10029,7 +10053,7 @@
     "end": 18.75,
     "crowd": "",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 836
+    "id": 838
   },
   {
     "bad": "Sportplaza Mercator",
@@ -10041,7 +10065,7 @@
     "end": 20.25,
     "crowd": "",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 837
+    "id": 839
   },
   {
     "bad": "Sportplaza Mercator",
@@ -10053,7 +10077,7 @@
     "end": 21,
     "crowd": "",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 838
+    "id": 840
   },
   {
     "bad": "Zuiderbad",
@@ -10065,7 +10089,7 @@
     "end": 15.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 839
+    "id": 841
   },
   {
     "bad": "Zuiderbad",
@@ -10077,7 +10101,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 840
+    "id": 842
   },
   {
     "bad": "Zuiderbad",
@@ -10089,7 +10113,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 841
+    "id": 843
   },
   {
     "bad": "Zuiderbad",
@@ -10101,7 +10125,7 @@
     "end": 16.25,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 842
+    "id": 844
   },
   {
     "bad": "Zuiderbad",
@@ -10113,7 +10137,7 @@
     "end": 16.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 843
+    "id": 845
   },
   {
     "bad": "Zuiderbad",
@@ -10125,7 +10149,7 @@
     "end": 16.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 844
+    "id": 846
   },
   {
     "bad": "Zuiderbad",
@@ -10137,7 +10161,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 845
+    "id": 847
   },
   {
     "bad": "Zuiderbad",
@@ -10149,7 +10173,7 @@
     "end": 17.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 846
+    "id": 848
   },
   {
     "bad": "Zuiderbad",
@@ -10161,7 +10185,7 @@
     "end": 18,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 847
+    "id": 849
   },
   {
     "bad": "Zuiderbad",
@@ -10173,7 +10197,7 @@
     "end": 19.25,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 848
+    "id": 850
   },
   {
     "bad": "Zuiderbad",
@@ -10185,7 +10209,7 @@
     "end": 22,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 849
+    "id": 851
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -10197,7 +10221,7 @@
     "end": 8.75,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 850
+    "id": 852
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -10209,7 +10233,7 @@
     "end": 14,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 851
+    "id": 853
   },
   {
     "bad": "Brediusbad",
@@ -10221,7 +10245,7 @@
     "end": 0,
     "crowd": "",
     "website": "https://www.amsterdam.nl/brediusbad/rooster/",
-    "id": 852
+    "id": 854
   },
   {
     "bad": "De Mirandabad",
@@ -10233,7 +10257,7 @@
     "end": 17,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 853
+    "id": 855
   },
   {
     "bad": "De Mirandabad",
@@ -10245,7 +10269,7 @@
     "end": 14,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 854
+    "id": 856
   },
   {
     "bad": "De Mirandabad",
@@ -10257,7 +10281,7 @@
     "end": 15.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 855
+    "id": 857
   },
   {
     "bad": "De Sporthoeve (Badhoevedorp)",
@@ -10269,7 +10293,7 @@
     "end": 10.8333,
     "crowd": "",
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 856
+    "id": 858
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -10281,7 +10305,7 @@
     "end": 12.5,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 857
+    "id": 859
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -10293,7 +10317,7 @@
     "end": 12.5,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 858
+    "id": 860
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -10305,7 +10329,7 @@
     "end": 14.5,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 859
+    "id": 861
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -10317,7 +10341,7 @@
     "end": 9.75,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 860
+    "id": 862
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -10329,7 +10353,7 @@
     "end": 11.25,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 861
+    "id": 863
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -10341,7 +10365,7 @@
     "end": 11.5,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 862
+    "id": 864
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -10353,7 +10377,7 @@
     "end": 12,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 863
+    "id": 865
   },
   {
     "bad": "Flevoparkbad",
@@ -10365,7 +10389,7 @@
     "end": 17.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/flevoparkbad/rooster/",
-    "id": 864
+    "id": 866
   },
   {
     "bad": "Het Marnix",
@@ -10377,7 +10401,7 @@
     "end": 9.5,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 865
+    "id": 867
   },
   {
     "bad": "Het Marnix",
@@ -10389,7 +10413,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 866
+    "id": 868
   },
   {
     "bad": "Het Marnix",
@@ -10401,7 +10425,7 @@
     "end": 11.5,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 867
+    "id": 869
   },
   {
     "bad": "Het Marnix",
@@ -10413,7 +10437,7 @@
     "end": 15.75,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 868
+    "id": 870
   },
   {
     "bad": "Het Marnix",
@@ -10425,7 +10449,7 @@
     "end": 16.75,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 869
+    "id": 871
   },
   {
     "bad": "Noorderparkbad",
@@ -10437,7 +10461,7 @@
     "end": 12,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 870
+    "id": 872
   },
   {
     "bad": "Noorderparkbad",
@@ -10449,7 +10473,7 @@
     "end": 13.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 871
+    "id": 873
   },
   {
     "bad": "Noorderparkbad",
@@ -10461,7 +10485,7 @@
     "end": 14,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 872
+    "id": 874
   },
   {
     "bad": "Noorderparkbad",
@@ -10473,7 +10497,7 @@
     "end": 14,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 873
+    "id": 875
   },
   {
     "bad": "Noorderparkbad",
@@ -10485,7 +10509,7 @@
     "end": 14.75,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 874
+    "id": 876
   },
   {
     "bad": "Sloterparkbad",
@@ -10497,7 +10521,7 @@
     "end": 12.25,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 875
+    "id": 877
   },
   {
     "bad": "Sloterparkbad",
@@ -10509,7 +10533,7 @@
     "end": 16,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 876
+    "id": 878
   },
   {
     "bad": "Sloterparkbad",
@@ -10521,7 +10545,7 @@
     "end": 16,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 877
+    "id": 879
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -10533,7 +10557,7 @@
     "end": 11.25,
     "crowd": "",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 878
+    "id": 880
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -10545,7 +10569,7 @@
     "end": 10.5,
     "crowd": "Meestal druk",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 879
+    "id": 881
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -10557,7 +10581,7 @@
     "end": 12.5,
     "crowd": "Meestal rustig",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 880
+    "id": 882
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -10569,7 +10593,7 @@
     "end": 12.5,
     "crowd": "Meestal druk",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 881
+    "id": 883
   },
   {
     "bad": "Sportplaza Mercator",
@@ -10581,7 +10605,7 @@
     "end": 12,
     "crowd": "Meestal druk",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 882
+    "id": 884
   },
   {
     "bad": "Sportplaza Mercator",
@@ -10593,7 +10617,7 @@
     "end": 13,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 883
+    "id": 885
   },
   {
     "bad": "Sportplaza Mercator",
@@ -10605,7 +10629,7 @@
     "end": 13.75,
     "crowd": "",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 884
+    "id": 886
   },
   {
     "bad": "Sportplaza Mercator",
@@ -10617,7 +10641,7 @@
     "end": 16,
     "crowd": "Meestal druk",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 885
+    "id": 887
   },
   {
     "bad": "Sportplaza Mercator",
@@ -10629,7 +10653,7 @@
     "end": 17,
     "crowd": "Meestal druk",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 886
+    "id": 888
   },
   {
     "bad": "Zuiderbad",
@@ -10641,7 +10665,7 @@
     "end": 15,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 887
+    "id": 889
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -10653,7 +10677,7 @@
     "end": 12,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 888
+    "id": 890
   },
   {
     "bad": "Bijlmer Sportcentrum",
@@ -10665,7 +10689,7 @@
     "end": 15,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-bijlmer-amsterdam-zuidoost",
-    "id": 889
+    "id": 891
   },
   {
     "bad": "Brediusbad",
@@ -10677,7 +10701,7 @@
     "end": 0,
     "crowd": "",
     "website": "https://www.amsterdam.nl/brediusbad/rooster/",
-    "id": 890
+    "id": 892
   },
   {
     "bad": "De Mirandabad",
@@ -10689,7 +10713,7 @@
     "end": 17,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 891
+    "id": 893
   },
   {
     "bad": "De Mirandabad",
@@ -10701,7 +10725,7 @@
     "end": 16.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 892
+    "id": 894
   },
   {
     "bad": "De Mirandabad",
@@ -10713,7 +10737,7 @@
     "end": 14.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/demirandabad/rooster/",
-    "id": 893
+    "id": 895
   },
   {
     "bad": "De Slag (Zaandam)",
@@ -10725,7 +10749,7 @@
     "end": 12.5,
     "crowd": "",
     "website": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
-    "id": 894
+    "id": 896
   },
   {
     "bad": "De Sporthoeve (Badhoevedorp)",
@@ -10737,7 +10761,7 @@
     "end": 10.4167,
     "crowd": "",
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 895
+    "id": 897
   },
   {
     "bad": "De Sporthoeve (Badhoevedorp)",
@@ -10749,7 +10773,7 @@
     "end": 10.5,
     "crowd": "",
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 896
+    "id": 898
   },
   {
     "bad": "De Sporthoeve (Badhoevedorp)",
@@ -10761,7 +10785,7 @@
     "end": 13.8333,
     "crowd": "",
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 897
+    "id": 899
   },
   {
     "bad": "De Sporthoeve (Badhoevedorp)",
@@ -10773,7 +10797,7 @@
     "end": 11.5,
     "crowd": "",
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 898
+    "id": 900
   },
   {
     "bad": "De Sporthoeve (Badhoevedorp)",
@@ -10785,7 +10809,7 @@
     "end": 13.8333,
     "crowd": "",
     "website": "https://sporthoeve.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 899
+    "id": 901
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -10797,7 +10821,7 @@
     "end": 10,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 900
+    "id": 902
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -10809,7 +10833,7 @@
     "end": 13,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 901
+    "id": 903
   },
   {
     "bad": "De Waterlelie (Aalsmeer)",
@@ -10821,7 +10845,7 @@
     "end": 13,
     "crowd": "",
     "website": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
-    "id": 902
+    "id": 904
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -10833,7 +10857,7 @@
     "end": 10.5,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 903
+    "id": 905
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -10845,7 +10869,7 @@
     "end": 11.25,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 904
+    "id": 906
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -10857,7 +10881,7 @@
     "end": 13.25,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 905
+    "id": 907
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -10869,7 +10893,7 @@
     "end": 15,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 906
+    "id": 908
   },
   {
     "bad": "Duranbad (Diemen)",
@@ -10881,7 +10905,7 @@
     "end": 15,
     "crowd": "",
     "website": "https://www.diemen.nl/zwembad/Openingstijden",
-    "id": 907
+    "id": 909
   },
   {
     "bad": "Flevoparkbad",
@@ -10893,7 +10917,7 @@
     "end": 17.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/flevoparkbad/rooster/",
-    "id": 908
+    "id": 910
   },
   {
     "bad": "Het Marnix",
@@ -10905,7 +10929,7 @@
     "end": 12,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 909
+    "id": 911
   },
   {
     "bad": "Het Marnix",
@@ -10917,7 +10941,7 @@
     "end": 15,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 910
+    "id": 912
   },
   {
     "bad": "Het Marnix",
@@ -10929,7 +10953,7 @@
     "end": 17,
     "crowd": "",
     "website": "https://hetmarnix.nl/schedule/tijden/",
-    "id": 911
+    "id": 913
   },
   {
     "bad": "Noorderparkbad",
@@ -10941,7 +10965,7 @@
     "end": 12,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 912
+    "id": 914
   },
   {
     "bad": "Noorderparkbad",
@@ -10953,7 +10977,7 @@
     "end": 12,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 913
+    "id": 915
   },
   {
     "bad": "Noorderparkbad",
@@ -10965,7 +10989,7 @@
     "end": 14,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 914
+    "id": 916
   },
   {
     "bad": "Noorderparkbad",
@@ -10977,7 +11001,7 @@
     "end": 16,
     "crowd": "",
     "website": "https://www.amsterdam.nl/noorderparkbad/rooster/",
-    "id": 915
+    "id": 917
   },
   {
     "bad": "Sloterparkbad",
@@ -10989,7 +11013,7 @@
     "end": 12,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 916
+    "id": 918
   },
   {
     "bad": "Sloterparkbad",
@@ -11001,7 +11025,7 @@
     "end": 16,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 917
+    "id": 919
   },
   {
     "bad": "Sloterparkbad",
@@ -11013,7 +11037,7 @@
     "end": 16,
     "crowd": "",
     "website": "https://www.optisport.nl/zwembad-het-sloterparkbad-amsterdam",
-    "id": 918
+    "id": 920
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -11025,7 +11049,7 @@
     "end": 9.75,
     "crowd": "",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 919
+    "id": 921
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -11037,7 +11061,7 @@
     "end": 11,
     "crowd": "Meestal druk",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 920
+    "id": 922
   },
   {
     "bad": "Sportfondsenbad Oost",
@@ -11049,7 +11073,7 @@
     "end": 13,
     "crowd": "Meestal druk",
     "website": "https://amsterdamoost.sportfondsen.nl/tijden-en-tarieven/",
-    "id": 921
+    "id": 923
   },
   {
     "bad": "Sportplaza Mercator",
@@ -11061,7 +11085,7 @@
     "end": 11,
     "crowd": "",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 922
+    "id": 924
   },
   {
     "bad": "Sportplaza Mercator",
@@ -11073,7 +11097,7 @@
     "end": 11,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 923
+    "id": 925
   },
   {
     "bad": "Sportplaza Mercator",
@@ -11085,7 +11109,7 @@
     "end": 9.75,
     "crowd": "",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 924
+    "id": 926
   },
   {
     "bad": "Sportplaza Mercator",
@@ -11097,7 +11121,7 @@
     "end": 10.5,
     "crowd": "",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 925
+    "id": 927
   },
   {
     "bad": "Sportplaza Mercator",
@@ -11109,7 +11133,7 @@
     "end": 11.25,
     "crowd": "",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 926
+    "id": 928
   },
   {
     "bad": "Sportplaza Mercator",
@@ -11121,7 +11145,7 @@
     "end": 14,
     "crowd": "",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 927
+    "id": 929
   },
   {
     "bad": "Sportplaza Mercator",
@@ -11133,7 +11157,7 @@
     "end": 12,
     "crowd": "Meestal redelijk rustig",
     "website": "https://mercator.sportfondsen.nl/tijden-tarieven-van-mercator/",
-    "id": 928
+    "id": 930
   },
   {
     "bad": "Zuiderbad",
@@ -11145,7 +11169,7 @@
     "end": 12.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 929
+    "id": 931
   },
   {
     "bad": "Zuiderbad",
@@ -11157,7 +11181,7 @@
     "end": 15.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 930
+    "id": 932
   },
   {
     "bad": "Zuiderbad",
@@ -11169,6 +11193,6 @@
     "end": 17.5,
     "crowd": "",
     "website": "https://www.amsterdam.nl/zuiderbad/zwembadrooster-zuiderbad/",
-    "id": 931
+    "id": 933
   }
 ]
