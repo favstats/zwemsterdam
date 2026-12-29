@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-28T13:51:30Z",
-  "lastUpdatedLocal": "28-12-2026 13:51",
-  "totalSessions": 950,
-  "pools": ["Bijlmer Sportcentrum", "Brediusbad", "De Meerkamp (Amstelveen)", "De Mirandabad", "De Slag (Zaandam)", "De Sporthoeve (Badhoevedorp)", "De Waterlelie (Aalsmeer)", "Duranbad (Diemen)", "Flevoparkbad", "Het Marnix", "Noorderparkbad", "Sloterparkbad", "Sportfondsenbad Oost", "Sportplaza Mercator", "Zuiderbad"],
+  "lastUpdated": "2026-12-29T00:52:16Z",
+  "lastUpdatedLocal": "29-12-2026 00:52",
+  "totalSessions": 928,
+  "pools": ["Duranbad (Diemen)", "Het Marnix", "Sportfondsenbad Oost", "Sportplaza Mercator", "Bijlmer Sportcentrum", "Brediusbad", "De Meerkamp (Amstelveen)", "De Mirandabad", "De Slag (Zaandam)", "De Sporthoeve (Badhoevedorp)", "De Waterlelie (Aalsmeer)", "Flevoparkbad", "Noorderparkbad", "Sloterparkbad", "Zuiderbad"],
   "poolNotices": [
     {
       "pool": "Sportfondsenbad Oost",
@@ -44,6 +44,13 @@
       "title": "Kerstvakantie: aangepaste openingstijden!",
       "summary": "Actuele vakantietijden en speciale activiteiten zijn direct uit het ESA-rooster geladen.",
       "url": "https://sportinaalsmeer.nl/zwembad-de-waterlelie",
+      "type": "holiday"
+    },
+    {
+      "pool": "De Slag (Zaandam)",
+      "title": "Aangepaste openingstijden feestdagen",
+      "summary": "Met de feestdagen hanteren wij aangepaste openingstijden. | DONDERDAG 24 DECEMBER – GESLOTEN VANAF 18:00 UUR | Kerstavond | VRIJDAG 25 DECEMBER – GESLOTEN | Eerste Kerstdag | ZATERDAG 26 DECEMBER – GESLOTEN | Tweede K...",
+      "url": "https://www.sportbedrijfzaanstad.nl/zwembaden/de-slag/",
       "type": "holiday"
     }
   ],
